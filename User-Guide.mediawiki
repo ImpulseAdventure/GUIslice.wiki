@@ -17,9 +17,8 @@ By convention, GUIslice functions are prefixed with <code>gslc_*()</code>. Data 
 
 GUIslice does not depend on dynamic memory allocation (which can lead to issues in embedded designs), so many of the data structures that the library depends on are allocated in the user code (typically as global variables). This allows for efficient allocation of memory for the variable number of pages and elements in the project. Note that pointer passed to GUIslice commands should generally be statically declared (ie. not local variables that will go out of scope after the call).
 
-= Using GUIslice =
 
-== Initialization ==
+= Initialization =
 The following includes should be added:
  #include "GUIslice.h"
  #include "GUIslice_ex.h"
@@ -46,13 +45,13 @@ Before outputting text to the display, at least one font needs to be defined. No
 When creating fonts, elements and pages, it is easiest to use enumerations so that these structures can be referenced later. In the above, E_FONT_TXT was previously defined in the code as an enumeration:
  enum {E_FONT_TXT};
 
-== Create a page ==
+= Create a page =
 Now that the GUI has been initialized, we can start by creating a page to contain the elements.
  gslc_PageAdd(&m_gui,E_PG_MAIN,m_asPageElem,MAX_ELEM_PG_MAIN);
 
 This call adds a page (with Page ID specified by user's enumeration E_PG_MAIN) to the GUI and indicates that as many as MAX_ELEM_PG_MAIN (user enumeration) elements can be added to this page. When we add elements to this page, we will need to refer to the page ID.
 
-== Creating elements ==
+= Creating elements =
 
 There are a wide range of elements that can be added to a page. The most basic types are text elements and buttons. By convention, all Element Create functions return a pointer to the element that was created. This element pointer can then be used to reference the structure for further modification or styling.
 
@@ -61,7 +60,7 @@ There are a wide range of elements that can be added to a page. The most basic t
  pElem = gslc_ElemCreateBox(&m_gui,E_ELEM_BOX,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
  gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
-=== Element ID assignments ===
+== Element ID assignments ==
 Each element on a page needs to have a unique ID so that it can be located / referenced later. Depending on user preference, two methods can be used for assigning element IDs:
 * Manual IDs
 ** The user provides a unique value (in range 0..16383) to the element creation routine. This method is most useful when code needs to access/update elements at a later point in the program (eg. counter value, button, etc.). The implementation is most easily accomplished by creating an enumeration:<br />
@@ -72,5 +71,14 @@ Each element on a page needs to have a unique ID so that it can be located / ref
  pElem = gslc_ElemCreateBox(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
  gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
-== Main program loop ==
-== Creating multiple pages ==
+= Main program loop =
+The program's main loop should periodically call <code>glsc_Update()</code>. This call triggers a series of updates throughout the GUI.
+* Any elements that have changed on the active page may trigger a redraw event
+* A tick event is propagated throughout the hierarchy
+* Touch events are propagated throughout the hierarchy
+
+== Tick events ==
+A callback function can be associated with an element's tick event handler. This is useful to create background updates for an element.
+
+
+= Creating multiple pages =
