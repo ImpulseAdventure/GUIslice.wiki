@@ -22,6 +22,8 @@ By convention, GUIslice functions are prefixed with <code>gslc_*()</code>. Data 
 
 GUIslice does not depend on dynamic memory allocation (which can lead to issues in embedded designs), so many of the data structures that the library depends on are allocated in the user code (typically as global variables). This allows for efficient allocation of memory for the variable number of pages and elements in the project. Note that pointer passed to GUIslice commands should generally be statically declared (ie. not local variables that will go out of scope after the call).
 
+= Using GUIslice =
+
 == Initialization ==
 The following includes should be added:
  #include "GUIslice.h"
