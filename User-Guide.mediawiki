@@ -57,7 +57,7 @@ This call adds a page (with Page ID specified by user's enumeration E_PG_MAIN) t
 There are a wide range of elements that can be added to a page. The most basic types are text elements and buttons. By convention, all Element Create functions return a pointer to the element that was created. This element pointer can then be used to reference the structure for further modification or styling.
 
  gslc_tsElem* pElem = NULL; // Temporary element for creation
-
+ 
  pElem = gslc_ElemCreateBox(&m_gui,E_ELEM_BOX,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
  gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
