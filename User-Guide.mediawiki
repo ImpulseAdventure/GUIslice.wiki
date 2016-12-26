@@ -18,6 +18,8 @@ The GUI is built with a hierarchy of data structures. From a user perspective, t
 ; Elements
 : The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements).
 
+By convention, GUIslice functions are prefixed with <code>gslc_*()</code>. Data structures are prefixed by <code>gslc_ts*</code> and enumerations by <code>gslc_te*</code>. Global constants are usually named <code>GSLC_*</code> or <code>DRV_*</code> (for driver config).
+
 GUIslice does not depend on dynamic memory allocation (which can lead to issues in embedded designs), so many of the data structures that the library depends on are allocated in the user code (typically as global variables). This allows for efficient allocation of memory for the variable number of pages and elements in the project. Note that pointer passed to GUIslice commands should generally be statically declared (ie. not local variables that will go out of scope after the call).
 
 == Initialization ==
