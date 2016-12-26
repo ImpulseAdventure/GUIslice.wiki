@@ -80,5 +80,19 @@ The program's main loop should periodically call <code>glsc_Update()</code>. Thi
 == Tick events ==
 A callback function can be associated with an element's tick event handler. This is useful to create background updates for an element.
 
+== Button click events ==
+A callback function can be associated with a button's touch event handler. When a button is clicked, the function will be called, along with some additional information (such as X & Y coordinates). Example:
+  bool CbBtnQuit(void* pvGui,void *pvElem,gslc_teTouch eTouch,int nX,int nY)
+  {
+    if (eTouch == GSLC_TOUCH_UP_IN) {
+      m_bQuit = true;
+    }
+    return true;
+  }
+  ...
+  pElem = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
+    (gslc_tsRect){160,80,80,40},"Quit",0,E_FONT_BTN,&CbBtnQuit);
+
+The above code will cause the m_bQuit variable to be set to true when the Quit button is clicked.
 
 = Creating multiple pages =
