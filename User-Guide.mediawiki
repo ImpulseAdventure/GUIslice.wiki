@@ -69,7 +69,8 @@ Each element on a page needs to have a unique ID so that it can be located / ref
 
 * Automatic IDs
 ** The user requests that GUIslice assign a value automatically to the element during creation. This is useful in cases where an element is not directly access later (such as unchanging text or boxes). The constant <code>GSLC_ID_AUTO</code> is passed as the ID parameter.
-
+ pElem = gslc_ElemCreateBox(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
+ gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
 == Main program loop ==
 == Creating multiple pages ==
