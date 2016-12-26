@@ -6,4 +6,4 @@ GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but c
 * [[Installing-GUIslice-on-Arduino|Running GUIslice on Arduino]]
 * [[Installing-GUIslice-on-Raspberry-Pi|Running GUIslice on Raspberry Pi]]
 * [[User-Guide|User Guide]]
-* Developer Guide (coming soon)
+* [[Developer-Guide|Developer Guide]]
