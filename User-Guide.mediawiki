@@ -1,0 +1,21 @@
+= Overview of GUIslice =
+GUIslice is a lightweight platform-independent GUI designed for embedded displays. The library supports creation of multiple pages of buttons, text, images, checkboxes, sliders and other graphics primitives. New UI / widget types can be created easily (see the Developer Guide). The core GUIslice library is written in pure C.
+
+GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but could also be run on other LINUX CPUs ('''BeagleBone''') and Arduino adaptations ('''STM32duino''', '''Adafruit Feather M0''', etc.). LINUX operation supports framebuffer-based displays without X-windows / X11. GUIslice supports touchscreen control (both resistive and capacitive) but could also run in a display-only mode.
+
+= Overview of GUIslice architecture =
+The GUI is built with a hierarchy of data structures. From a user perspective, the important structures are:
+ GUI
+  - Pages [one or more]
+    - Elements [one or more]
+
+* GUI<br />
+The <code>gslc_tsGui</code> structure contains information about the display dimensions, display driver configuration, fonts and a list of pages.
+* Pages<br />
+The <code>gslc_tsPage</code> structure contains a list of elements and other information about whether a page needs a redraw. One or more pages are added to the GUI.
+* Elements<br />
+The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements).
+
+== Creating elements ==
+== Main program loop ==
+== Creating multiple pages ==
