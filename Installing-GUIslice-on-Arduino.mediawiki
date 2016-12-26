@@ -1,0 +1,22 @@
+== Running Arduino example sketches ==
+* Download the GUIslice library
+** From the [https://github.com/ImpulseAdventure/GUIslice GUIslice page], click "Clone or Download" and then "Download ZIP".
+** Uncompress the ZIP file to your computer and copy the <code>/arduino/gslc-ex*</code> folders to your Arduino sketches folder.
+* Copy the GUIslice library files (<code>/src/*</code>) into the sketch folder (eg. <code>gslc-ex03_ard</code>)
+** After this, your Arduino sketch folder should look like:
+ C:\Users\YourName\Documents\Arduino\
+   gslc-ex03_ard\
+     gslc-ex03_ard.ino
+     GUIslice.c
+     GUIslice.h
+     GUIslice_config.h
+     GUIslice_drv.h
+     GUIslice_drv_adagfx.cpp
+     GUIslice_drv_adagfx.h
+     GUIslice_ex.c
+     GUIslice_ex.h
+* Modify the GUIslice config file (<code>GUIslice_config.h</code>) in the sketch folder
+** See the section [[Configuring-GUIslice|Configuring GUIslice]] for details
+* Verify & Upload!
+
+
