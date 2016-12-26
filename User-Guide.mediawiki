@@ -35,15 +35,46 @@ The following global variables should typically be created: (these could be rena
  gslc_tsDriver               m_drv;
  gslc_tsFont                 m_asFont[MAX_FONT];
  gslc_tsPage                 m_asPage[MAX_PAGE];
- gslc_tsElem                 m_asPageElem[MAX_ELEM];
+ gslc_tsElem                 m_asPageElem[MAX_ELEM_PG_MAIN];
 The above variables include arrays for certain data types (eg. fonts, pages and elements). To ensure code consistency, constant <code>#define</code> macros are recommended for specifying the maximum counts. For example, the following could be defined ahead of the instantiations above:
  #define MAX_FONT            1
  #define MAX_PAGE            1
- #define MAX_ELEM            15
+ #define MAX_ELEM_PG_MAIN    15
 
 The GUIslice library then needs to be notified of these data structures through the <code>Init()</code> call:
  gslc_Init(&m_gui,&m_drv,m_asPage,MAX_PAGE,m_asFont,MAX_FONT);
 
+Before outputting text to the display, at least one font needs to be defined. Note that the font name and size parameters are dependent upon the platform type (eg. Raspberry Pi vs Arduino).
+ gslc_FontAdd(&m_gui,E_FONT_TXT,"droidSans.ttf",12); // RPi
+ gslc_FontAdd(&m_gui,E_FONT_TXT,"",1); // Arduino
+
+When creating fonts, elements and pages, it is easiest to use enumerations so that these structures can be referenced later. In the above, E_FONT_TXT was previously defined in the code as an enumeration:
+ enum {E_FONT_TXT};
+
+== Create a page ==
+Now that the GUI has been initialized, we can start by creating a page to contain the elements.
+ gslc_PageAdd(&m_gui,E_PG_MAIN,m_asPageElem,MAX_ELEM_PG_MAIN);
+
+This call adds a page (with Page ID specified by user's enumeration E_PG_MAIN) to the GUI and indicates that as many as MAX_ELEM_PG_MAIN (user enumeration) elements can be added to this page. When we add elements to this page, we will need to refer to the page ID.
+
 == Creating elements ==
+
+There are a wide range of elements that can be added to a page. The most basic types are text elements and buttons. By convention, all Element Create functions return a pointer to the element that was created. This element pointer can then be used to reference the structure for further modification or styling.
+
+ gslc_tsElem* pElem = NULL; // Temporary element for creation
+
+ pElem = gslc_ElemCreateBox(&m_gui,E_ELEM_BOX,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
+ gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
+
+=== Element ID assignments ===
+Each element on a page needs to have a unique ID so that it can be located / referenced later. Depending on user preference, two methods can be used for assigning element IDs:
+* Manual IDs
+** The user provides a unique value (in range 0..16383) to the element creation routine. This method is most useful when code needs to access/update elements at a later point in the program (eg. counter value, button, etc.). The implementation is most easily accomplished by creating an enumeration:<br />
+ enum {E_ELEM_BTN_QUIT,E_ELEM_TXT_COUNT,E_ELEM_PROGRESS};
+
+* Automatic IDs
+** The user requests that GUIslice assign a value automatically to the element during creation. This is useful in cases where an element is not directly access later (such as unchanging text or boxes). The constant <code>GSLC_ID_AUTO</code> is passed as the ID parameter.
+
+
 == Main program loop ==
 == Creating multiple pages ==
