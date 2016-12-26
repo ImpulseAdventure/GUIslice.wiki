@@ -17,6 +17,8 @@
      GUIslice_ex.h
 * Modify the GUIslice config file (<code>GUIslice_config.h</code>) in the sketch folder
 ** See the section [[Configuring-GUIslice|Configuring GUIslice]] for details
+* Install selected graphics and hardware libraries
+** Use the Arduino IDE's Include Library -> Manage Libraries option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
 * Verify & Upload!
 
 
