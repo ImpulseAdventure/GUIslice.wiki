@@ -1,4 +1,6 @@
 == Running Raspberry Pi example ==
+This documentation is incomplete and will be updated soon
+
 * Download the GUIslice library
 ** Clone the repository
  git clone https://github.com/ImpulseAdventure/GUIslice
