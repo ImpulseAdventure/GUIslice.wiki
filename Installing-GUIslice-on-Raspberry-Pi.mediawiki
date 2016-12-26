@@ -1,0 +1,13 @@
+== Running Raspberry Pi example ==
+* Download the GUIslice library
+** Clone the repository
+ git clone https://github.com/ImpulseAdventure/GUIslice
+* Modify the GUIslice config file (<code>GUIslice_config.h</code>) in the /src folder
+** See the section [[Configuring-GUIslice|Configuring GUIslice]] for details
+* Install selected graphics and hardware libraries
+** Refer to [http://www.impulseadventure.com/elec/rpi-install-sdl.html Installing SDL on Raspberry Pi] for SDL1.2 or SDL2. More documentation to come
+* Compile the examples<br />
+ cd tests
+ make all
+* Run the examples
+ sudo ./gslc-ex03
