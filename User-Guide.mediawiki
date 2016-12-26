@@ -18,6 +18,8 @@ The GUI is built with a hierarchy of data structures. From a user perspective, t
 ; Elements
 : The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements).
 
+GUIslice does not depend on dynamic memory allocation (which can lead to issues in embedded designs), so many of the data structures that the library depends on are allocated in the user code (typically as global variables). This allows for efficient allocation of memory for the variable number of pages and elements in the project. Note that pointer passed to GUIslice commands should generally be statically declared (ie. not local variables that will go out of scope after the call).
+
 == Initialization ==
 The following includes should be added:
  #include "GUIslice.h"
@@ -34,6 +36,9 @@ The above variables include arrays for certain data types (eg. fonts, pages and 
  #define MAX_FONT            1
  #define MAX_PAGE            1
  #define MAX_ELEM            15
+
+The GUIslice library then needs to be notified of these data structures through the <code>Init()</code> call:
+ gslc_Init(&m_gui,&m_drv,m_asPage,MAX_PAGE,m_asFont,MAX_FONT);
 
 == Creating elements ==
 == Main program loop ==
