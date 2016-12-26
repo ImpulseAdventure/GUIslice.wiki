@@ -9,12 +9,31 @@ The GUI is built with a hierarchy of data structures. From a user perspective, t
   - Pages [one or more]
     - Elements [one or more]
 
-* GUI<br />
-The <code>gslc_tsGui</code> structure contains information about the display dimensions, display driver configuration, fonts and a list of pages.
-* Pages<br />
-The <code>gslc_tsPage</code> structure contains a list of elements and other information about whether a page needs a redraw. One or more pages are added to the GUI.
-* Elements<br />
-The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements).
+; GUI
+: The <code>gslc_tsGui</code> structure contains information about the display dimensions, display driver configuration, fonts and a list of pages.
+
+; Pages
+: The <code>gslc_tsPage</code> structure contains a list of elements and other information about whether a page needs a redraw. One or more pages are added to the GUI.
+
+; Elements
+: The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements).
+
+== Initialization ==
+The following includes should be added:
+ #include "GUIslice.h"
+ #include "GUIslice_ex.h"
+ #include "GUIslice_drv.h"
+
+The following global variables should typically be created: (these could be renamed as one likes)
+ gslc_tsGui                  m_gui;
+ gslc_tsDriver               m_drv;
+ gslc_tsFont                 m_asFont[MAX_FONT];
+ gslc_tsPage                 m_asPage[MAX_PAGE];
+ gslc_tsElem                 m_asPageElem[MAX_ELEM];
+In the above, constant #define macros are used to specify the maximum number of fonts, pages and elements that will be used in the GUI. For example:
+ #define MAX_FONT            1
+ #define MAX_PAGE            1
+ #define MAX_ELEM            15
 
 == Creating elements ==
 == Main program loop ==
