@@ -2,5 +2,5 @@ Welcome to the GUIslice wiki!
 
 * [[Installing-GUIslice-on-Arduino|Running GUIslice on Arduino]]
 * [[Installing-GUIslice-on-Raspberry-Pi|Running GUIslice on Raspberry Pi]]
-* User Guide
-* Developer Guide
+* [[User-Guide|User Guide]]
+* Developer Guide (coming soon)
