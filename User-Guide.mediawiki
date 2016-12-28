@@ -114,7 +114,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** Note that an additional call ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG) is made to indicate that the text string buffer (mstr1) is actually located in PROGMEM rather than SRAM.
   static const char mstr1[] PROGMEM = "Quit";
   pElem = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
-    (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen(mstr1),E_FONT_BTN,&CbBtnQuit);
+    (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen_P(mstr1),E_FONT_BTN,&CbBtnQuit);
   gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
 
 = Main program loop =
