@@ -80,8 +80,8 @@ To support a balance between ease of use and memory conservation, there are a co
 ** GSLC_STR_LOCAL_LEN must be set to the length of the longest string configured in the GUI (eg. 80 characters).
 ** This mode is the most wasteful, but it makes the program code easy to write.
 ** Note that the nStrBufLen parameter is not used and should be set to 0
-  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){20,60,50,10},
-    "Count:",0,E_FONT_TXT);
+  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
+    (gslc_tsRect){20,60,50,10},"Count:",0,E_FONT_TXT);
 
 * External buffer in SRAM (read-only)
 ** Typical mode for Arduino
@@ -90,8 +90,8 @@ To support a balance between ease of use and memory conservation, there are a co
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
 ** Even though the buffer is a string constant (literal), it consumes RAM because Arduino startup code copies the constant value from Flash into SRAM
   static const char mstr1[] = "Count:";
-  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){20,60,50,10},
-    mstr1,strlen(mstr1),E_FONT_TXT);
+  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
+    (gslc_tsRect){20,60,50,10},mstr1,strlen(mstr1),E_FONT_TXT);
 
 * External buffer in SRAM (read-write)
 ** Typical mode for Arduino
@@ -101,8 +101,8 @@ To support a balance between ease of use and memory conservation, there are a co
 ** The buffer is sized large enough to accommodate the longest string set during runtime.
 ** Given the read-write capability of the string, it is naturally stored in SRAM
   static const char mstr1[8] = ""; // Placeholder for counter value
-  pElem = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,(gslc_tsRect){20,60,50,10},
-    mstr1,8,E_FONT_TXT);
+  pElem = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,
+    (gslc_tsRect){20,60,50,10},mstr1,8,E_FONT_TXT);
 
 * External buffer in Flash/PROGMEM (read-only)
 ** Typical mode for Arduino
