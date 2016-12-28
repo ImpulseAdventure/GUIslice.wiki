@@ -1,14 +1,31 @@
 = Running Arduino example sketches =
 
 * Download the GUIslice library
-** From the [https://github.com/ImpulseAdventure/GUIslice GUIslice page], click "Clone or Download" and then "Download ZIP".
-** Uncompress the ZIP file to your computer and copy the <code>/arduino/gslc-ex*</code> folders to your Arduino sketches folder.
-* '''Simple installation''': This method provides an easy way to install the GUIslice library. In this method, all sketches using GUIslice will share the same GUIslice_config.h located in the library folder.
-** Copy the GUIslice library files (<code>/src/*</code>) into a GUIslice library folder (eg. <code>Arduino/libraries/GUIslice/</code>)
-* ''''Advanced installation''': In some cases, it may be desirable to change the GUIslice configuration settings between your Arduino projects/sketches. In that case, we need to copy all of the GUIslice library files into the sketch folder.
-** Copy the GUIslice library files (<code>/src/*</code>) into the sketch folder (eg. <code>gslc-ex03_ard</code>)
+** From the GUIslice page, click '''Clone or Download''' and then '''Download ZIP'''.
+** Extract the ZIP file on your computer. This will probably create a <code>GUIslice-master</code> folder on your computer (let's call this the ''GUIslice unzipped folder'').
+* Create a ''GUIslice library folder'' for Arduino
+** Create a new folder <code>GUIslice</code> inside your ''Arduino libraries folder'' (eg. <code>My Documents\Arduino\libraries\GUIslice</code>). This will be the ''GUIslice library folder''
+** Copy the source files from the unzipped folder (<code>GUIslice-master\src\*</code>) into the GUIslice library folder
+* Create GUIslice example sketches
+** Copy the GUIslice examples from the ''unzipped folder'' (<code>GUIslice-master\arduino\*</code>) into the ''Arduino sketches folder'' (eg. <code>My Documents\Arduino\</code>)
+* Modify the GUIslice config
+** Modify the GUIslice config file (<code>GUIslice_config.h</code>) located in the in the ''Arduino library folder''
+** See the section [Configuring GUIslice] for details
+* Install selected graphics and hardware libraries
+** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
+* Copy images to SD card (optional)
+** If external SD card is enabled, copy resource (images) from the ''unzipped folder'' (<code>\arduino\res</code>) into the root of the SD card
+* Run an example sketch
+** Select an example sketch to run (eg. <code>gslc-ex02_ard</code>)
+** Open the sketch, verify and upload
+
+== Independent Configuration ==
+The above installation provides the same GUIslice configuration (<code>GUIslice_config.h</code>) to all sketches. However, there may be cases where different sketches are targeting different display hardware, pinouts or other settings. In that case, the GUIslice configuration should be stored within the ''sketch folder'' instead of the ''library folder''. Since the GUIslice library requires direct access to the configuration file, the easiest way to support independent configuration is the following:
+* Remove the GUIslice library folder (from the ''Arduino libraries folder'')
+* Copy the GUIslice library to each sketch folder
+** Copy the source files from the ''unzipped folder'' (<code>GUIslice-master\src\*</code>) into the ''GUIslice example sketch folder'' (eg. <code>\Arduino\gslc-ex03_ard\</code>)
 ** After this, your Arduino sketch folder should look like:
- C:\Users\YourName\Documents\Arduino\
+ My Documents\Arduino\
    gslc-ex03_ard\
      gslc-ex03_ard.ino
      GUIslice.c
@@ -19,11 +36,7 @@
      GUIslice_drv_adagfx.h
      GUIslice_ex.c
      GUIslice_ex.h
-* Modify the GUIslice config file (<code>GUIslice_config.h</code>) in the sketch / library folder
-** See the section [[Configuring-GUIslice|Configuring GUIslice]] for details
-* Install selected graphics and hardware libraries
-** Use the Arduino IDE's Include Library -> Manage Libraries option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
-* If SD card is enabled, copy resources (images) from <code>/arduino/res</code> to the root of the SD card
-* Verify & Upload!
+* Modify the GUIslice config each of the ''GUIslice example sketch folders'' as required
+
 
 
