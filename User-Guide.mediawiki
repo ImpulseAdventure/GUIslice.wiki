@@ -71,6 +71,52 @@ Each element on a page needs to have a unique ID so that it can be located / ref
  pElem = gslc_ElemCreateBox(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
  gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
+== Creating Text Elements ==
+To support a balance between ease of use and memory conservation, there are a couple ways in which text strings can be defined in GUIslice. In most LINUX environments, the memory associated with element text strings is often a tiny fraction of the available RAM in the device, so a simplified mode (GSLC_STR_LOCAL=1) can be used.
+
+* Internal fixed-length buffer in SRAM (read-write)
+** Typical mode for LINUX
+** Every element contains a string buffer of length GSLC_STR_LOCAL_LEN whether it is a textual element or not
+** GSLC_STR_LOCAL_LEN must be set to the length of the longest string configured in the GUI (eg. 80 characters).
+** This mode is the most wasteful, but it makes the program code easy to write.
+** Note that the nStrBufLen parameter is not used and should be set to 0
+  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){20,60,50,10},
+    "Count:",0,E_FONT_TXT);
+
+* External buffer in SRAM (read-only)
+** Typical mode for Arduino
+** No memory is required inside each element structure other that buffer pointer
+** The user code provides the string buffers to the ElemCreate*() call. 
+** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
+** Even though the buffer is a string constant (literal), it consumes RAM because Arduino startup code copies the constant value from Flash into SRAM
+  static const char mstr1[] = "Count:";
+  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){20,60,50,10},
+    mstr1,strlen(mstr1),E_FONT_TXT);
+
+* External buffer in SRAM (read-write)
+** Typical mode for Arduino
+** No memory is required inside each element structure other that buffer pointer
+** The user code provides the string buffers to the ElemCreate*() call. 
+** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
+** The buffer is sized large enough to accommodate the longest string set during runtime.
+** Given the read-write capability of the string, it is naturally stored in SRAM
+  static const char mstr1[8] = ""; // Placeholder for counter value
+  pElem = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,(gslc_tsRect){20,60,50,10},
+    mstr1,8,E_FONT_TXT);
+
+* External buffer in Flash/PROGMEM (read-only)
+** Typical mode for Arduino
+** This mode uses the least SRAM and is best suited for Arduino implementations
+** No memory is required inside each element structure other that buffer pointer
+** The user code provides the string buffers to the ElemCreate*() call. 
+** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
+** The string constant/literal is not allocated space in SRAM (or copied into SRAM at startup) because the PROGMEM flag has been set
+** Note that an additional call ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG) is made to indicate that the text string buffer (mstr1) is actually located in PROGMEM rather than SRAM.
+  static const char mstr1[] PROGMEM = "Quit";
+  pElem = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
+    (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen(mstr1),E_FONT_BTN,&CbBtnQuit);
+  gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
+
 = Main program loop =
 The program's main loop should periodically call <code>glsc_Update()</code>. This call triggers a series of updates throughout the GUI.
 * Any elements that have changed on the active page may trigger a redraw event
