@@ -10,7 +10,7 @@
 ** Copy the GUIslice examples from the ''unzipped folder'' (<code>GUIslice-master\arduino\*</code>) into the ''Arduino sketches folder'' (eg. <code>My Documents\Arduino\</code>)
 * Modify the GUIslice config
 ** Modify the GUIslice config file (<code>GUIslice_config.h</code>) located in the in the ''Arduino library folder''
-** See the section [Configuring GUIslice] for details
+** See the section [[Configuring-GUIslice| Configuring GUIslice]] for details
 * Install selected graphics and hardware libraries
 ** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
 * Copy images to SD card (optional)
