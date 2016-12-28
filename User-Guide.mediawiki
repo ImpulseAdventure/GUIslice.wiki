@@ -100,7 +100,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
 ** The buffer is sized large enough to accommodate the longest string set during runtime.
 ** Given the read-write capability of the string, it is naturally stored in SRAM
-  static const char mstr1[8] = ""; // Placeholder for counter value
+  static char mstr1[8] = ""; // Placeholder for counter value
   pElem = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},mstr1,8,E_FONT_TXT);
 
