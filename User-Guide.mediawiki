@@ -84,7 +84,6 @@ To support a balance between ease of use and memory conservation, there are a co
     (gslc_tsRect){20,60,50,10},"Count:",0,E_FONT_TXT);
 
 * External buffer in SRAM (read-only)
-** Typical mode for Arduino
 ** No memory is required inside each element structure other that buffer pointer
 ** The user code provides the string buffers to the ElemCreate*() call. 
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
