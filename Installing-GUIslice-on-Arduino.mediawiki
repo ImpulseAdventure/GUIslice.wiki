@@ -20,7 +20,7 @@
 ** Open the sketch, verify and upload
 
 == Independent Configuration ==
-The above installation provides the same GUIslice configuration (<code>GUIslice_config.h</code>) to all sketches. However, there may be cases where different sketches are targeting different display hardware, pinouts or other settings. In that case, the GUIslice configuration should be stored within the ''sketch folder'' instead of the ''library folder''. Since the GUIslice library requires direct access to the configuration file, the easiest way to support independent configuration is the following:
+The above installation provides the same GUIslice configuration (<code>GUIslice_config.h</code>) to all sketches. However, there may be cases where different sketches are targeting different display hardware, pinouts or other settings. In that case, the GUIslice configuration should be stored within the ''sketch folder'' instead of the ''library folder''. However, since the GUIslice library requires direct access to the configuration file, it is actually easiest to copy all GUIslice source files into the sketch folder:
 * Remove the GUIslice library folder (from the ''Arduino libraries folder'')
 * Copy the GUIslice library to each sketch folder
 ** Copy the source files from the ''unzipped folder'' (<code>GUIslice-master\src\*</code>) into the ''GUIslice example sketch folder'' (eg. <code>\Arduino\gslc-ex03_ard\</code>)
