@@ -36,7 +36,7 @@ The above installation provides the same GUIslice configuration (<code>GUIslice_
      GUIslice_drv_adagfx.h
      GUIslice_ex.c
      GUIslice_ex.h
-* Modify the GUIslice config each of the ''GUIslice example sketch folders'' as required
+* Modify the GUIslice config in each of the ''GUIslice example sketch folders'' as required
 
 
 
