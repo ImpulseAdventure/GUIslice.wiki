@@ -77,7 +77,8 @@ To support a balance between ease of use and memory conservation, there are a co
 * Internal fixed-length buffer in SRAM (read-write)
 ** Typical mode for LINUX
 ** Every element contains a string buffer of length <code>GSLC_LOCAL_STR_LEN</code> whether it is a textual element or not
-** <code>GSLC_LOCAL_STR_LEN</code> must be set to the length of the longest string configured in the GUI (eg. 80 characters).
+** Config: <code>#define GSLC_LOCAL_STR 1</code>
+** Config: <code>GSLC_LOCAL_STR_LEN</code> must be set to the length of the longest string configured in the GUI (eg. 80 characters).
 ** This mode is the most wasteful of memory, but it makes the program code slightly easier to write as inline string literals can be used.
 ** Note that the <code>nStrBufLen</code> parameter is not used and should be set to 0
   pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
@@ -86,6 +87,7 @@ To support a balance between ease of use and memory conservation, there are a co
 * External buffer in SRAM (read-only)
 ** No memory is required inside each element structure other that buffer pointer
 ** The user code provides the string buffers to the <code>gslc_ElemCreate*()</code> call. 
+** Config: <code>#define GSLC_LOCAL_STR 0</code>
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
 ** Even though the buffer is a string constant (literal), it consumes RAM because Arduino startup code copies the constant value from Flash into SRAM
   static const char mstr1[] = "Count:";
@@ -96,6 +98,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** Typical mode for Arduino
 ** No memory is required inside each element structure other that buffer pointer
 ** The user code provides the string buffers to the <code>gslc_ElemCreate*()</code> call. 
+** Config: <code>#define GSLC_LOCAL_STR 0</code>
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
 ** The buffer is sized large enough to accommodate the longest string set during runtime.
 ** Given the read-write capability of the string, it is naturally stored in SRAM
@@ -108,6 +111,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** This mode uses the least SRAM and is best suited for Arduino implementations
 ** No memory is required inside each element structure other that buffer pointer
 ** The user code provides the string buffers to the <code>gslc_ElemCreate*()</code> call. 
+** Config: <code>#define GSLC_LOCAL_STR 0</code>
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
 ** The string constant/literal is not allocated space in SRAM (or copied into SRAM at startup) because the <code>PROGMEM</code> flag has been set
 ** Note that an additional call <code>gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG)</code> is made to indicate that the text string buffer (<code>mstr1</code>) is actually located in <code>PROGMEM</code> rather than SRAM.
