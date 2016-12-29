@@ -11,6 +11,10 @@
 * Modify the GUIslice config
 ** Modify the GUIslice config file (<code>GUIslice_config.h</code>) located in the in the ''Arduino library folder''
 ** See the section [[Configuring-GUIslice| Configuring GUIslice]] for details
+** The config file defaults to Raspberry Pi (SDL1.2). To work for Arduino, the very minimum changes required are:
+*** Comment out <code>#define DRV_DISP_SDL1</code> and uncomment <code>#define DRV_DISP_ADAGFX</code>
+*** Comment out <code>#define DRV_TOUCH_TSLIB</code> and uncomment <code>#define DRV_TOUCH_STMPE610</code>
+*** By default, the SD card support is disabled. It can be enabled via <code>#defien ADAGFX_SD_EN 1</code>
 * Install selected graphics and hardware libraries
 ** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
 * Copy images to SD card (optional)
