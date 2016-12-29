@@ -44,5 +44,5 @@ The traditional Arduino (ATmega328P) has very limited SRAM available to programs
 == Arduino-compatible CPUs with more RAM ==
 In order to support GUI projects with a larger number of elements (or inclusion of the SD library), it is recommended to select a CPU that offers more than 2KB of SRAM. The following Arduino-compatible processors offer much more SRAM:
 * ''Arduino ATmega2560'' ['''8KB''']
-* ''Cortex M0'' (eg. Adafruit Feather M0) ['''32KB''']
+* ''Cortex M0'' (eg. [https://learn.adafruit.com/adafruit-feather-m0-basic-proto/overview Adafruit Feather M0]) ['''32KB''']
 * ''Cortex M3'' (eg. STM32duino / STM32F103C8T6) ['''20KB''']
