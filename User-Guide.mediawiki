@@ -11,7 +11,7 @@ The GUI is built with a hierarchy of data structures. From a user perspective, t
 : The <code>gslc_tsPage</code> structure contains a list of elements and other information about whether a page needs a redraw. One or more pages are added to the GUI.
 
 ; Elements
-: The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements).
+: The <code>gslc_tsElem</code> structure is the basic graphical unit that makes up the user interface. An element might be a button, a text element, checkbox or an image, but it could also incorporate more advanced controls such as sliders or compound elements (that contain other elements). Each GUI element also has an associated element reference, which indicates where the data associated with the element is stored (ie. internal RAM array or external Flash / PROGMEM).
 
 By convention, GUIslice functions are prefixed with <code>gslc_*()</code>. Data structures are prefixed by <code>gslc_ts*</code> and enumerations by <code>gslc_te*</code>. Global constants are usually named <code>GSLC_*</code> or <code>DRV_*</code> (for driver config).
 
@@ -30,6 +30,7 @@ The following global variables should typically be created: (these could be rena
  gslc_tsFont                 m_asFont[MAX_FONT];
  gslc_tsPage                 m_asPage[MAX_PAGE];
  gslc_tsElem                 m_asPageElem[MAX_ELEM_PG_MAIN];
+ gslc_tsElemRef              m_asPageElemRef[MAX_ELEM_PG_MAIN];
 The above variables include arrays for certain data types (eg. fonts, pages and elements). To ensure code consistency, constant <code>#define</code> macros are recommended for specifying the maximum counts. For example, the following could be defined ahead of the instantiations above:
  #define MAX_FONT            1
  #define MAX_PAGE            1
@@ -47,7 +48,7 @@ When creating fonts, elements and pages, it is easiest to use enumerations so th
 
 = Create a page =
 Now that the GUI has been initialized, we can start by creating a page to contain the elements.
- gslc_PageAdd(&m_gui,E_PG_MAIN,m_asPageElem,MAX_ELEM_PG_MAIN);
+ gslc_PageAdd(&m_gui,E_PG_MAIN,m_asPageElem,MAX_ELEM_PG_MAIN,m_asPageElemRef,MAX_ELEM_PG_MAIN);
 
 This call adds a page (with Page ID specified by user's enumeration E_PG_MAIN) to the GUI and indicates that as many as MAX_ELEM_PG_MAIN (user enumeration) elements can be added to this page. When we add elements to this page, we will need to refer to the page ID.
 
@@ -119,6 +120,8 @@ To support a balance between ease of use and memory conservation, there are a co
   pElem = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
     (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen_P(mstr1),E_FONT_BTN,&CbBtnQuit);
   gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
+
+For even more RAM savings, look at the ElemCreate*_P() calls in ???
 
 = Main program loop =
 The program's main loop should periodically call <code>glsc_Update()</code>. This call triggers a series of updates throughout the GUI.
