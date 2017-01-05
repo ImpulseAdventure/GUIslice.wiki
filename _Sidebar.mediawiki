@@ -4,3 +4,4 @@
 ** [[Configuring-GUIslice|Configuring GUIslice]]
 * [[User-Guide|User Guide]]
 * [[Developer-Guide|Developer Guide]]
+* [[API-Reference|API Reference]]
