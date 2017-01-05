@@ -121,7 +121,7 @@ To support a balance between ease of use and memory conservation, there are a co
     (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen_P(mstr1),E_FONT_BTN,&CbBtnQuit);
   gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
 
-=== Storing Elements in Flash Memory ===
+== Storing Elements in Flash Memory ==
 In some cases, significant RAM savings can be made my moving read-only GUI elements to Flash memory (instead of RAM). Please see [Elements-in-Flash-Memory | Elements in Flash Memory] for details.
 
 = Main program loop =
