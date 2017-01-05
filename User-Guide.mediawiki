@@ -121,7 +121,8 @@ To support a balance between ease of use and memory conservation, there are a co
     (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen_P(mstr1),E_FONT_BTN,&CbBtnQuit);
   gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
 
-For even more RAM savings, look at the ElemCreate*_P() calls in the next section.
+=== Storing Elements in Flash Memory ===
+In some cases, significant RAM savings can be made my moving read-only GUI elements to Flash memory (instead of RAM). Please see [Elements-in-Flash-Memory | Elements in Flash Memory] for details.
 
 = Main program loop =
 The program's main loop should periodically call <code>glsc_Update()</code>. This call triggers a series of updates throughout the GUI.
