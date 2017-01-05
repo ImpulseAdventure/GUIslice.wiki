@@ -1,4 +1,4 @@
-The GUIslice source code has been instrumented with <code>doxygen</code> markup to support generation of API documentation. The latest API document in PDF format (<code>GUIslice_ref-v*.zip</code>) is generally attached to each [https://github.com/ImpulseAdventure/GUIslice/releases/latest GUIslice release] and can be downloaded directly from there.
+The GUIslice source code has been instrumented with <code>doxygen</code> markup to support generation of API documentation. The latest API document in PDF format (<code>GUIslice_ref-v*.pdf</code>) is generally attached to each [https://github.com/ImpulseAdventure/GUIslice/releases/latest GUIslice release] and can be downloaded directly from there.
 
 = Generating API documentation =
 The API document can also be generated in LINUX with the following commands:
