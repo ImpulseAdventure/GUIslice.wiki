@@ -7,7 +7,7 @@
 
 = Troubleshooting for ARM Cortex =
 == Issues during compile ==
-* <code>Adafruit_GFX.cpp:44:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]</code>
+* <code>Adafruit_GFX.cpp:44:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]</code> in <code>#define pgm_read_word...</code>
 ** This warning comes from the Adafruit-GFX library when compiled for ARM CPUs and can be ignored.
 
 = Troubleshooting for Raspberry Pi =
