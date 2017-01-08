@@ -103,7 +103,7 @@ When interfacing with an external display, it is important to know what graphics
 
 = Board Pinout Connections =
 == Shield Connections ==
-* Adafruit 2.8" Touch Shield
+* ''Adafruit 2.8" Touch Shield''
   #define ADAGFX_PIN_CS    10
   #define ADAGFX_PIN_DC     9
   #define ADAGFX_PIN_RST    0
@@ -112,3 +112,28 @@ When interfacing with an external display, it is important to know what graphics
   #define ADAGFX_PIN_CLK
   #define ADAGFX_PIN_SDCS   4
 == Breakout board Connections ==
+Breakout boards don't require a specific set of pin connections. Nonetheless, not all CPU pins are available. The following are some example pin assignments that have been tested to work:
+* ''Adafruit 2.2" TFT Breakout'' -> ''Arduino Pro Mini''
+  #define ADAGFX_PIN_CS    10
+  #define ADAGFX_PIN_DC     9
+  #define ADAGFX_PIN_RST    8
+  #define ADAGFX_PIN_MOSI
+  #define ADAGFX_PIN_MISO
+  #define ADAGFX_PIN_CLK
+  #define ADAGFX_PIN_SDCS   4
+* ''Adafruit 2.2" TFT Breakout'' -> ''ATmega2560''
+  #define ADAGFX_PIN_CS    53
+  #define ADAGFX_PIN_DC    47
+  #define ADAGFX_PIN_RST   49
+  #define ADAGFX_PIN_MOSI
+  #define ADAGFX_PIN_MISO
+  #define ADAGFX_PIN_CLK
+  #define ADAGFX_PIN_SDCS  48
+* ''Adafruit 2.2" TFT Breakout'' -> ''Feather M0''
+  #define ADAGFX_PIN_CS    10
+  #define ADAGFX_PIN_DC     9
+  #define ADAGFX_PIN_RST   11
+  #define ADAGFX_PIN_MOSI
+  #define ADAGFX_PIN_MISO
+  #define ADAGFX_PIN_CLK
+  #define ADAGFX_PIN_SDCS   4
