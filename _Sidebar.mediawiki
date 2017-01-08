@@ -5,3 +5,4 @@
 * [[User-Guide|User Guide]]
 * [[Developer-Guide|Developer Guide]]
 * [[API-Reference|API Reference]]
+* [[Troubleshooting|Troubleshooting]]
