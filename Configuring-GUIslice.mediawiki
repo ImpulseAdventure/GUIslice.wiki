@@ -102,6 +102,8 @@ When interfacing with an external display, it is important to know what graphics
 |}
 
 = Board Pinout Connections =
+The <code>GUIslice_config.h</code> file has a section that specifies the pin mapping between the CPU and the display board. These will need to be customized for your particular devices. The following describes a number of example setups for boards and CPUs that have been tested.
+
 == Shield Connections ==
 * ''Adafruit 2.8" Touch Shield''
   #define ADAGFX_PIN_CS    10
