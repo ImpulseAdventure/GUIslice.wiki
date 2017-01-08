@@ -2,6 +2,10 @@ The following lists a few features and improvements that I would like to add to 
 
 = Core Library =
 * Move the background into its own element
+* Scroll bar widget
+** Can probably base it off of XSlider widget
+* Reduce flicker on slow displays
+** There may be some cases where overdraw can be reduced
 
 = Arduino Operation =
 * Debugging output to Serial
