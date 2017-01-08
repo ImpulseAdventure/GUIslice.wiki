@@ -104,7 +104,12 @@ When interfacing with an external display, it is important to know what graphics
 = Board Pinout Connections =
 The <code>GUIslice_config.h</code> file has a section that specifies the pin mapping between the CPU and the display board. These will need to be customized for your particular devices. The following describes a number of example setups for boards and CPUs that have been tested.
 
-== Shield Connections ==
+== Board Configuration for Raspberry Pi ==
+No specific board configuration is required for SDL.
+
+== Board Configuration for Arduino / Feather ==
+
+=== Shield Connections ===
 * ''Adafruit 2.8" Touch Shield''
   #define ADAGFX_PIN_CS    10
   #define ADAGFX_PIN_DC     9
@@ -113,7 +118,8 @@ The <code>GUIslice_config.h</code> file has a section that specifies the pin map
   #define ADAGFX_PIN_MISO
   #define ADAGFX_PIN_CLK
   #define ADAGFX_PIN_SDCS   4
-== Breakout board Connections ==
+
+=== Breakout board Connections ===
 Breakout boards don't require a specific set of pin connections. Nonetheless, not all CPU pins are available. The following are some example pin assignments that have been tested to work:
 * ''Adafruit 2.2" TFT Breakout'' -> ''Arduino Pro Mini''
   #define ADAGFX_PIN_CS    10
