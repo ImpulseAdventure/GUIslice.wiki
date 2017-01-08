@@ -1,13 +1,21 @@
 The following lists a few features and improvements that I would like to add to GUIslice. If you are a developer and are interested in submitting code to the project, I would be very grateful!
 
-= Core Library =
+= Bugs =
+Please file bug reports in the GitHub issues at: https://github.com/ImpulseAdventure/GUIslice/issues
+
+= Features Requests / Improvements =
+
+== Core Library ==
 * Move the background into its own element
 * Scroll bar widget
 ** Can probably base it off of XSlider widget
 * Reduce flicker on slow displays
 ** There may be some cases where overdraw can be reduced
+* Polygon drawing primitive
+* Rounded rects / Arcs drawing primitives
+* Enhance compound element (tsXSelNum) usage of common event passing system
 
-= Arduino Operation =
+== Arduino Operation ==
 * Debugging output to Serial
 ** Currently, the code calls <code>debug_print()</code> at various points when error conditions are encountered. The default is to output to <code>stderr</code> (suitable for LINUX/Raspberry Pi operation). However, in the context of Arduino, <code>Serial</code> is the desirable target.
 ** Unfortunately, the *.c files (such as <code>GUIslice.c</code>) won't have the context to access the global Serial object.
@@ -21,4 +29,5 @@ The following lists a few features and improvements that I would like to add to 
 
 
 
-= LINUX Operation =
+== LINUX Operation ==
+* Keypress handler
