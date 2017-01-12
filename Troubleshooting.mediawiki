@@ -1,3 +1,26 @@
+= General Troubleshooting =
+* Ensure that debug/error messages are enabled
+** In <code>GUIslice_config.h</code>: <code>#define DEBUG_ERR 1</code>
+** In user code: call <code>gslc_InitDebug()</code> and provide link to user-supplied character output function (eg. <code>DebugOut(char ch)</code>). See below for examples.
+
+== Enabling debug messages for Arduino ==
+Define an output function:
+  static int16_t DebugOut(char ch) { Serial.write(ch); return 0; }
+Then, at the start of the initialization:
+  Serial.begin(9600);  
+  gslc_InitDebug(&DebugOut);
+Note that in the case of the Feather M0 or Cortex M0, it appears that a 1 second delay may be required before the serial port connection to the Arduino IDE captures messages. Therefore for debugging purposes, it may be advisable to add a <code>delay(1000);</code> after the <code>InitDebug()</code>.
+
+== Enabling debug messages for Raspberry Pi ==
+Define an output function:
+  static int16_t DebugOut(char ch) { fputc(ch,stderr); return 0; }
+Then, at the start of the initialization:
+  gslc_InitDebug(&DebugOut);
+
+== Testing debug messages
+To ensure that debug messaging is working, add the following after the InitDebug():
+  GSLC_DEBUG_PRINT("Test\n",0);
+
 = Troubleshooting for Arduino =
 == Issues during compile ==
 * <code>error: unknown type name 'SDL_Rect'"</code>
