@@ -28,6 +28,8 @@ To ensure that debug messaging is working, add the following after the InitDebug
 * <code>fatal error: GUIslice_drv_sdl.h: No such file or directory</code>
 ** This error indicates that the config file has enabled the SDL driver (intended for LINUX). Edit <code>GUIslice_config.h</code> and ensure that <code>DRV_DISP_SDL*</code> are commented out and that <code>DRV_DISP_ADAGFX</code> is uncommented.
 == Issues during runtime ==
+* All I see is a white screen
+** Ensure that debug messages are enabled (see above) as it is likely that an error has stopped further program execution.
 * <code>ERROR: InitTouch() failed in touch driver init</code>
 ** The configured touch device couldn't startup correctly. Ensure that the right touch driver has been selected in the config (<code>DRV_TOUCH_*</code>). If no touch capability is present, select <code>DRV_TOUCH_NONE</code>.
 * My images are not showing
