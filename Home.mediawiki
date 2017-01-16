@@ -9,3 +9,4 @@ GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but c
 * [[Developer-Guide|Developer Guide]]
 * [[API Reference|API Reference]]
 * [[Troubleshooting|Troubleshooting]]
+* [https://github.com/ImpulseAdventure/GUIslice/releases Revision History]
