@@ -21,6 +21,11 @@ Then, at the start of the initialization:
 To ensure that debug messaging is working, add the following after the InitDebug():
   GSLC_DEBUG_PRINT("Test\n",0);
 
+= Runtime errors =
+The following lists some of the errors that may be reported during program operation and how they can be fixed.
+* <code>ERROR: DrvInit() SD init failed</code> (Arduino)
+** Indicates that the SD card device couldn't initialize. Check to see if an SD card is inserted and that the pin ADAGFX_PIN_SDCS is configured for the correct connection between the processor and the display (which contains the SD card reader).
+
 = Troubleshooting for Arduino =
 == Issues during compile ==
 * <code>error: unknown type name 'SDL_Rect'"</code>
