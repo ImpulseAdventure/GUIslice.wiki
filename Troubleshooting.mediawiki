@@ -23,8 +23,21 @@ To ensure that debug messaging is working, add the following after the InitDebug
 
 = Runtime errors =
 The following lists some of the errors that may be reported during program operation and how they can be fixed.
+
+* <code>ERROR: CollectElemAddExt() too many RAM elements (max=5)</code> (Arduino)
+** Indicates that the number of elements created exceeded the maximum configured in <code>gslc_PageAdd()</code>. To fix, increase the <code>nMaxElem</code> and <code>nMaxElemRef</code> parameters in <code>gslc_PageAdd()</code>.
+
+* <code>ERROR: PageAdd() added too many pages</code> (Arduino)
+** Indicates that the number of pages added (by PageAdd()) exceeded the maximum configured in <code>gslc_Init()</code>. To fix, increase the <code>nMaxPage</code> parameter in <code>gslc_Init()</code>.
+
+* <code>ERROR: FontAdd() added too many fonts</code> (Arduino)
+** Indicates that the number of fonts added (by FontAdd()) exceeded the maximum configured in <code>gslc_Init()</code>. To fix, increase the <code>nMaxFont</code> parameter in <code>gslc_Init()</code>.
+
 * <code>ERROR: DrvInit() SD init failed</code> (Arduino)
-** Indicates that the SD card device couldn't initialize. Check to see if an SD card is inserted and that the pin ADAGFX_PIN_SDCS is configured for the correct connection between the processor and the display (which contains the SD card reader).
+** Indicates that the SD card device couldn't initialize. Check to see if an SD card is inserted and that the pin <code>ADAGFX_PIN_SDCS</code> is configured for the correct connection between the processor and the display (which contains the SD card reader).
+
+
+
 
 = Troubleshooting for Arduino =
 == Issues during compile ==
