@@ -1,13 +1,22 @@
-== Running Raspberry Pi example ==
-This documentation is incomplete and will be updated soon
+= Running Raspberry Pi example =
+
+== Installing Prerequisites ==
+* Ensure Raspbian is configured for the display
+** The following was written for the PiTFT 2.8" display, but a similar setup should accommodate other displays (such as WaveShare)
+** [http://impulseadventure.com/elec/rpi-install-pitft.html Installing PiTFT in LINUX]
+
+* Installing SDL1.2
+** [http://impulseadventure.com/elec/rpi-install-sdl.html Installing SDL 1.2 for Raspberry Pi]
+
+* Installing tslib
+** In my experience, it seems that the native SDL touch handling is not very reliable. Instead, I recommend that the tslib library is installed instead:
+** [http://impulseadventure.com/elec/rpi-install-tslib.html Installing tslib for Raspberry Pi]
 
 * Download the GUIslice library
 ** Clone the repository
  git clone https://github.com/ImpulseAdventure/GUIslice
 * Modify the GUIslice config file (<code>GUIslice_config.h</code>) in the /src folder
 ** See the section [[Configuring-GUIslice|Configuring GUIslice]] for details
-* Install selected graphics and hardware libraries
-** Refer to [http://www.impulseadventure.com/elec/rpi-install-sdl.html Installing SDL on Raspberry Pi] for SDL1.2 or SDL2. More documentation to come
 * Compile the examples<br />
  cd tests
  make all
