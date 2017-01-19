@@ -12,11 +12,14 @@
 ** In my experience, it seems that the native SDL touch handling is not very reliable. Instead, I recommend that the tslib library is installed instead:
 ** [http://impulseadventure.com/elec/rpi-install-tslib.html Installing tslib for Raspberry Pi]
 
+== Installing GUIslice ==
 * Download the GUIslice library
 ** Clone the repository
  git clone https://github.com/ImpulseAdventure/GUIslice
 * Modify the GUIslice config file (<code>GUIslice_config.h</code>) in the /src folder
 ** See the section [[Configuring-GUIslice|Configuring GUIslice]] for details
+
+== Running GUIslice ==
 * Compile the examples<br />
  cd tests
  make all
