@@ -50,6 +50,7 @@ The following lists some of the errors that may be reported during program opera
 ** This error indicates that the Arduino IDE is attempting to include and compile the LINUX SDL drivers. Ensure the <code>GUIslice_drv_sdl.*</code> files are removed from the Arduino library / Sketch folder before compiling.
 * <code>fatal error: GUIslice_drv_sdl.h: No such file or directory</code>
 ** This error indicates that the config file has enabled the SDL driver (intended for LINUX). Edit <code>GUIslice_config.h</code> and ensure that <code>DRV_DISP_SDL*</code> are commented out and that <code>DRV_DISP_ADAGFX</code> is uncommented.
+** This error can also indicate that the Arduino IDE is attempting to include and compile the LINUX SDL drivers. Ensure the <code>GUIslice_drv_sdl.*</code> files are removed from the Arduino library / Sketch folder before compiling.
 == Issues during runtime ==
 * All I see is a white screen
 ** Ensure that debug messages are enabled (see above) as it is likely that an error has stopped further program execution.
