@@ -1,6 +1,10 @@
 = Configuring GUIslice_config.h =
 There a number of settings that must be configured in order for GUIslice to access your display hardware. All user-configurable settings are located in the <code>GUIslice_config.h</code>. Modify a copy of this config file within your project or sketch folder.
 
+A GUIslice configuration guide spreadsheet is now available:
+* See the "GUIslice_config_guide.xlsx" file in the project "docs" folder:
+* [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_config_guide.xlsx GUIslice Config Spreadsheet]
+
 == Config graphics library ==
 The graphics library provides an interface for user code to the underlying graphics hardware. Some graphics libraries include advanced drawing capabilities while others are just wrappers to other hardware-specific libraries.
 In the config file, only one <code>DRV_DISP_*</code> should be defined. The following graphics libraries are supported:
