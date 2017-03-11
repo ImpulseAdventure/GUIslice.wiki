@@ -32,14 +32,14 @@ In order to use SDL, a number of LINUX device settings must be configured. A typ
 ** This defines the framebuffer that SDL will be writing into. Typically set to <code>fb1</code> but could also be <code>fb0</code>. Most framebuffer-based displays (such as ''PiTFT'') work with <code>fb1</code>.
 * <code>#define GSLC_DEV_TOUCH "/dev/input/touchscreen"</code>
 ** This defines the touch input device that SDL uses. Note that more reliable touchscreen tracking may be possible when using an external touch driver such as ''tslib'' instead of ''SDL'' (see below).
-* <code>#define DRV_SDL_FIX_START</code>
-** Unfortunately, the ''SDL1.2'' library has a bug/sensitivity in how it handles programs "cleaning up" after themselves. If a program aborts without cleaning up nicely first, the graphics display may appear to be hung. GUIslice provides an optional workaround (enabled by <code>#define DRV_SDL_FIX_START</code>) that attempts to unlock any cases where SDL didn't clean up the terminal from the previous execution.
+* <code>#define DRV_SDL_FIX_START 1</code>
+** Unfortunately, the ''SDL1.2'' library has a bug/sensitivity in how it handles programs "cleaning up" after themselves. If a program aborts without cleaning up nicely first, the graphics display may appear to be hung. GUIslice provides an optional workaround (enabled by <code>#define DRV_SDL_FIX_START 1</code>) that attempts to unlock any cases where SDL didn't clean up the terminal from the previous execution.
 
 === Configuring display hardware for Adafruit-GFX ===
-The specific display hardware must be selected to match the onboard driver chip. The currently supported hardware libraries are:
-* <code>#define DRV_DISP_ADAGFX_ILI9341</code>
+The specific display hardware must be selected to match the onboard driver chip. The currently supported hardware libraries are listed below. Set one of the following defines to <code>1</code> and the rest to <code>0</code>.
+* <code>#define DRV_DISP_ADAGFX_ILI9341 1</code>
 ** GUIslice uses Adafruit-ILI9341 library to access a display using the ILI9341 driver chip. You can either install "Adafruit ILI9341" directly from the Arduino IDE Library Manager or download from [https://github.com/adafruit/Adafruit_ILI9341 Github].
-* <code>#define DRV_DISP_ADAGFX_SSD1306</code>
+* <code>#define DRV_DISP_ADAGFX_SSD1306 1</code>
 ** GUIslice uses Adafruit-SSD1306 library to access a display using the SSD1306 driver chip. You can either install "Adafruit SSD1306" directly from the Arduino IDE Library Manager or download from [https://github.com/adafruit/Adafruit_SSD1306 Github].
 
 See the table below for the appropriate <code>DRV_DISP_ADAGFX_*</code> line to define.
@@ -50,24 +50,24 @@ Support for an external SPI-based SD card reader is enabled by <code>#define ADA
 
 
 == Config touch hardware ==
-A touchscreen display often incorporates a separate graphics driver chip from the touchscreen chip. Some touch driver chips support resistive displays while others support capacitive displays. If the display does not include touch support, it is possible to run GUIslice with no touch driver. Touch libraries are specified by uncommenting a single <code>DRV_TOUCH_*</code> in the config file. It is important to select the mode that matches the touch driver chip on the board. At this time, the following touch driver modes are supported for Arduino:
-* <code>#define DRV_TOUCH_NONE</code>
+A touchscreen display often incorporates a separate graphics driver chip from the touchscreen chip. Some touch driver chips support resistive displays while others support capacitive displays. If the display does not include touch support, it is possible to run GUIslice with no touch driver. Touch libraries are specified by uncommenting a single <code>DRV_TOUCH_*</code> in the config file. It is important to select the mode that matches the touch driver chip on the board. At this time, the following touch driver modes are supported for Arduino. Set one of the following defines to <code>1</code> and the rest to <code>0</code>.:
+* <code>#define DRV_TOUCH_NONE 1</code>
 ** GUIslice does not enable touchscreen functionality
-* <code>#define DRV_TOUCH_ADA_STMPE610</code>
+* <code>#define DRV_TOUCH_ADA_STMPE610 1</code>
 ** GUIslice uses Adafruit-STMPE610 library to access the touch input using the STMPE610 driver chip. You can either install "Adafruit STMPE610" directly from the Arduino IDE Library Manager or download from [https://github.com/adafruit/Adafruit_STMPE610 Github].
-* <code>#define DRV_TOUCH_ADA_FT6206</code>
+* <code>#define DRV_TOUCH_ADA_FT6206 1</code>
 ** GUIslice uses Adafruit-FT6206 library to access the touch input using the FT6206 driver chip. You can either install "Adafruit FT6206" directly from the Arduino IDE Library Manager or download from [https://github.com/adafruit/Adafruit_FT6206_Library Github].
 
 === Configuring touch hardware for SDL ===
-* <code>#define DRV_TOUCH_IN_DISP</code>
+* <code>#define DRV_TOUCH_IN_DISP 1</code>
 ** ...
 
 === Configuring touch hardware for Adafruit STMPE610 ===
-Uncomment one of the following:
-* <code>#define ADATOUCH_I2C_HW</code>: Use I2C hardware interface.
+Set one of the following to <code>1</code> and the remainder to <code>0</code>:
+* <code>#define ADATOUCH_I2C_HW 1</code>: Use I2C hardware interface.
 ** Specify the I2C address with <code>#define ADATOUCH_I2C_ADDR 0x41</code> (change 0x41 to match your device)
-* <code>#define ADATOUCH_SPI_HW</code>: TODO - Use SPI hardware interface
-* <code>#define ADATOUCH_SPI_SW</code>: TODO - Use SPI software interface
+* <code>#define ADATOUCH_SPI_HW 1</code>: TODO - Use SPI hardware interface
+* <code>#define ADATOUCH_SPI_SW 1</code>: TODO - Use SPI software interface
 
 == General Configuration ==
 A few configuration options are common to all graphics modes. ...
