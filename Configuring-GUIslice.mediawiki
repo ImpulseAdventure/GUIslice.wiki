@@ -3,7 +3,7 @@ There a number of settings that must be configured in order for GUIslice to acce
 
 A GUIslice configuration guide spreadsheet is now available:
 * See the "GUIslice_config_guide.xlsx" file in the project "docs" folder:
-* [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_config_guide.xlsx GUIslice Config Spreadsheet]
+* [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_config_guide.xlsx GUIslice Config Spreadsheet] (click on Download or View Raw to open the Excel file)
 
 == Config graphics library ==
 The graphics library provides an interface for user code to the underlying graphics hardware. Some graphics libraries include advanced drawing capabilities while others are just wrappers to other hardware-specific libraries.
