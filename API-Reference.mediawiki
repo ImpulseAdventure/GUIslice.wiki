@@ -2,7 +2,7 @@ The GUIslice source code has been instrumented with ''doxygen'' markup to suppor
 
 = Generating API documentation =
 The API document can also be generated in LINUX with the following commands:
-  cd guislice
+  cd GUIslice
   doxygen doxygen.conf
   cd docs/latex
   pdflatex refman.tex
