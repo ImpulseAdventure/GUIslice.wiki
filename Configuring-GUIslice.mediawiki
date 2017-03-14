@@ -1,8 +1,8 @@
 = Configuring GUIslice_config.h =
-There a number of settings that must be configured in order for GUIslice to access your display hardware. All user-configurable settings are located in the <code>GUIslice_config.h</code>. Modify a copy of this config file within your project or sketch folder.
+There a number of settings that must be configured in order for GUIslice to access your display hardware. All user-configurable settings are located in the <code>GUIslice_config.h</code> file. Each setting is configured with <code>#define</code> assignments. Modify a copy of this config file to match your CPU, display and board settings.
 
 A GUIslice configuration guide spreadsheet is now available:
-* See the "GUIslice_config_guide.xlsx" file in the project "docs" folder:
+* See the "GUIslice_config_guide.xlsx" Excel spreadsheet in the project "docs" folder:
 * [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_config_guide.xlsx GUIslice Config Spreadsheet] (click on Download or View Raw to open the Excel file)
 
 == Config graphics library ==
