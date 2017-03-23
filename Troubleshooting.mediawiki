@@ -21,28 +21,20 @@ Then, at the start of the initialization:
 To ensure that debug messaging is working, add the following after the InitDebug():
   GSLC_DEBUG_PRINT("Test\n",0);
 
-= Runtime errors =
+= Runtime errors (Common) =
 The following lists some of the errors that may be reported during program operation and how they can be fixed.
 
-* <code>ERROR: CollectElemAdd() too many element references (max=#)</code> (Arduino)
+* <code>ERROR: CollectElemAdd() too many element references (max=#)</code>
 ** Indicates that the total number of elements created exceeded the maximum configured in <code>gslc_PageAdd()</code>. To fix, increase the <code>nMaxElemRef</code> parameter in <code>gslc_PageAdd()</code>.
 
-* <code>ERROR: CollectElemAddExt() too many RAM elements (max=#)</code> (Arduino)
+* <code>ERROR: CollectElemAddExt() too many RAM elements (max=#)</code>
 ** Indicates that the number of elements created in RAM exceeded the maximum configured in <code>gslc_PageAdd()</code>. To fix, increase the <code>nMaxElem</code> parameter in <code>gslc_PageAdd()</code>.
 
-* <code>ERROR: PageAdd() added too many pages</code> (Arduino)
+* <code>ERROR: PageAdd() added too many pages</code>
 ** Indicates that the number of pages added (by <code>gslc_PageAdd()</code>) exceeded the maximum configured in <code>gslc_Init()</code>. To fix, increase the <code>nMaxPage</code> parameter in <code>gslc_Init()</code>.
 
-* <code>ERROR: FontAdd() added too many fonts</code> (Arduino)
+* <code>ERROR: FontAdd() added too many fonts</code>
 ** Indicates that the number of fonts added (by <code>gslc_FontAdd()</code>) exceeded the maximum configured in <code>gslc_Init()</code>. To fix, increase the <code>nMaxFont</code> parameter in <code>gslc_Init()</code>.
-
-* <code>ERROR: DrvInit() SD init failed</code> (Arduino)
-** Indicates that the SD card device couldn't initialize. Check to see if an SD card is inserted and that the pin <code>ADAGFX_PIN_SDCS</code> is configured for the correct connection between the processor and the display (which contains the SD card reader).
-
-* <code>ERROR: DrvDrawBmp24FromSD() file not found [?]</code> (Arduino)
-** Indicates that the file path to the image on the SD card appears incorrect.
-
-
 
 = Troubleshooting for Arduino =
 == Issues during compile ==
@@ -55,6 +47,10 @@ The following lists some of the errors that may be reported during program opera
 ** Ensure that debug messages are enabled (see above) as it is likely that an error has stopped further program execution.
 * <code>ERROR: InitTouch() failed in touch driver init</code>
 ** The configured touch device couldn't startup correctly. Ensure that the right touch driver has been selected in the config (<code>DRV_TOUCH_*</code>). If no touch capability is present, select <code>DRV_TOUCH_NONE</code>.
+* <code>ERROR: DrvInit() SD init failed</code> (Arduino)
+** Indicates that the SD card device couldn't initialize. Check to see if an SD card is inserted and that the pin <code>ADAGFX_PIN_SDCS</code> is configured for the correct connection between the processor and the display (which contains the SD card reader).
+* <code>ERROR: DrvDrawBmp24FromSD() file not found [?]</code> (Arduino)
+** Indicates that the file path to the image on the SD card appears incorrect.
 * My images are not showing
 ** Ensure that the SD card support is enabled. <code>#define ADAGFX_SD_EN 1</code> in GUIslice_config.h
 
@@ -65,4 +61,7 @@ The following lists some of the errors that may be reported during program opera
 ** This warning comes from the Adafruit-GFX library when compiled for ARM CPUs and can be ignored.
 
 = Troubleshooting for Raspberry Pi =
-TBD
+== Issues during runtime ==
+* <code>Couldnt load module input / No raw modules loaded. / ERROR: ts_config() failed</code> (LINUX)
+** Indicates that the touchscreen library (tslib) could not initialize correctly.
+** Check that the paths provided in the user code environment variable setup are valid. For example, check that <code>TSLIB_PLUGINDIR</code> is set to the correct path (eg. <code>/usr/lib/arm-linux-gnueabihf/ts0</code> or <code>/usr/local/lib/ts</code>).
