@@ -50,7 +50,10 @@ Support for an external SPI-based SD card reader is enabled by <code>#define ADA
 
 
 == Config touch hardware ==
-A touchscreen display often incorporates a separate graphics driver chip from the touchscreen chip. Some touch driver chips support resistive displays while others support capacitive displays. If the display does not include touch support, it is possible to run GUIslice with no touch driver. Touch libraries are specified by uncommenting a single <code>DRV_TOUCH_*</code> in the config file. It is important to select the mode that matches the touch driver chip on the board. At this time, the following touch driver modes are supported for Arduino. Set one of the following defines to <code>1</code> and the rest to <code>0</code>.:
+A touchscreen display often incorporates a separate graphics driver chip from the touchscreen chip. Some touch driver chips support resistive displays while others support capacitive displays. If the display does not include touch support, it is possible to run GUIslice with no touch driver. Touch libraries are specified by uncommenting a single <code>DRV_TOUCH_*</code> in the config file.
+
+=== Configuring touch hardware for Arduino ===
+It is important to select the mode that matches the touch driver chip on the board. At this time, the following touch driver modes are supported for Arduino. Set one of the following defines to <code>1</code> and the rest to <code>0</code>.:
 * <code>#define DRV_TOUCH_NONE 1</code>
 ** GUIslice does not enable touchscreen functionality
 * <code>#define DRV_TOUCH_ADA_STMPE610 1</code>
@@ -58,7 +61,7 @@ A touchscreen display often incorporates a separate graphics driver chip from th
 * <code>#define DRV_TOUCH_ADA_FT6206 1</code>
 ** GUIslice uses Adafruit-FT6206 library to access the touch input using the FT6206 driver chip. You can either install "Adafruit FT6206" directly from the Arduino IDE Library Manager or download from [https://github.com/adafruit/Adafruit_FT6206_Library Github].
 
-=== Configuring touch hardware for SDL ===
+=== Configuring touch hardware for Raspberry Pi / LINUX ===
 When using Raspberry Pi, you have two options for touch driver support: native SDL or tslib (libts).
 In the config file, add the appropriate defines according to the driver selected:
 * Native SDL:
