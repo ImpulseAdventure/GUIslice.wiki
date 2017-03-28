@@ -59,8 +59,14 @@ A touchscreen display often incorporates a separate graphics driver chip from th
 ** GUIslice uses Adafruit-FT6206 library to access the touch input using the FT6206 driver chip. You can either install "Adafruit FT6206" directly from the Arduino IDE Library Manager or download from [https://github.com/adafruit/Adafruit_FT6206_Library Github].
 
 === Configuring touch hardware for SDL ===
-* <code>#define DRV_TOUCH_IN_DISP 1</code>
-** ...
+When using Raspberry Pi, you have two options for touch driver support: native SDL or tslib (libts).
+In the config file, add the appropriate defines according to the driver selected:
+* Native SDL:
+** <code>#define DRV_TOUCH_SDL</code>
+** <code>#define DRV_TOUCH_IN_DISP 1</code>
+* tslib:
+** <code>#define DRV_TOUCH_TSLIB</code>
+** Also ensure that the environment variable paths have been set correctly in your program. Please refer to the `UserInitEnv()` function in the GUIslice example programs.
 
 === Configuring touch hardware for Adafruit STMPE610 ===
 Set one of the following to <code>1</code> and the remainder to <code>0</code>:
@@ -68,6 +74,10 @@ Set one of the following to <code>1</code> and the remainder to <code>0</code>:
 ** Specify the I2C address with <code>#define ADATOUCH_I2C_ADDR 0x41</code> (change 0x41 to match your device)
 * <code>#define ADATOUCH_SPI_HW 1</code>: TODO - Use SPI hardware interface
 * <code>#define ADATOUCH_SPI_SW 1</code>: TODO - Use SPI software interface
+
+=== Configuring touch hardware for Adafruit FT6206 ===
+Only one parameter is required for the FT6206 touch driver:
+* <code>#define ADATOUCH_SENSITIVITY 40</code>: Define the sensitivity of the capacitive touch display
 
 == General Configuration ==
 A few configuration options are common to all graphics modes. ...
@@ -93,20 +103,22 @@ When interfacing with an external display, it is important to know what graphics
 | SSD1306  || <code>DRV_DISP_ADAGFX_SSD1306</code>
 | * [https://www.adafruit.com/products/326 Monochrome <nowiki>0.96"</nowiki> 128x64 OLED]<br />
 * [https://www.adafruit.com/products/661 Monochrome <nowiki>0.96"</nowiki> 128x32 OLED]
-| Soon  || No
+| Yes|| Yes
 |-
 | PCD8544 || ?
 | * [https://www.adafruit.com/products/338 Nokia 5110 LCD]
 | ? || No
 |-
-| ST7735S || ?
+| ST7735S || <code>DRV_DISP_ADAGFX_ST7735</code>
 | * [https://www.adafruit.com/products/358 <nowiki>1.8"</nowiki> TFT128x160 TFT LCD]<br />
 * <nowiki>1.44"</nowiki> 128x128 SPI TFT LCD
-| ? || No
+| Yes || Yes
 |}
 
 = Board Pinout Connections =
 The <code>GUIslice_config.h</code> file has a section that specifies the pin mapping between the CPU and the display board. These will need to be customized for your particular devices. The following describes a number of example setups for boards and CPUs that have been tested.
+
+For a more complete listing, please refer to the [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_config_guide.xlsx GUIslice Config Spreadsheet]
 
 == Board Configuration for Raspberry Pi ==
 No specific board configuration is required for SDL.
