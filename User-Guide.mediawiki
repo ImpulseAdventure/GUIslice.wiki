@@ -4,6 +4,8 @@ The GUI is built with a hierarchy of data structures. From a user perspective, t
   - Pages [one or more]
     - Elements [one or more]
 
+[[https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/images/GUIslice-hier.png|GUIslice Object Hierarchy]]
+
 ; GUI
 : The <code>gslc_tsGui</code> structure contains information about the display dimensions, display driver configuration, fonts and a list of pages.
 
