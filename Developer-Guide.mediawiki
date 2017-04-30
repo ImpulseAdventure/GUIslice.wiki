@@ -1,0 +1,5 @@
+Detailed view of GUIslice structures
+
+[[https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/images/GUIslice-arch-detail.png]]
+
+More documentation to come...
