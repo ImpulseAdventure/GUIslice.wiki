@@ -66,6 +66,9 @@ The following lists some of the errors that may be reported during program opera
 ** This error indicates that the SDL 1.2 driver has not been installed. To fix this:
 ** <code>sudo apt-get install libsdl1.2-dev</code>
 == Issues during runtime ==
+* <code>Unable to open a console terminal</code> (LINUX)
+** Usually indicates that you need to run the program as root (with <code>sudo</code>). For example:
+** <code>sudo ./test-sdl1</code>
 * <code>Couldnt load module input / No raw modules loaded. / ERROR: ts_config() failed</code> (LINUX)
 ** Indicates that the touchscreen library (tslib) could not initialize correctly.
 ** Check that the paths provided in the user code environment variable setup are valid. For example, check that <code>TSLIB_PLUGINDIR</code> is set to the correct path (eg. <code>/usr/lib/arm-linux-gnueabihf/ts0</code> or <code>/usr/local/lib/ts</code>).
