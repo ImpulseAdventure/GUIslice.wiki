@@ -5,6 +5,7 @@ GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but c
 
 * '''Support email''': guislice @ impulseadventure . com
 * [[Installing-GUIslice-on-Arduino|Running GUIslice on Arduino]]
+* [[Installing-GUIslice-on-ESP8266|Running GUIslice on ESP8266]]
 * [[Installing-GUIslice-on-Raspberry-Pi|Running GUIslice on Raspberry Pi]]
 * [[User-Guide|User Guide]]
 * [[Developer-Guide|Developer Guide]]
