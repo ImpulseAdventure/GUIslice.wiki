@@ -1,4 +1,7 @@
 = Overview of GUIslice =
+
+Return to: [[https://github.com/ImpulseAdventure/GUIslice|GUIslice GitHub repository]]
+
 GUIslice is a lightweight platform-independent GUI designed for embedded displays. The library supports creation of multiple pages of buttons, text, images, checkboxes, sliders and other graphics primitives. New UI / widget types can be created easily (see the Developer Guide). The core GUIslice library is written in pure C.
 
 GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but could also be run on other LINUX CPUs ('''BeagleBone''') and Arduino adaptations ('''STM32duino''', '''ESP8266 / NodeMCU''', '''Adafruit Feather M0''', etc.). LINUX operation supports framebuffer-based displays without X-windows / X11. GUIslice supports touchscreen control (both resistive and capacitive) but could also run in a display-only mode.
@@ -15,3 +18,12 @@ GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but c
 * [https://github.com/ImpulseAdventure/GUIslice/releases Revision History]
 
 Users are welcomed to edit/add to this wiki!
+
+
+=== Screenshots ===
+
+[[http://www.impulseadventure.com/elec/images/sdl_menu1.png]]
+[[http://www.impulseadventure.com/elec/images/microsdl-ex07.png]]
+[[http://www.impulseadventure.com/elec/images/guislice-ex06.png]]
+[[http://www.impulseadventure.com/elec/images/guislice-ex08.png]]
+[[http://www.impulseadventure.com/elec/images/guislice-ctrl2.png]]
