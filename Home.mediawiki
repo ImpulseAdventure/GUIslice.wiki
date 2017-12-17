@@ -1,6 +1,6 @@
 = Overview of GUIslice =
 
-Return to: [[https://github.com/ImpulseAdventure/GUIslice|GUIslice GitHub repository]]
+Return to: [https://github.com/ImpulseAdventure/GUIslice GUIslice GitHub repository]
 
 GUIslice is a lightweight platform-independent GUI designed for embedded displays. The library supports creation of multiple pages of buttons, text, images, checkboxes, sliders and other graphics primitives. New UI / widget types can be created easily (see the Developer Guide). The core GUIslice library is written in pure C.
 
