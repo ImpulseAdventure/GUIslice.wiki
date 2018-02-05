@@ -36,6 +36,11 @@ The following lists some of the errors that may be reported during program opera
 * <code>ERROR: FontAdd() added too many fonts</code>
 ** Indicates that the number of fonts added (by <code>gslc_FontAdd()</code>) exceeded the maximum configured in <code>gslc_Init()</code>. To fix, increase the <code>nMaxFont</code> parameter in <code>gslc_Init()</code>.
 
+* <code>ERROR: undefined reference to `gslc_Drv...'</code>
+** Indicates that the driver specified in `DRV_DISP_*` doesn't appear to support the detected device platform type (eg. Arduino, ESP8266, etc.).
+** Please refer to the '''Device Configuration''' table ('' '''TODO''': Add link'').
+
+
 = Troubleshooting for Arduino =
 == Issues during compile ==
 * <code>error: unknown type name 'SDL_Rect'"</code>
