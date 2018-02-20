@@ -7,7 +7,7 @@
 ** Copy the source files from the unzipped folder (<code>GUIslice-master\src\*</code>) into the GUIslice library folder.
 * Install selected graphics and hardware libraries
 ** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
-* NOTE: Soon, GUIslice will be added to the Arduino Library Manager which will mean the installation can be as simple as searching for '''GUIslice''' and clicking ''Install'' in the manager interface
+* NOTE: Soon, GUIslice will be added to the Arduino Library Manager. This should enable installation using the Arduino IDE via the <code>Sketch -> Include Library -> Manage Libraries...</code> menu option and a search for '''GUIslice'''.
 
 = Running Arduino example sketches =
 * Create GUIslice example sketches
@@ -42,17 +42,17 @@ The above installation provides the same GUIslice configuration (<code>GUIslice_
 * Modify the GUIslice config in each of the ''GUIslice example sketch folders'' as required
 
 = Arduino and Memory Consumption =
-The traditional Arduino (ATmega328P) has very limited SRAM available to programs -- 2KB. GUIslice stores the majority of its objects in SRAM as the GUI needs to update data associated with elements, pages, etc. SRAM consumption can be reduced further by locating string constants in Flash (PROGMEM). For projects that involve a relatively small number of GUI elements, the ATmega328P may be adequate.
+The traditional '''Arduino''' (ATmega328P) has very limited (read-write) SRAM available to programs: generally only 2KB. By default, GUIslice stores the majority of its objects in SRAM as the GUI needs to update data associated with elements, pages, etc. Thankfully, GUIslice offers several ways to reduce RAM consumption, through the storing of both string constants as well as GUI elements in Flash memory (<code>PROGMEM</code>). Without taking advantage of these memory optimizations, sketches with a large number of GUI elements may exceed the available RAM resources on limited SRAM devices such as the basic ATmega328P.
 
 == Using Flash-based GUI Elements ==
-A separate set of examples have been created to demonstrate the use of RAM optimizations (moving some elements into FLASH memory). These have been optimized to work on low-memory Arduino devices, but note that the code is more complex due to the need to keep strings in FLASH (PROGMEM).
+A separate set of examples have been created to demonstrate the use of RAM optimizations (moving strings and GUI elements into FLASH memory). These have been optimized to work on low-memory Arduino devices, though note that the code is more complex due to the need to use FLASH (<code>PROGMEM</code>).
 
 To see these examples, please refer to the [https://github.com/ImpulseAdventure/GUIslice/tree/master/arduino_min <code>/arduino_min</code>] folder.
 
 Please see [[Elements-in-Flash-Memory| Creating elements in Flash Memory]]
 
 == Arduino-compatible CPUs with more RAM ==
-In order to support GUI projects with a larger number of elements (or inclusion of the SD library), it is recommended to select a CPU that offers more than 2KB of SRAM. The following Arduino-compatible processors offer much more SRAM:
+In order to support GUI projects with a larger number of elements (or inclusion of the SD library), it is recommended that one select a microcontroller that offers more than 2KB of SRAM. The following Arduino-compatible processors offer considerably more SRAM:
 * ''Arduino ATmega2560'' ['''8KB''']
 * ''ESP8266 / NodeMCU'' ['''80KB''']
 * ''Cortex M0'' (eg. [https://learn.adafruit.com/adafruit-feather-m0-basic-proto/overview Adafruit Feather M0]) ['''32KB''']
