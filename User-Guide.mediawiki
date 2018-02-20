@@ -56,12 +56,12 @@ This call adds a page (with Page ID specified by user's enumeration <code>E_PG_M
 
 = Creating elements =
 
-There are a wide range of elements that can be added to a page. The most basic types are text elements and buttons. By convention, all Element Create functions return a pointer to the element that was created. This element pointer can then be used to reference the structure for further modification or styling.
+There are a wide range of elements that can be added to a page. The most basic types are text elements and buttons. By convention, all Element Create functions return a pointer to the element reference that was created. This element reference pointer can then be used to access the structure for further modification or styling.
 
- gslc_tsElem* pElem = NULL; // Temporary element for creation
+ gslc_tsElemRef* pElemRef = NULL; // Temporary element for creation
  ...
- pElem = gslc_ElemCreateBox(&m_gui,E_ELEM_BOX,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
- gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
+ pElemRef = gslc_ElemCreateBox(&m_gui,E_ELEM_BOX,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
+ gslc_ElemSetCol(&m_gui,pElemRef,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
 == Element ID assignments ==
 Each element on a page needs to have a unique ID so that it can be located / referenced later. Depending on user preference, two methods can be used for assigning element IDs:
@@ -71,8 +71,8 @@ Each element on a page needs to have a unique ID so that it can be located / ref
 
 * Automatic IDs
 ** The user requests that GUIslice assign a value automatically to the element during creation. This is useful in cases where an element is not directly access later (such as unchanging text or boxes). The constant <code>GSLC_ID_AUTO</code> is passed as the ID parameter.
- pElem = gslc_ElemCreateBox(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
- gslc_ElemSetCol(pElem,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
+ pElemRef = gslc_ElemCreateBox(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,(gslc_tsRect){10,50,300,150});
+ gslc_ElemSetCol(&m_gui,pElemRef,GSLC_COL_WHITE,GSLC_COL_BLACK,GSLC_COL_BLACK);
 
 == Creating Text Elements ==
 To support a balance between ease of use and memory conservation, there are a couple ways in which text strings can be defined in GUIslice. In most LINUX environments, the memory associated with element text strings is often a tiny fraction of the available RAM in the device, so a simplified mode (<code>#define GSLC_LOCAL_STR 1</code>) can be used.
@@ -175,21 +175,22 @@ Main loop
 Page Drawing
 * Note that element drawing order is based on creation order within the current page.
 * It is possible for elements to overlap, but note that care must then be taken to define the sequence of element creation.
-* Clipping is only enabled following call to gslc_SetClipRect()
-* The current page is redrawn with periodic calls to gslc_Update(). This automatically redraws any elements that have been marked as changed. It then follows this up with a page flip.
+* Clipping is only enabled following call to <code>gslc_SetClipRect()</code>
+* The current page is redrawn with periodic calls to <code>gslc_Update()</code>. This automatically redraws any elements that have been marked as changed. It then follows this up with a page flip.
 
 
 Element Defaults
-* The ElemCreate*() functions create a variety of objects with stylistic defaults applied (frame, fill, alignment, etc.) These can be overridden by calling the ElemSet*() functions after calling the default ElemCreate*() function.
-* Callback functions can be specified for an element's Redraw and Touch events. Setting a callback to NULL disables the callback. When a callback is specified, the default functionality is disabled.
+* The <code>ElemCreate*()</code> functions create a variety of objects with stylistic defaults applied (frame, fill, alignment, etc.) These can be overridden by calling the <code>ElemSet*()</code> functions after calling the default <code>ElemCreate*()</code> function.
+* Callback functions can be specified for an element's Redraw and Touch events. Setting a callback to <code>NULL</code> disables the callback. When a callback is specified, the default functionality is disabled.
 
 Memory Allocation
 * GUIslice is intended to be an extremely simple library framework and thus avoids any dynamic memory allocation. The caller allocates storage for these elements and then passes pointers for the storage arrays to GUIslice.
 
 Rendering Driver
 * The GUIslice core is platform-independent in that it can theoretically be extended to support a number of different graphics drivers.
-* Currently, the default driver is SDL1.2 for LINUX, but SDL2.0 (LINUX) and Adafruit-GFX (Arduino) are also supported.
-* The user must select a display driver in the GUIslice_config.h file by uncomment one of the #define GSLC_DRV_DISP_* lines and ensure the associated include file (GUIslice_drv_*) is added to the project.
+* At this time, GUIslice supports drivers for SDL1.2, SDL2, Adafruit-GFX and TFT_eSPI.
+* The user must select a display driver in the <code>GUIslice_config_*.h</code> file by uncommenting one of the <code>#define GSLC_DRV_DISP_*</code> lines and ensure the associated include file (<code>GUIslice_drv_*</code>) is added to the project.
+* A separate user configuration file is provided for LINUX (<code>GUIslice_config_linux.h</code>) and Arduino (<code>GUIslice_config_ard.h</code>). <code>GUIslice_config.h</code> is responsible for selecting the appropriate configuration file based on the device type.
 
 
 == ARCHITECTURE ==
