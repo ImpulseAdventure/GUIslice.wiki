@@ -45,14 +45,14 @@ Before outputting text to the display, at least one font needs to be defined. No
  gslc_FontAdd(&m_gui,E_FONT_TXT,"droidSans.ttf",12); // RPi
  gslc_FontAdd(&m_gui,E_FONT_TXT,"",1); // Arduino
 
-When creating fonts, elements and pages, it is easiest to use enumerations so that these structures can be referenced later. In the above, E_FONT_TXT was previously defined in the code as an enumeration:
+When creating fonts, elements and pages, it is easiest to use enumerations so that these structures can be referenced later. In the above, <code>E_FONT_TXT</code> was previously defined in the code as an enumeration:
  enum {E_FONT_TXT};
 
 = Create a page =
 Now that the GUI has been initialized, we can start by creating a page to contain the elements.
  gslc_PageAdd(&m_gui,E_PG_MAIN,m_asPageElem,MAX_ELEM_PG_MAIN,m_asPageElemRef,MAX_ELEM_PG_MAIN);
 
-This call adds a page (with Page ID specified by user's enumeration E_PG_MAIN) to the GUI and indicates that as many as MAX_ELEM_PG_MAIN (user enumeration) elements can be added to this page. When we add elements to this page, we will need to refer to the page ID.
+This call adds a page (with Page ID specified by user's enumeration <code>E_PG_MAIN</code>) to the GUI and indicates that as many as <code>MAX_ELEM_PG_MAIN</code> (user enumeration) elements can be added to this page. When we add elements to this page, we will need to refer to the page ID.
 
 = Creating elements =
 
@@ -66,7 +66,7 @@ There are a wide range of elements that can be added to a page. The most basic t
 == Element ID assignments ==
 Each element on a page needs to have a unique ID so that it can be located / referenced later. Depending on user preference, two methods can be used for assigning element IDs:
 * Manual IDs
-** The user provides a unique value (in range 0..16383) to the element creation routine. This method is most useful when code needs to access/update elements at a later point in the program (eg. counter value, button, etc.). The implementation is most easily accomplished by creating an enumeration:<br />
+** The user provides a unique value (in range <code>0..16383</code>) to the element creation routine. This method is most useful when code needs to access/update elements at a later point in the program (eg. counter value, button, etc.). The implementation is most easily accomplished by creating an enumeration:<br />
  enum {E_ELEM_BTN_QUIT,E_ELEM_TXT_COUNT,E_ELEM_PROGRESS};
 
 * Automatic IDs
@@ -84,7 +84,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** Config: <code>GSLC_LOCAL_STR_LEN</code> must be set to the length of the longest string configured in the GUI (eg. 80 characters).
 ** This mode is the most wasteful of memory, but it makes the program code slightly easier to write as inline string literals can be used.
 ** Note that the <code>nStrBufLen</code> parameter is not used and should be set to 0
-  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
+  pElemRef = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},"Count:",0,E_FONT_TXT);
 
 * External buffer in SRAM (read-only)
@@ -94,7 +94,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
 ** Even though the buffer is a string constant (literal), it consumes RAM because Arduino startup code copies the constant value from Flash into SRAM
   static const char mstr1[] = "Count:";
-  pElem = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
+  pElemRef = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},mstr1,strlen(mstr1),E_FONT_TXT);
 
 * External buffer in SRAM (read-write)
@@ -106,7 +106,7 @@ To support a balance between ease of use and memory conservation, there are a co
 ** The buffer is sized large enough to accommodate the longest string set during runtime.
 ** Given the read-write capability of the string, it is naturally stored in SRAM
   static char mstr1[8] = ""; // Placeholder for counter value
-  pElem = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,
+  pElemRef = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},mstr1,8,E_FONT_TXT);
 
 * External buffer in Flash/PROGMEM (read-only)
@@ -119,12 +119,12 @@ To support a balance between ease of use and memory conservation, there are a co
 ** The string constant/literal is not allocated space in SRAM (or copied into SRAM at startup) because the <code>PROGMEM</code> flag has been set
 ** Note that an additional call <code>gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG)</code> is made to indicate that the text string buffer (<code>mstr1</code>) is actually located in <code>PROGMEM</code> rather than SRAM.
   static const char mstr1[] PROGMEM = "Quit";
-  pElem = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
+  pElemRef = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
     (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen_P(mstr1),E_FONT_BTN,&CbBtnQuit);
   gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
 
 == Storing Elements in Flash Memory ==
-In some cases, significant RAM savings can be made by moving read-only GUI elements to Flash memory (instead of RAM). Please see [[Elements-in-Flash-Memory | Elements in Flash Memory]] for details.
+In some cases, significant RAM savings can be made by moving GUI elements to Flash memory (instead of RAM). Please see [[Elements-in-Flash-Memory | Elements in Flash Memory]] for details.
 
 = Main program loop =
 The program's main loop should periodically call <code>glsc_Update()</code>. This call triggers a series of updates throughout the GUI.
@@ -137,7 +137,7 @@ A callback function can be associated with an element's tick event handler. This
 
 == Button click events ==
 A callback function can be associated with a button's touch event handler. When a button is clicked, the function will be called, along with some additional information (such as X & Y coordinates). Example:
-  bool CbBtnQuit(void* pvGui,void *pvElem,gslc_teTouch eTouch,int nX,int nY)
+  bool CbBtnQuit(void* pvGui,void *pvElemRef,gslc_teTouch eTouch,int nX,int nY)
   {
     if (eTouch == GSLC_TOUCH_UP_IN) {
       m_bQuit = true;
@@ -145,7 +145,7 @@ A callback function can be associated with a button's touch event handler. When 
     return true;
   }
   ...
-  pElem = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
+  pElemRef = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
     (gslc_tsRect){160,80,80,40},"Quit",0,E_FONT_BTN,&CbBtnQuit);
 
 The above code will cause the <code>m_bQuit</code> variable to be set to true when the Quit button is clicked.
