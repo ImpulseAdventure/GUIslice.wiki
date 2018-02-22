@@ -1,13 +1,21 @@
 = Configuring GUIslice_config_*.h =
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, settings such as pin selection and driver selection will need modification.
 
-All user-configurable settings are located in the <code>GUIslice_config_*.h</code> files. A separate user configuration file is provided for LINUX (<code>GUIslice_config_linux.h</code>) and Arduino (<code>GUIslice_config_ard.h</code>) platforms. The <code>GUIslice_config.h</code> is responsible for selecting the appropriate configuration file based on the device type.
+All user-configurable settings are located in the <code>GUIslice_config_*.h</code> files. A separate user configuration file is provided for LINUX (<code>GUIslice_config_linux.h</code>) and Arduino (<code>GUIslice_config_ard.h</code>) platforms. The <code>GUIslice_config.h</code> is responsible for selecting the appropriate configuration file based on the detected device type.
 
 The majority of settings are configured via <code>#define</code> assignments. Modify this config file to match your CPU, display and board settings.
 
+=== General Device Mode Selection ===
+A wide range of devices have been tested with GUIslice. Although a variety of examples and graphics drivers have been developed to support these devices, not all are applicable to every device. The following table lists the examples and available graphics drivers that are recommended for a given device:
+[[https://user-images.githubusercontent.com/8510097/35789025-15e0918c-09ee-11e8-9122-676833f0c3ee.PNG|GUIslice General Configuration Modes]]
+
+From the above table, we can see that, when using an ESP8266 device, the <code>/arduino</code> examples should be used and that the <code>DRV_DISP_TFT_ESPI</code> graphics drivers is recommended (as indicated by dark green). The <code>DRV_DISP_ADAGFX</code> graphics driver is also available, but is less optimized for performance (indicated by light green).
+
+=== Example Configurations ===
 GUIslice sample configurations:
 * Please refer to the <code>/docs/GUIslice_config_guide.xlsx</code> Excel spreadsheet for some sample configurations using variety of device, screen and driver modes
 * [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_config_guide.xlsx GUIslice Config Spreadsheet] (click on Download or View Raw to open the Excel file)
+
 
 == Config graphics library ==
 The graphics library provides an interface for user code to the underlying graphics hardware. Some graphics libraries include advanced drawing capabilities while others are just wrappers to other hardware-specific libraries.
