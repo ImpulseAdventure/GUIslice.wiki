@@ -1,4 +1,12 @@
 = Installation =
+== Installing from Arduino IDE ==
+Installing a major release version of GUIslice can be done from the Arduino IDE:
+* Click on '''Sketch''' -> '''Include Library...''' -> '''Manage Libraries...'''
+* In the search bar, type: <code>GUIslice</code>
+* Select a version from the dropbox and click '''Install'''
+
+== Installing from GitHub source ==
+If you would like the most recent version of GUIslice under development, you can install the library directly from the GitHub repository:
 * Download the GUIslice library
 ** From the GUIslice page, click '''Clone or Download''' and then '''Download ZIP'''.
 ** Extract the ZIP file on your computer. This will probably create a <code>GUIslice-master</code> folder on your computer (let's call this the ''GUIslice unzipped folder'').
