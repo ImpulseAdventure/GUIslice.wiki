@@ -15,7 +15,6 @@ If you would like the most recent version of GUIslice under development, you can
 ** Copy the source files from the unzipped folder (<code>GUIslice-master\src\*</code>) into the GUIslice library folder.
 * Install selected graphics and hardware libraries
 ** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
-* NOTE: Soon, GUIslice will be added to the Arduino Library Manager. This should enable installation using the Arduino IDE via the <code>Sketch -> Include Library -> Manage Libraries...</code> menu option and a search for '''GUIslice'''.
 
 = Running Arduino example sketches =
 == Method 1: Global Configuration ==
