@@ -6,6 +6,8 @@ GUIslice is a lightweight platform-independent GUI designed for embedded display
 
 GUIslice was intended to be used with '''Raspberry Pi''' and '''Arduino''' but could also be run on other LINUX CPUs ('''BeagleBone''') and Arduino adaptations ('''STM32duino''', '''ESP8266 / NodeMCU''', '''ESP32''', '''Adafruit Feather M0''', '''nRF52''', etc.). LINUX operation supports framebuffer-based displays without X-windows / X11. GUIslice supports touchscreen control (both resistive and capacitive) but could also run in a display-only mode.
 
+Arduino users can run GUIslice in a LINUX environment as a simulator.
+
 * '''Support email''': guislice @ impulseadventure . com
 * [[Installing-GUIslice-on-Arduino|Running GUIslice on Arduino]]
 * [[Installing-GUIslice-on-ESP8266|Running GUIslice on ESP8266 / ESP32]]
