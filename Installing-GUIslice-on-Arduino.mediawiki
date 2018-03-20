@@ -1,4 +1,6 @@
-= Installation =
+= Installation: Arduino IDE =
+The following options are available for users who wish to use the '''Arduino IDE''' for development.
+
 == Installing from Arduino IDE ==
 Installing a major release version of GUIslice can be done from the Arduino IDE:
 * Click on '''Sketch''' -> '''Include Library...''' -> '''Manage Libraries...'''
@@ -15,6 +17,20 @@ If you would like the most recent version of GUIslice under development, you can
 ** Copy the source files from the unzipped folder (<code>GUIslice-master\src\*</code>) into the GUIslice library folder.
 * Install selected graphics and hardware libraries
 ** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
+
+= Installation: PlatformIO =
+The following method is available for users who wish to use '''PlatformIO''' for development. This is only an initial capture of the steps -- it will be revised soon.
+* Install '''PlatformIO'''. Often this can be done within an IDE environment such as [http://docs.platformio.org/en/latest/ide/atom.html#installation Atom].
+* Install libraries via '''File -> Settings''' then click on '''Libraries'''
+** Search for the applicable library names in the search bar and click '''Install''' for each:
+** '''Adafruit GFX Library''', '''Adafruit ILI9341''', '''Adafruit STMPE610'''
+** '''GUIslice'''
+* The above should download the libraries to your PlatformIO library folder, eg: <code>C:\Users\username\.platformio\lib\</code>
+* From the Home page, click on '''Import Arduino Project''', navigate to the downloaded library folder and click on '''Import'''. This will create a copy of the project in your user projects directory, eg: <code>C:\Users\username\Documents\PlatformIO\Projects\</code>
+* Open the imported project, modify any configuration files necessary
+* Select '''PlatformIO -> Build''' then '''PlatformIO -> Run'''
+
+
 
 = Running Arduino example sketches =
 == Method 1: Global Configuration ==
