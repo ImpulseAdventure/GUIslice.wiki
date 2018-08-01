@@ -50,6 +50,11 @@ The following lists some of the errors that may be reported during program opera
 * Not enough memory
 ** Some sketches with advanced features will exceed the RAM capacity of smaller Arduino devices.
 ** A set of memory-optimized versions of the examples has been provided in the <code>/arduino_min</code> folder.
+* <code>error: 'class TFT_eSPI' has no member named 'getTouch'</code>
+** This error indicates that either:
+*** Touch support was intended (by setting <code>#define DRV_TOUCH_TFT_ESPI</code> in 'GUIslice_config_ard.h') but that the <code>TOUCH_CS</code> setting has not been configured in TFT_eSPI's 'User_Setup.h'
+*** Touch support was not intended but that <code>#define DRV_TOUCH_TFT_ESPI</code> in 'GUIslice_config_ard.h' was set instead of <code>#define DRV_TOUCH_NONE</code>
+
 == Issues during runtime ==
 * All I see is a white screen
 ** Ensure that debug messages are enabled (see above) as it is likely that an error has stopped further program execution.
