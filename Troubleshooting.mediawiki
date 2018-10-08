@@ -55,6 +55,13 @@ The following lists some of the errors that may be reported during program opera
 *** Touch support was intended (by setting <code>#define DRV_TOUCH_TFT_ESPI</code> in 'GUIslice_config_ard.h') but that the <code>TOUCH_CS</code> setting has not been configured in TFT_eSPI's 'User_Setup.h'
 *** Touch support was not intended but that <code>#define DRV_TOUCH_TFT_ESPI</code> in 'GUIslice_config_ard.h' was set instead of <code>#define DRV_TOUCH_NONE</code>
 
+== Issues during runtime (with DRV_DISP_TFT_ESPI) ==
+If you are running into troubles when using the TFT_eSPI mode (eg. with ESP8266 / ESP32 / M5Stack), then it is best to start with the following checks:
+
+* Ensure TFT_eSPI has been configured properly
+** From Arduino IDE, run Examples -> TFT_eSPI -> TFT_graphicstest_one_lib. This test will ensure that the TFT_eSPI configuration in User_Setup is correct.
+** Enable Arduino IDE's Serial Monitor and check for any debug messages upon startup
+
 == Issues during runtime ==
 * All I see is a white screen
 ** Ensure that debug messages are enabled (see above) as it is likely that an error has stopped further program execution.
