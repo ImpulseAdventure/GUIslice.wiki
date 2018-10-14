@@ -9,6 +9,9 @@ Define an output function:
 Then, at the start of the initialization:
   Serial.begin(9600);  
   gslc_InitDebug(&DebugOut);
+
+Enable the Serial Monitor in the Arduino IDE to show any Debug messages. It is very important to change the baud rate (selected at the bottom of the window) to match the Serial rate configured in the program with <code>Serial.begin()</code> (the examples use 9600). If the baud rate doesn’t match then often no messages will be displayed.
+
 Note that in the case of the Feather M0 or Cortex M0, it appears that a 1 second delay may be required before the serial port connection to the Arduino IDE captures messages. Therefore for debugging purposes, it may be advisable to add a <code>delay(1000);</code> after the <code>InitDebug()</code>.
 
 == Enabling debug messages for Raspberry Pi ==
