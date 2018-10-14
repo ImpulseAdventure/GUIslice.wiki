@@ -57,6 +57,9 @@ The following lists some of the errors that may be reported during program opera
 ** This error indicates that either:
 *** Touch support was intended (by setting <code>#define DRV_TOUCH_TFT_ESPI</code> in 'GUIslice_config_ard.h') but that the <code>TOUCH_CS</code> setting has not been configured in TFT_eSPI's 'User_Setup.h'
 *** Touch support was not intended but that <code>#define DRV_TOUCH_TFT_ESPI</code> in 'GUIslice_config_ard.h' was set instead of <code>#define DRV_TOUCH_NONE</code>
+* <code>error: 'gslc_tsXSelNum' does not name a type</code>
+** This error indicates that <code>#define GSLC_FEATURE_COMPOUND</code> has not been enabled.
+** A similar error may be shown for `gslc_tsXGauge` and `gslc_tsXTextbox` for other <code>#define GSLC_FEATURE_*</code> enables. Many of these extended element types are not enabled by default in order to conserve program memory.
 
 == Issues during runtime (with DRV_DISP_TFT_ESPI) ==
 If you are running into troubles when using the TFT_eSPI mode (eg. with ESP8266 / ESP32 / M5Stack), then it is best to start with the following checks:
