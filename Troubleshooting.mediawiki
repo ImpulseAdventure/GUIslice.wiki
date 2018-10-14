@@ -76,6 +76,8 @@ If you are running into troubles when using the TFT_eSPI mode (eg. with ESP8266 
 ** Indicates that the file path to the image on the SD card appears incorrect.
 * My images are not showing
 ** Ensure that the SD card support is enabled. <code>#define ADAGFX_SD_EN 1</code> in GUIslice_config.h
+* Debug messages are not displayed in Serial Monitor
+** Ensure DEBUG is enabled (<code>#define DEBUG_ERR 1</code> in the config) and that the baud rate of the Serial Monitor window matches the <code>Serial.begin()</code> code initialization.
 
 
 = Troubleshooting for ARM Cortex =
