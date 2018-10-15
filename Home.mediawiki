@@ -19,7 +19,7 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
 * [[Troubleshooting|Troubleshooting]]
 * [https://github.com/ImpulseAdventure/GUIslice/releases Revision History]
 
-Users are welcomed to edit/add to this wiki!
+**Users are welcomed to edit/add to this wiki!**
 
 
 === Screenshots ===
