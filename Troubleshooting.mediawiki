@@ -93,6 +93,14 @@ If you are running into troubles when using the TFT_eSPI mode (eg. with ESP8266 
 * <code>fatal error: SDL/SDL.h: No such file or directory</code>
 ** This error indicates that the SDL 1.2 driver has not been installed. To fix this:
 ** <code>sudo apt-get install libsdl1.2-dev</code>
+* <code>fatal error: tslib.h: No such file or directory</code>
+** This error indicates that the '''tslib''' touch driver has not been installed. To fix this, do one of the following:
+** Install tslib from sources (see https://www.impulseadventure.com/elec/rpi-install-tslib.html)
+** Select a different touch driver (eg. <code>DRV_TOUCH_SDL</code>) in GUIslice_config_linux.h
+** Disable touch support (eg. <code>DRV_TOUCH_NONE</code>) in GUIslice_config_linux.h
+* <code>/usr/bin/ld: cannot find -lts</code>
+** This error indicates that the '''tslib''' touch library has not been installed. If no touch support was required (eg. <code>DRV_TOUCH_NONE</code>), then remove <code>-lts</code> from the <code>GSLC_LDLIB_EXTRA</code> line in the <code>linux/Makefile</code>. If touch support was required, then install tslib from sources (see https://www.impulseadventure.com/elec/rpi-install-tslib.html)
+
 == Issues during runtime ==
 * <code>Unable to open a console terminal</code> (LINUX)
 ** Usually indicates that you need to run the program as root (with <code>sudo</code>). For example:
