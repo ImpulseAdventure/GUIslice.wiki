@@ -111,3 +111,6 @@ If you are running into troubles when using the TFT_eSPI mode (eg. with ESP8266 
 * <code>ERROR: DrvFontAdd(/usr/share/fonts/truetype/droid/DroidSans.ttf) failed in TTF_OpenFont</code>
 ** Indicates that the program attempted to add the above font file but couldn't find it. Check to see if the file exists in the named path.
 ** Note that recent versions of LINUX / Raspberry Pi have removed the '''droid''' font, so it is recommended to use a replacement such as '''noto''' (eg. /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf). Older GUIslice example files used the droid fonts, so please update to the latest example files.
+* <code>ERROR: DrvFontAdd(/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf) failed in TTF_OpenFont</code>
+** Indicates that the program attempted to add the above font file but couldn't find it. Check to see if the file exists in the named path.
+** If the '''noto''' font isn't already installed, you can install with <code>sudo apt-get install fonts-noto</code>
