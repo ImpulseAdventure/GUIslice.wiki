@@ -52,7 +52,7 @@ In order to use SDL, a number of LINUX device settings must be configured. A typ
 ** This defines the framebuffer that SDL will be writing into. Typically set to <code>fb1</code> but could also be <code>fb0</code>. Most framebuffer-based displays (such as ''PiTFT'') work with <code>fb1</code>.
 * <code>#define GSLC_DEV_TOUCH "/dev/input/touchscreen"</code>
 ** This defines the touch input device that SDL uses. Note that more reliable touchscreen tracking may be possible when using an external touch driver such as ''tslib'' instead of ''SDL'' (see below).
-* <code>#define DRV_SDL_FIX_START 1</code>
+* <code>#define DRV_SDL_FIX_START 0</code>
 ** Unfortunately, the ''SDL1.2'' library (outside of GUIslice) has a bug/sensitivity in how it handles programs "cleaning up" after themselves. If a program aborts without cleaning up nicely first, the graphics display may appear to be hung. GUIslice provides an optional workaround (enabled by <code>#define DRV_SDL_FIX_START 1</code>) that attempts to unlock any cases where SDL didn't clean up the terminal from the previous execution.
 ** Warning: while this workaround often appears to work on Raspberry Pi, it does appear to cause a crash on other systems (such as in Ubuntu LINUX VM). Therefore, it is not recommended to enable this workaround mode unless it appears stable in your system. Recommendation: <code>#define DRV_SDL_FIX_START 0</code>
 
