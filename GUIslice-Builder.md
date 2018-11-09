@@ -7,8 +7,6 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 
 ![image](https://user-images.githubusercontent.com/8510097/48210795-e8e22100-e32c-11e8-840d-f1a83dda7ce1.png)
 
-A special thanks to PConti31 for the initiative in developing the Builder!
-
 # Features #
 - Round-trip edits, meaning that Builder-generated code is then edited by the user to add application code and then the GUI elements can be further edited within the Builder
 - Cross-platform desktop application (based on Java) targeting:
@@ -21,7 +19,9 @@ A special thanks to PConti31 for the initiative in developing the Builder!
 - Automatic creation of basic button callback functions
 - Support for fonts and images
 
-
+### Current Status ###
+- The GUIslice Builder tool is currently in *beta testing*.
+- The Java JAR archive will be posted to the repository, with the full source to follow as well.
 
 # Installation #
 
@@ -54,3 +54,9 @@ guislicebuilder.svg or the fixed 48px icon guislicebuilder.png which should also
 
 ## Installation on Mac OS ##
 TBD
+
+# Getting Started with the Builder #
+Coming soon...
+
+# Acknowledgements #
+A special thanks to PConti31 for the initiative in developing the Builder!
