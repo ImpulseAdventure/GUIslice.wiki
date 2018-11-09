@@ -58,7 +58,7 @@ TBD
 # Getting Started with the Builder #
 Coming soon...
 
-# Feature Discussion #
+# Feedback / Feature Discussion #
 The primary discussion thread regarding the GUIslice builder appears [here](https://github.com/ImpulseAdventure/GUIslice/issues/79)
 
 # Acknowledgements #
