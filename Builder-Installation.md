@@ -1,4 +1,5 @@
-# Installation on Windows #
+# Installing GUIslice Builder #
+## Installation on Windows ##
 For Windows users, a batch file `bin\GUIstart.bat` is used to launch the Builder (which is located in `builder-1.0.jar`)
 - Creating a shortcut: In Windows Explorer you can right click on this file and create a new shortcut. You can then drag this shortcut onto your desktop (do not drag the bat file!). You can also add an icon to this bat file by
 right clicking on the shortcut and selecting Properties->Change Icon->Browse and use the file
@@ -12,7 +13,7 @@ right clicking on the shortcut and selecting Properties->Change Icon->Browse and
     - `CLASSPATH=.;%JAVA_HOME%\lib`
 - Double-click on the `GUIstart.bat` batch file
 
-# Installation on LINUX #
+## Installation on LINUX ##
 Linux users can just install the JRE by running from the terminal:
 - `sudo apt install default-jre`
 
@@ -25,5 +26,5 @@ After that if you are using a gnome desktop the app "Alacarte Menu Editor" can b
 GUIsliceBuilder as a desktop app. Inside GUIsliceBuilder/bin will also be the scaleable icon
 guislicebuilder.svg or the fixed 48px icon guislicebuilder.png which should also be added.
 
-# Installation on Mac OS #
+## Installation on Mac OS ##
 TBD
