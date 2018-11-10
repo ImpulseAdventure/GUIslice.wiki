@@ -2,25 +2,35 @@ The following section details the various examples that are included with the GU
 
 **TO BE UPDATED** - Adding screenshots
 
+## test-sdl1 ##
+![snap_sdl1_c](https://user-images.githubusercontent.com/8510097/48299259-9402ef80-e47f-11e8-8948-7f3da01fafeb.png)
+- Features demonstrated:
+  - Basic SDL1 drawing functionality w/o GUIslice
+- Availability: LINUX SDL (Raspberry Pi)
+
 ## gslc_ex01 ##
+![snap01_c](https://user-images.githubusercontent.com/8510097/48299102-21911000-e47d-11e8-9f3f-47544dfaea23.png)
 - Features demonstrated:
   - Simplest element: box
 - No touchscreen required
 - Expected behavior: Automatically exits after 2 seconds
 
 ## gslc_ex02 ##
+![snap02_c](https://user-images.githubusercontent.com/8510097/48299100-19d16b80-e47d-11e8-8315-e40fc2344aa5.png)
 - Features demonstrated:
   - Accept touch input
   - Text button
 - Expected behavior: Clicking on button terminates program
 
 ## gslc_ex03 ##
+![snap03_c](https://user-images.githubusercontent.com/8510097/48299086-eee71780-e47c-11e8-942f-0158a7777384.png)
 - Features demonstrated:
   - Graphic button
 - Requirements: image files must be present on SD card (Arduino) or directory (LINUX)
 - Expected behavior: Clicking on button terminates program
 
 ## glsc_ex04 ##
+![snap04_c](https://user-images.githubusercontent.com/8510097/48299081-d5de6680-e47c-11e8-8b12-bb374eff735a.png)
 - Features demonstrated:
   - Push buttons
   - Checkboxes
@@ -28,16 +38,21 @@ The following section details the various examples that are included with the GU
   - Additional Adafruit-GFX fonts (see `USE_EXTRA_FONTS`)
 
 ## gslc_ex05 ##
+![snap05_c](https://user-images.githubusercontent.com/8510097/48299073-b5aea780-e47c-11e8-83ff-03a7335f22a7.png)
+![snap05a_c](https://user-images.githubusercontent.com/8510097/48299075-b8110180-e47c-11e8-9b1f-25429fe08dd2.png)
 - Features demonstrated:
   - Multiple page handling
   - Checkboxes
+  - Background image
 
 ## gslc_ex06 ##
+![snap06_c](https://user-images.githubusercontent.com/8510097/48299235-54d49e80-e47f-11e8-9137-9695e4254f9a.png)
 - Features demonstrated:
   - Example of clipping
   - Custom Draw and Tick callback functions
 
 ## gslc_ex07 ##
+![snap07_c](https://user-images.githubusercontent.com/8510097/48299251-733a9a00-e47f-11e8-87ac-e35be6ba41d1.png)
 - Features demonstrated:
   - Sliders with dynamic color control and position callback
 - Expected behavior: Clicking on "SAVE" button terminates program,
