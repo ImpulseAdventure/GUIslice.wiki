@@ -13,6 +13,7 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
 ** [[Installing-GUIslice-on-Arduino|Installing & Running GUIslice on Arduino]]
 ** [[Installing-GUIslice-on-ESP8266|Installing & Running GUIslice on ESP8266 / ESP32]]
 ** [[Installing-GUIslice-on-Raspberry-Pi|Installing & Running GUIslice on Raspberry Pi]]
+* [[Gallery-of-Examples|Gallery of Example Programs]]
 * [[User-Guide|User Guide]]
 * [[GUIslice-Builder|GUIslice Builder]] - Auto-generate your GUI layouts here!
 * [[Developer-Guide|Developer Guide]]
