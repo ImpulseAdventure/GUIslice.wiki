@@ -24,7 +24,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - The Java JAR archive will be posted to the repository, with the full source to follow as well.
 
 # Installation #
-- [[GUIslice Builder Installation Guide|Builder-Installation]]
+- [[GUIslice Builder Installation Guide|Builder-_-Installation]]
 
 # Getting Started with the Builder #
 Coming soon...
