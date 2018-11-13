@@ -14,12 +14,13 @@ GUIslice Builder binary location:
 The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (development kit). This is a portable application, so **no system installation of Java is required**.
 
 - Download either **Java openjdk** version **10** or **11**, ie. from [Java JDK 11](https://jdk.java.net/11/)
+- ![image](https://user-images.githubusercontent.com/8510097/48426204-21ae3b80-e71b-11e8-8471-cdaf8a62cbd5.png)
 - After downloading the file, unzip it an place it somewhere convenient, such as in the root of your C: drive, eg. `C:\jdk-11.0.1`. Note that this downloaded executable is portable and no system installation is actually required.
 
 ### Adding Java to system path ###
 Since we didn't install Java into the system, we need to tell Windows where to find the executable.
 - Add two environment variables to enable java programs to find the java binaries:
-- Open Windows Control Panel and then System->Advanced system settings->Environment variables
+- Open Windows **Control Panel** and then **System** → **Advanced system settings** → **Environment Variables...**
 - Create environment variables pointing to your install directory, for example:
   - `JAVA_HOME=C:\jdk-11.0.1`
   - `CLASSPATH=.;%JAVA_HOME%\lib`
@@ -31,7 +32,7 @@ It may be convenient to create a shortcut to the `GUIslice.bat` batch file. This
 - To create a shortcut in Windows Explorer:
   - Right click on the `.bat` file and **Create Shortcut**.
   - It may be helpful to drag this *shortcut* to your desktop.
-  - It is also possible to add an icon to the batch file by right-clicking on the shortcut and selecting "Properties -> Change Icon -> Browse". Select the file `\bin\guislicebuilder.ico`.
+  - It is also possible to add an icon to the batch file by right-clicking on the shortcut and selecting **Properties** → **Change Icon** → **Browse**. Select the file `\bin\guislicebuilder.ico`.
 
 Double-click on the `GUIslice.bat` file to launch the Builder
 
