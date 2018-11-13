@@ -38,21 +38,27 @@ Double-click on the `GUIslice.bat` file to launch the Builder
 
 
 ## Installation on LINUX ##
+
+### Downloading GUIslice Builder Executable ###
 GUIslice Builder binary location:
-- In the `/builder` subfolder of the repository, you will find `builder-linux64-1.0.tar.gz`
+- In the [`/builder`](https://github.com/ImpulseAdventure/GUIslice/tree/master/builder) subfolder of the repository, you will find `builder-linux64-1.0.tar.gz`
 - Unzip this archive (eg. with `tar xvzf builder-linux64-1.0.tar.gz`) and then follow the steps below
 
-Linux users can just install the JRE by running from the terminal:
-- `sudo apt install default-jre`
 
-Linux users will find a start script inside the directory `/tools/GUIsliceBuilder/bin` named `GUIstart.sh`
+### Downloading Java Runtime ###
+- Linux users can just install the JRE by running from the terminal:
+  - `sudo apt install default-jre`
+
+### Launching GUIslice Builder ###
+- Linux users will find a start script inside the directory `/GUIsliceBuilder/bin` named `GUIslice.sh`
 to run the builder.
 
-You will most likely need to use the terminal app so you can issue a `chmod +x GUIslice.sh`
-on the shell script.
-After that if you are using a gnome desktop the app "Alacarte Menu Editor" can be used to add
-GUIsliceBuilder as a desktop app. Inside GUIsliceBuilder/bin will also be the scaleable icon
-guislicebuilder.svg or the fixed 48px icon guislicebuilder.png which should also be added.
+- One will most likely need to use the terminal app so you can issue a `chmod +x GUIslice.sh`
+on the shell script to make it executable.
+- After that if you are using a gnome desktop the app "Alacarte Menu Editor" can be used to add
+GUIsliceBuilder as a desktop app.
+- Optionally, an icon can be added: Inside `GUIsliceBuilder/bin/`, one will find a scaleable icon
+`guislicebuilder.svg` or the fixed 48px icon `guislicebuilder.png` which can be used.
 
 ## Installation on Mac OS ##
 TBD
