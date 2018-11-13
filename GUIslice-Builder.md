@@ -27,7 +27,8 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - [[GUIslice Builder Installation Guide|Builder-_-Installation]]
 
 # Getting Started with the Builder #
-Coming soon...
+- [GUIslice Builder User Guide](https://github.com/ImpulseAdventure/GUIslice/blob/master/builder/Builder_user_guide.pdf) [PDF]
+- Online wiki documentation coming soon
 
 # Feedback / Feature Discussion #
 The initial discussion thread regarding the GUIslice builder appears [here](https://github.com/ImpulseAdventure/GUIslice/issues/79)
