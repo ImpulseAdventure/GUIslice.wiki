@@ -30,7 +30,9 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 Coming soon...
 
 # Feedback / Feature Discussion #
-The primary discussion thread regarding the GUIslice builder appears [here](https://github.com/ImpulseAdventure/GUIslice/issues/79)
+The initial discussion thread regarding the GUIslice builder appears [here](https://github.com/ImpulseAdventure/GUIslice/issues/79)
+- For bug reports, please use [this issue](https://github.com/ImpulseAdventure/GUIslice/issues/80)
+
 
 # Acknowledgements #
-A special thanks to PConti31 for the initiative in developing the Builder!
+A special thanks to Paul Conti for the initiative in developing the Builder!
