@@ -1,3 +1,5 @@
+Return to [GUIslice Repository](https://github.com/ImpulseAdventure/GUIslice)
+
 # Introduction to GUIslice Builder #
 The GUIslice Builder is a standalone desktop application that is designed to help generate layouts for GUIslice.
 
@@ -21,12 +23,13 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 
 ### Current Status ###
 - The GUIslice Builder tool is currently in *beta testing*.
-- The Java JAR archive will be posted to the repository, with the full source to follow as well.
+- The Java JAR archive is currently included in the repository under `/builder`. Full source code will follow later.
 
 # Installation #
 - [[GUIslice Builder Installation Guide|Builder-_-Installation]]
 
 # Getting Started with the Builder #
+- Builder Example Walkthrough coming soon
 - [GUIslice Builder User Guide](https://github.com/ImpulseAdventure/GUIslice/blob/master/builder/Builder_user_guide.pdf) [PDF]
 - Online wiki documentation coming soon
 
