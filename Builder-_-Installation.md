@@ -2,7 +2,7 @@
 ## Installation on Windows ##
 Only three steps are required to get the Builder running for the first time:
 - Downloading the GUIslice Builder executable
-- (Optional) Downloading the Java Development Kit
+- Ensuring Java is available
 - Adding Java path to environment variables
 
 ### Downloading GUIslice Builder Executable ###
