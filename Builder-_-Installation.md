@@ -31,7 +31,6 @@ Oracle's latest version is 192 and the site is:
 You then need to run the downloaded file:
 - jre-8u192-windows-x64.exe
 
-The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (development kit). This is a portable application, so **no system installation of Java is required**.
 
 ### Adding Java to system path ###
 We need to tell Windows where to find the Java installation.
