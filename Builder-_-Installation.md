@@ -2,7 +2,7 @@
 ## Installation on Windows ##
 Only three steps are required to get the Builder running for the first time:
 - Downloading the GUIslice Builder executable
-- Downloading the Java Development Kit
+- (Optional) Downloading the Java Development Kit
 - Adding Java path to environment variables
 
 ### Downloading GUIslice Builder Executable ###
@@ -10,19 +10,34 @@ GUIslice Builder binary location:
 - In the [`/builder`](https://github.com/ImpulseAdventure/GUIslice/tree/master/builder) subfolder of the repository, you will find `builder-win64-1.0.zip`
 - Unzip this archive and then follow the steps below
 
-### Downloading Java Development Kit ###
+### Ensuring Java is Available ###
+The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (runtime or development kit).
+
+Thankfully, if the Arduino IDE is already installed in your system, then no additional Java install is required.
+
+#### Option A: Use existing Arduino IDE install ####
+The Arduino IDE automatically included a Java8 installation. You will need to ensure that the GUIslice Builder can find this java installation. By default, it might be located at:
+* C:\Program Files (x86)\Arduino\java
+* C:\arduino-1.8.7\java
+Once you have confirmed this location, we will use this path in the Environment Variable setup.
+
+#### Option B: Installing Java 8 Runtime ####
+
+To install the Java 8 runtime, you must use Oracle's JRE. No JRE binaries are available from the OpenJDK site.
+Oracle's latest version is 192 and the site is:
+- [oracle.com: JRE 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+
+You then need to run the downloaded file:
+- jre-8u192-windows-x64.exe
+
 The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (development kit). This is a portable application, so **no system installation of Java is required**.
 
-- Download either **Java openjdk** version **10** or **11**, ie. from [Java JDK 11](https://jdk.java.net/11/)
-- ![image](https://user-images.githubusercontent.com/8510097/48426204-21ae3b80-e71b-11e8-8471-cdaf8a62cbd5.png)
-- After downloading the file, unzip it an place it somewhere convenient, such as in the root of your C: drive, eg. `C:\jdk-11.0.1`. Note that this downloaded executable is portable and no system installation is actually required.
-
 ### Adding Java to system path ###
-Since we didn't install Java into the system, we need to tell Windows where to find the executable.
-- Add two environment variables to enable java programs to find the java binaries:
+We need to tell Windows where to find the Java installation.
+- Add two environment variables (or modify if they already exist) to enable java programs to find the java binaries:
 - Open Windows **Control Panel** and then **System** → **Advanced system settings** → **Environment Variables...**
 - Create environment variables pointing to your install directory, for example:
-  - `JAVA_HOME=C:\jdk-11.0.1`
+  - `JAVA_HOME=C:\Program Files (x86)\Arduino\java` (identified in earlier step)
   - `CLASSPATH=.;%JAVA_HOME%\lib`
 
 ### Launching GUIslice Builder ###
@@ -42,8 +57,8 @@ Double-click on the `GUIslice.bat` file to launch the Builder
 
 ### Downloading GUIslice Builder Executable ###
 GUIslice Builder binary location:
-- In the [`/builder`](https://github.com/ImpulseAdventure/GUIslice/tree/master/builder) subfolder of the repository, you will find `builder-linux64-1.0.tar.gz`
-- Unzip this archive (eg. with `tar xvzf builder-linux64-1.0.tar.gz`) and then follow the steps below
+- In the [`/builder`](https://github.com/ImpulseAdventure/GUIslice/tree/master/builder) subfolder of the repository, you will find `builder-linux64-0.10.4-beta5.tar.gz`
+- Unzip this archive (eg. with `tar xvzf builder-linux64-0.10.4-beta5.tar.gz`) and then follow the steps below
 
 
 ### Downloading Java Runtime ###
