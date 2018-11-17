@@ -4,25 +4,25 @@ Only three steps are required to get the Builder running for the first time:
 - Ensuring Java is available
 - Adding Java path to environment variables
 
-### Downloading GUIslice Builder Executable ###
+## Downloading GUIslice Builder Executable ##
 GUIslice Builder binary location:
 - In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win64-X.Y.Z.zip`:
   - [builder-win64-0.10.4-beta5.zip](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.10.4/builder-win64-0.10.4-beta5.zip)
 - Unzip this archive and then follow the steps below
 
-### Ensuring Java is Available ###
+## Ensuring Java is Available ##
 The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (runtime).
 
 Thankfully, if the Arduino IDE is already installed in your system, then no additional Java install is required.
 
-#### Option A: Use existing Arduino IDE install ####
+### Option A: Use existing Arduino IDE install ###
 The Arduino IDE automatically included a Java8 installation. You will need to ensure that the GUIslice Builder can find this java installation. By default, it might be located at:
 * `C:\Program Files (x86)\Arduino\java`
 * `C:\arduino-1.8.7\java`
 
 Once you have confirmed this location, we will use this path in the Environment Variable setup.
 
-#### Option B: Installing Java 8 Runtime ####
+### Option B: Installing Java 8 Runtime ###
 
 To install the Java 8 runtime, you must use Oracle's JRE. No JRE binaries are available from the OpenJDK site.
 Oracle's latest version is 192 and the site is:
@@ -32,7 +32,7 @@ You then need to run the downloaded file:
 - `jre-8u192-windows-x64.exe`
 
 
-### Adding Java to system path ###
+## Adding Java to system path ##
 We need to tell Windows where to find the Java installation.
 - Add two environment variables (or modify if they already exist) to enable java programs to find the java binaries:
 - Open Windows **Control Panel** and then **System** → **Advanced system settings** → **Environment Variables...**
@@ -40,7 +40,7 @@ We need to tell Windows where to find the Java installation.
   - `JAVA_HOME=C:\Program Files (x86)\Arduino\java` (identified in earlier step)
   - `CLASSPATH=.;%JAVA_HOME%\lib`
 
-### Launching GUIslice Builder ###
+## Launching GUIslice Builder ##
 The batch file `bin\GUIslice.bat` is used to launch the Builder (which is located in `builder-X.Y.Z.jar`).
 
 It may be convenient to create a shortcut to the `GUIslice.bat` batch file. This is an optional step.
