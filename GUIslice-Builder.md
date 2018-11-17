@@ -22,8 +22,9 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - Support for fonts and images
 
 ### Current Status ###
-- The GUIslice Builder tool is currently in *beta testing*.
-- The Java JAR archive is currently included in the repository under `/builder`. Full source code will follow later.
+- The GUIslice Builder tool is currently in *beta testing* (currently version `0.10.4-beta5`)
+- The zipped binaries (Java JAR archive) and associated script is attached in the latest [release notes](https://github.com/ImpulseAdventure/GUIslice/releases).
+- Full source code will follow later.
 
 # Installation #
 - [[GUIslice Builder Installation Guide|Builder-_-Installation]]
