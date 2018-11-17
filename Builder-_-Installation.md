@@ -7,7 +7,7 @@ Only three steps are required to get the Builder running for the first time:
 
 ### Downloading GUIslice Builder Executable ###
 GUIslice Builder binary location:
-- In the latest [Release notes](https://github.com/ImpulseAdventure/GUIslice/releases), you will find `builder-win64-X.Y.Z.zip` (currently version `0.10.4-beta5`)
+- In the [latest Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases), you will find `builder-win64-X.Y.Z.zip` (currently version `0.10.4-beta5`)
 - Unzip this archive and then follow the steps below
 
 ### Ensuring Java is Available ###
@@ -69,11 +69,15 @@ sudo apt install openjdk-8-jre
 
 ### LINUX GUIsliceBuilder SETUP ###
 
-Download and unpack builder-win64-1.0.tar.gz into your desired directory.
+GUIslice Builder binary location:
+- In the [latest Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases), you will find `builder-linux64-X.Y.Z.tar.gz` (currently version `0.10.4-beta5`)
+- Unzip this archive and then follow the steps below
+
+Download and unpack `builder-win64-X.Y.Z.tar.gz` into your desired directory.
 Example:
 ```bash
 cd Desktop
-tar xvzf builder-linux64-1.0.tar.gz
+tar xvzf builder-linux64-X.Y.Z.tar.gz
 ```
 
 You will need to set execute permission on the GUIslice.sh script to run the builder.
@@ -83,12 +87,12 @@ cd GUIsliceBuilder/bin
 chmod +x GUIslice.sh
 ```
 
-Edit GUIslice.sh to add the full path to Java's location.
+Edit `GUIslice.sh` to add the full path to Java's location.
 
 ### Example for using the built-in Java for Arduino IDE ###
 ```bash
 #!/bin/sh
-export JAVA_HOME=/home/paul/Desktop/arduino_1.87/java
+export JAVA_HOME=/home/<username>/Desktop/arduino_1.87/java
 export CLASSPATH=$JAVA_HOME/lib
 $JAVA_HOME/bin/java -jar builder-1.0.jar $@&
 ```
