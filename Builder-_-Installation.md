@@ -7,7 +7,7 @@ Only three steps are required to get the Builder running for the first time:
 
 ### Downloading GUIslice Builder Executable ###
 GUIslice Builder binary location:
-- In the [`/builder`](https://github.com/ImpulseAdventure/GUIslice/tree/master/builder) subfolder of the repository, you will find `builder-win64-1.0.zip`
+- In the latest [Release notes](https://github.com/ImpulseAdventure/GUIslice/releases), you will find `builder-win64-X.Y.Z.zip` (currently version `0.10.4-beta5`)
 - Unzip this archive and then follow the steps below
 
 ### Ensuring Java is Available ###
