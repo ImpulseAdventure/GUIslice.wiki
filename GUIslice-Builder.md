@@ -23,7 +23,8 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 
 ### Current Status ###
 - The GUIslice Builder tool is currently in *beta testing* (currently version `0.10.4-beta5`)
-- The zipped binaries (Java JAR archive) and associated script are attached in the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under the heading *Assets*.
+- Location of zipped binaries (Java JAR archive) and associated script:
+  - Attached in the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under the heading *Assets*.
 - Full source code will follow later.
 
 # Installation #
