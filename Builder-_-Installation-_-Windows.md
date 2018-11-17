@@ -41,7 +41,7 @@ We need to tell Windows where to find the Java installation.
   - `CLASSPATH=.;%JAVA_HOME%\lib`
 
 ### Launching GUIslice Builder ###
-The batch file `bin\GUIslice.bat` is used to launch the Builder (which is located in `builder-1.0.jar`).
+The batch file `bin\GUIslice.bat` is used to launch the Builder (which is located in `builder-X.Y.Z.jar`).
 
 It may be convenient to create a shortcut to the `GUIslice.bat` batch file. This is an optional step.
 - To create a shortcut in Windows Explorer:
