@@ -75,7 +75,7 @@ GUIslice Builder binary location:
   - [builder-linux64-0.10.4-beta5.zip](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.10.4/builder-linux64-0.10.4-beta5.zip)
 
 
-Download and unpack `builder-win64-X.Y.Z.tar.gz` into your desired directory.
+Download and unpack `builder-linux64-X.Y.Z.tar.gz` into your desired directory.
 Example:
 ```bash
 cd Desktop
