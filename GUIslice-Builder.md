@@ -27,8 +27,8 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - Full source code will follow later.
 
 # Installation #
-- [[Installing GUIslice Builder for Windows|Builder-_-Installation-_-Windows]]
-- [[Installing GUIslice Builder for LINUX|Builder-_-Installation-_-LINUX]]
+- [Installing GUIslice Builder for Windows](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-Windows)
+- [Installing GUIslice Builder for LINUX](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX)
 
 # Getting Started with the Builder #
 - Builder Example Walkthrough coming soon
