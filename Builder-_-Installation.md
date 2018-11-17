@@ -19,6 +19,7 @@ Thankfully, if the Arduino IDE is already installed in your system, then no addi
 The Arduino IDE automatically included a Java8 installation. You will need to ensure that the GUIslice Builder can find this java installation. By default, it might be located at:
 * C:\Program Files (x86)\Arduino\java
 * C:\arduino-1.8.7\java
+
 Once you have confirmed this location, we will use this path in the Environment Variable setup.
 
 #### Option B: Installing Java 8 Runtime ####
