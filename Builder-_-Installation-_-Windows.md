@@ -17,8 +17,8 @@ Thankfully, if the Arduino IDE is already installed in your system, then no addi
 
 #### Option A: Use existing Arduino IDE install ####
 The Arduino IDE automatically included a Java8 installation. You will need to ensure that the GUIslice Builder can find this java installation. By default, it might be located at:
-* C:\Program Files (x86)\Arduino\java
-* C:\arduino-1.8.7\java
+* `C:\Program Files (x86)\Arduino\java`
+* `C:\arduino-1.8.7\java`
 
 Once you have confirmed this location, we will use this path in the Environment Variable setup.
 
@@ -29,7 +29,7 @@ Oracle's latest version is 192 and the site is:
 - [oracle.com: JRE 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 
 You then need to run the downloaded file:
-- jre-8u192-windows-x64.exe
+- `jre-8u192-windows-x64.exe`
 
 
 ### Adding Java to system path ###
