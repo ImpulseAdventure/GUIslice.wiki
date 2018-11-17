@@ -7,7 +7,8 @@ Only three steps are required to get the Builder running for the first time:
 
 ### Downloading GUIslice Builder Executable ###
 GUIslice Builder binary location:
-- In the [latest Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases), you will find `builder-win64-X.Y.Z.zip` (currently version `0.10.4-beta5`)
+- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win64-X.Y.Z.zip`:
+  - [builder-win64-0.10.4-beta5.zip](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.10.4/builder-win64-0.10.4-beta5.zip)
 - Unzip this archive and then follow the steps below
 
 ### Ensuring Java is Available ###
@@ -70,8 +71,9 @@ sudo apt install openjdk-8-jre
 ### LINUX GUIsliceBuilder SETUP ###
 
 GUIslice Builder binary location:
-- In the [latest Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases), you will find `builder-linux64-X.Y.Z.tar.gz` (currently version `0.10.4-beta5`)
-- Unzip this archive and then follow the steps below
+- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-linux64-X.Y.Z.zip`:
+  - [builder-linux64-0.10.4-beta5.zip](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.10.4/builder-linux64-0.10.4-beta5.zip)
+
 
 Download and unpack `builder-win64-X.Y.Z.tar.gz` into your desired directory.
 Example:
