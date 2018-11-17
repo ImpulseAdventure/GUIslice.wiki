@@ -86,7 +86,7 @@ chmod +x GUIslice.sh
 Edit GUIslice.sh to add the full path to Java's location.
 
 ### Example for using the built-in Java for Arduino IDE ###
-```
+```bash
 #!/bin/sh
 export JAVA_HOME=/home/paul/Desktop/arduino_1.87/java
 export CLASSPATH=$JAVA_HOME/lib
@@ -96,9 +96,9 @@ $JAVA_HOME/bin/java -jar builder-1.0.jar $@&
 ### Example for using the downloaded Java 8 JRE ###
 
 If you have more then one Java version installed you need to identify what directory has the Java 8 JRE.  You can use this command to find it.
-
+```
 sudo update-alternatives --config java
-
+```
 Example output:
 There are 2 choices for the alternative java (providing /usr/bin/java).
 
