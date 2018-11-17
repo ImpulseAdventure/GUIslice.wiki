@@ -60,7 +60,7 @@ If you are not using Arduino's IDE you will need to download a Java runtime, oth
 
 You can download Java 8 JRE by opeining a terminal and using:
 
-```
+```bash
 sudo add-apt-repository ppa:openjdk-r/ppa
 sudo apt-get update
 
@@ -71,14 +71,14 @@ sudo apt install openjdk-8-jre
 
 Download and unpack builder-win64-1.0.tar.gz into your desired directory.
 Example:
-```
+```bash
 cd Desktop
 tar xvzf builder-linux64-1.0.tar.gz
 ```
 
 You will need to set execute permission on the GUIslice.sh script to run the builder.
 
-```
+```bash
 cd GUIsliceBuilder/bin
 chmod +x GUIslice.sh
 ```
@@ -96,13 +96,13 @@ $JAVA_HOME/bin/java -jar builder-1.0.jar $@&
 ### Example for using the downloaded Java 8 JRE ###
 
 If you have more then one Java version installed you need to identify what directory has the Java 8 JRE.  You can use this command to find it.
-```
+```bash
 sudo update-alternatives --config java
 ```
 Example output:
 There are 2 choices for the alternative java (providing /usr/bin/java).
 
-```
+```bash
   Selection    Path                                            Priority   Status
 ------------------------------------------------------------
 * 0            /usr/lib/jvm/java-11-openjdk-amd64/bin/java      1101      auto mode
@@ -114,13 +114,13 @@ Press <enter> to keep the current choice[*], or type selection number:
 
 If java-8-openjdk is set to auto-mode you don't need to have a JAVA_HOME.
 Your GUIslice.sh script can simply be:
-```
+```bash
 #!/bin/sh
 java -jar builder-1.0.jar $@&
 ```
 
 Otherwise use this as an Example:
-```
+```bash
 #!/bin/sh
 export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
 export CLASSPATH=$JAVA_HOME/lib
