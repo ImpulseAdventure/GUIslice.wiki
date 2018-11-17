@@ -52,8 +52,79 @@ It may be convenient to create a shortcut to the `GUIslice.bat` batch file. This
 Double-click on the `GUIslice.bat` file to launch the Builder
 
 
+--------------------------
+## Installation on LINUX (New) ##
+*The following instructions for LINUX users will be updated shortly.*
 
-## Installation on LINUX ##
+If you are not using Arduino's IDE you will need to download a Java runtime,
+otherwise jump to LINUX GUIsliceBuilder SETUP.
+
+You can download Java 8 JRE by opeining a terminal and using:
+
+sudo add-apt-repository ppa:openjdk-r/ppa
+sudo apt-get update
+
+sudo apt install openjdk-8-jre
+
+### LINUX GUIsliceBuilder SETUP ###
+
+Download and unpack builder-win64-1.0.tar.gz into your desired directory.
+Example:
+
+cd Desktop
+tar xvzf builder-linux64-1.0.tar.gz
+
+You will need to set execute permission on the GUIslice.sh script to run the builder.
+ 
+cd GUIsliceBuilder/bin
+chmod +x GUIslice.sh
+
+Edit GUIslice.sh to add the full path to Java's location.
+
+### Example for using the built-in Java for Arduino IDE ###
+#!/bin/sh
+export JAVA_HOME=/home/paul/Desktop/arduino_1.87/java
+export CLASSPATH=$JAVA_HOME/lib
+$JAVA_HOME/bin/java -jar builder-1.0.jar $@&
+
+### Example for using the downloaded Java 8 JRE ###
+
+If you have more then one Java version installed you need to identify
+what directory has the Java 8 JRE.  You can use this command to find it.
+
+sudo update-alternatives --config java
+
+Example output:
+There are 2 choices for the alternative java (providing /usr/bin/java).
+
+  Selection    Path                                            Priority   Status
+------------------------------------------------------------
+* 0            /usr/lib/jvm/java-11-openjdk-amd64/bin/java      1101      auto mode
+  1            /usr/lib/jvm/java-11-openjdk-amd64/bin/java      1101      manual mode
+  2            /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java   1081      manual mode
+
+
+Press <enter> to keep the current choice[*], or type selection number:
+
+If java-8-openjdk is set to auto-mode you don't need to have a JAVA_HOME.
+Your GUIslice.sh script can simply be:
+#!/bin/sh
+java -jar builder-1.0.jar $@&
+
+Otherwise use this as an Example:
+#!/bin/sh
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
+export CLASSPATH=$JAVA_HOME/lib
+$JAVA_HOME/bin/java -jar builder-1.0.jar $@&
+
+### LINUX run the Builder ###
+You can try the builder by: 
+./GUIslice.sh
+
+
+--------------------------
+## Installation on LINUX (Old) ##
+
 
 ### Downloading GUIslice Builder Executable ###
 GUIslice Builder binary location:
