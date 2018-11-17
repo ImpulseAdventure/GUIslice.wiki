@@ -11,7 +11,7 @@ GUIslice Builder binary location:
 - Unzip this archive and then follow the steps below
 
 ### Ensuring Java is Available ###
-The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (runtime or development kit).
+The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (runtime).
 
 Thankfully, if the Arduino IDE is already installed in your system, then no additional Java install is required.
 
