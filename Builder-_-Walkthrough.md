@@ -95,8 +95,18 @@ Let's change the default background to black.
 ### Modify generated code in Arduino IDE
 
 #### Add global counter value
+- We need to add a global counter value
+- Place the following code somewhere near the *Program Globals* comment
+  - `int16_t m_nCount = 0;`
 
 #### Add code to button callback functions
+- Now we want to define what we want the buttons to do. Add code to the auto-generated callback functions:
+- ![image](https://user-images.githubusercontent.com/8510097/48720702-0d63b600-ebd5-11e8-93a0-0393e28a1cee.png)
+- The following shows the complete callback code changes required in the sketch:
+- ![image](https://user-images.githubusercontent.com/8510097/48720676-00df5d80-ebd5-11e8-97c5-eb4875ed8831.png)
+
+### Save Sketch
+- File Save
 
 ### Modify GUIslice configuration
 
