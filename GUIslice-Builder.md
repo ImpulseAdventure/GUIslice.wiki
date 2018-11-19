@@ -32,7 +32,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - [Installing GUIslice Builder for LINUX](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX)
 
 # Getting Started with the Builder #
-- Builder Example Walkthrough coming soon
+- [GUIslice Builder Walkthrough](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Walkthrough)
 - [GUIslice Builder User Guide](https://github.com/ImpulseAdventure/GUIslice/blob/master/builder/Builder_user_guide.pdf) [PDF]
 - Online wiki documentation coming soon
 
