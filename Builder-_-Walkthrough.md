@@ -133,6 +133,8 @@ projects\
 
 The following sequence is used in order to make further GUI updates from within the Builder on top of any modifications in the sketch user code.
 
+![image](https://user-images.githubusercontent.com/8510097/48757947-43e01600-ec53-11e8-9381-de2a1044a992.png)
+
 *Second part walkthrough to be documented soon...*
 
 
