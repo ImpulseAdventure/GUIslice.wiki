@@ -70,6 +70,7 @@ Let's change the default background to black.
 - Rename **Properties: ElementRef** from `m_pElemTxt3` to `m_pElemCounter` to make it easier to remember.
 - Similarly, for clarity, rename **Properties: ENUM** from `E_TXT1` to `E_COUNTER`. Again, the enumeration provides an alternate way to access the element later.
 - ![image](https://user-images.githubusercontent.com/8510097/48717277-ec4b9700-ebcd-11e8-9584-e355a2e3da94.png)
+- Note that although we have left the default text "Text Field", it will be replaced in the user code with the counter value. We could have also changed the text string value shown in the Builder, eg. to `0`.
 
 ### Create Increment button
 - Click on **Toolbox item: TextButton**
