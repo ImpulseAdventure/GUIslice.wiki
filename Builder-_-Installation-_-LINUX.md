@@ -4,6 +4,9 @@ Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/G
 
 *The following instructions for LINUX users will be updated shortly.*
 
+**EMAIL SUPPORT**: During the beta, please feel free to send an email to *guislice @ impulseadventure.com* (no spaces) with any comments, questions or suggestions you might have
+
+
 If you are not using Arduino's IDE you will need to download a Java runtime, otherwise jump to [GUIslice Builder Setup](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX#guislice-builder-setup).
 
 You can download Java 8 JRE by opening a terminal and using:
