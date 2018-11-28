@@ -51,7 +51,7 @@ The following section details the various examples that are included with the GU
   - Example of clipping
   - Custom Draw and Tick callback functions
 
-## ex07_sliders ##
+## ex07_slider ##
 ![snap07_c](https://user-images.githubusercontent.com/8510097/48299251-733a9a00-e47f-11e8-87ac-e35be6ba41d1.png)
 - Features demonstrated:
   - Sliders with dynamic color control and position callback
