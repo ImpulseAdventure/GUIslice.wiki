@@ -86,7 +86,10 @@ The following section details the various examples that are included with the GU
   - Antialiased fonts
 - Requirements: font files have to be loaded into SPIFFS
 
-## ex21_input_ctrl ##
+## ex21_input_pin ##
 - Features demonstrated:
   - GPIO / pin control (Arduino)
+
+## ex22_input_key ##
+- Features demonstrated:
   - Keyboard (LINUX SDL)
