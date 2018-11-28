@@ -62,6 +62,14 @@ The following section details the various examples that are included with the GU
 - Features demonstrated:
   - Demonstrate textbox controls
 
+## ex11_graph ##
+- Features demonstrated:
+  - Demonstrate graph control with scrolling window
+
+## ex15_foreign ##
+- Features demonstrated:
+  - Demonstrate foreign characters (UTF-8)
+
 ## ex16_touch_hnd ##
 - Features demonstrated:
   - Show the usage of the touch handler class, this class allows easy user adaption of new touch screens
@@ -93,3 +101,6 @@ The following section details the various examples that are included with the GU
 ## ex22_input_key ##
 - Features demonstrated:
   - Keyboard (LINUX SDL)
+
+## ex23_??? ##
+- This example available for future pull requests
