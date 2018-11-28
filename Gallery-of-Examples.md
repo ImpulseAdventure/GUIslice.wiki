@@ -58,6 +58,14 @@ The following section details the various examples that are included with the GU
 - Expected behavior: Clicking on "SAVE" button terminates program,
   and no action when clicking on "Selected Room" button
 
+## ex08_tuner ##
+- Radio station tuner mockup
+- Demonstrates alternate GUI styling
+
+## ex09_radial ##
+- Features demonstrated:
+  - Radial and Ramp controls
+
 ## ex10_textbox ##
 - Features demonstrated:
   - Demonstrate textbox controls
