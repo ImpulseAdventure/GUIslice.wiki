@@ -45,7 +45,7 @@ The following section details the various examples that are included with the GU
   - Checkboxes
   - Background image
 
-## ex06_callbacks ##
+## ex06_callback ##
 ![snap06_c](https://user-images.githubusercontent.com/8510097/48299235-54d49e80-e47f-11e8-9137-9695e4254f9a.png)
 - Features demonstrated:
   - Example of clipping
