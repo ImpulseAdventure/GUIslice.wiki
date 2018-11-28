@@ -8,28 +8,28 @@ The following section details the various examples that are included with the GU
   - Basic SDL1 drawing functionality w/o GUIslice
 - Availability: LINUX SDL (Raspberry Pi)
 
-## gslc_ex01 ##
+## gslc_ex01_basic ##
 ![snap01_c](https://user-images.githubusercontent.com/8510097/48299102-21911000-e47d-11e8-9f3f-47544dfaea23.png)
 - Features demonstrated:
   - Simplest element: box
 - No touchscreen required
 - Expected behavior: Automatically exits after 2 seconds
 
-## gslc_ex02 ##
+## gslc_ex01_btn_txt ##
 ![snap02_c](https://user-images.githubusercontent.com/8510097/48299100-19d16b80-e47d-11e8-8315-e40fc2344aa5.png)
 - Features demonstrated:
   - Accept touch input
   - Text button
 - Expected behavior: Clicking on button terminates program
 
-## gslc_ex03 ##
+## gslc_ex03_btn_img ##
 ![snap03_c](https://user-images.githubusercontent.com/8510097/48299086-eee71780-e47c-11e8-942f-0158a7777384.png)
 - Features demonstrated:
   - Graphic button
 - Requirements: image files must be present on SD card (Arduino) or directory (LINUX)
 - Expected behavior: Clicking on button terminates program
 
-## glsc_ex04 ##
+## gslc_ex04_ctrls ##
 ![snap04_c](https://user-images.githubusercontent.com/8510097/48299081-d5de6680-e47c-11e8-8b12-bb374eff735a.png)
 - Features demonstrated:
   - Push buttons
@@ -37,7 +37,7 @@ The following section details the various examples that are included with the GU
   - Slider controls
   - Additional Adafruit-GFX fonts (see `USE_EXTRA_FONTS`)
 
-## gslc_ex05 ##
+## gslc_ex05_pages ##
 ![snap05_c](https://user-images.githubusercontent.com/8510097/48299073-b5aea780-e47c-11e8-83ff-03a7335f22a7.png)
 ![snap05a_c](https://user-images.githubusercontent.com/8510097/48299075-b8110180-e47c-11e8-9b1f-25429fe08dd2.png)
 - Features demonstrated:
@@ -45,43 +45,48 @@ The following section details the various examples that are included with the GU
   - Checkboxes
   - Background image
 
-## gslc_ex06 ##
+## gslc_ex06_callbacks ##
 ![snap06_c](https://user-images.githubusercontent.com/8510097/48299235-54d49e80-e47f-11e8-9137-9695e4254f9a.png)
 - Features demonstrated:
   - Example of clipping
   - Custom Draw and Tick callback functions
 
-## gslc_ex07 ##
+## gslc_ex07_sliders ##
 ![snap07_c](https://user-images.githubusercontent.com/8510097/48299251-733a9a00-e47f-11e8-87ac-e35be6ba41d1.png)
 - Features demonstrated:
   - Sliders with dynamic color control and position callback
 - Expected behavior: Clicking on "SAVE" button terminates program,
   and no action when clicking on "Selected Room" button
 
-## gslc_ex10 ##
+## gslc_ex10_textbox ##
 - Features demonstrated:
   - Demonstrate textbox controls
 
-## gslc_ex16 ##
+## gslc_ex16_touch_hndlr ##
 - Features demonstrated:
   - Show the usage of the touch handler class, this class allows easy user adaption of new touch screens
   - Accept touch input, text button
 
-## gslc_ex17 ##
+## gslc_ex17_rotate ##
 - Features demonstrated:
   - Show the usage of dynamic rotation
   - Accept touch input, text button
 - Expected behavior: Clicking on button rotates the screen
 
-## gslc_ex18 ##
+## gslc_ex18_compound ##
 - Features demonstrated:
   - Multiple page handling
   - Background image
   - Compound elements
 - Requirements: image files must be present on SD card (Arduino) or directory (LINUX)
 
-## gslc_ex19 ##
+## gslc_ex19_smooth ##
 - Availability: ESP8266, ESP32
 - Features demonstrated:
   - Antialiased fonts
 - Requirements: font files have to be loaded into SPIFFS
+
+## gslc_ex21_input_ctrl ##
+- Features demonstrated:
+  - GPIO / pin control (Arduino)
+  - Keyboard (LINUX SDL)
