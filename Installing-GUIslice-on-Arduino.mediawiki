@@ -13,7 +13,7 @@ If you would like the most recent version of GUIslice under development, you can
 ** From the GUIslice page, click '''Clone or Download''' and then '''Download ZIP'''.
 ** Extract the ZIP file on your computer. This will probably create a <code>GUIslice-master</code> folder on your computer (let's call this the ''GUIslice unzipped folder'').
 * Create a ''GUIslice library folder'' for Arduino
-** Create a new folder <code>GUIslice</code> inside your ''Arduino libraries folder'' (eg. <code>My Documents\Arduino\libraries\GUIslice</code>). This will be the ''GUIslice library folder''
+** Create a new folder <code>GUIslice</code> inside your ''Arduino libraries folder'' (eg. <code>My Documents\examples\Arduino\libraries\GUIslice</code>). This will be the ''GUIslice library folder''
 ** Copy the source files from the unzipped folder (<code>GUIslice-master\src\*</code>) into the GUIslice library folder.
 * Install selected graphics and hardware libraries
 ** Use the Arduino IDE's '''Include Library -> Manage Libraries''' option to add the libraries according to the <code>GUIslice_config.h</code> settings. eg. ''Adafruit-GFX'' and ''Adafruit-ILI9341''.
