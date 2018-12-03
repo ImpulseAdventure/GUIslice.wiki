@@ -2,6 +2,7 @@ The GUIslice source code has been instrumented with ''doxygen'' markup to suppor
 
 = Latest API documentation =
 The latest API document (in PDF format) is can be downloaded directly from:
+* [https://impulseadventure.github.io/GUIslice/modules.html Online API documentation]
 * Attached to the [https://github.com/ImpulseAdventure/GUIslice/releases/latest GUIslice release notes] (<code>GUIslice_ref-v*.pdf</code>)
 * Included in the code [https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/GUIslice_ref.pdf /docs/GUIslice_ref.pdf]
 
