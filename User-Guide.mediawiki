@@ -19,6 +19,11 @@ By convention, GUIslice functions are prefixed with <code>gslc_*()</code>. Data 
 
 GUIslice does not depend on dynamic memory allocation (which can lead to issues in embedded designs), so many of the data structures that the library depends on are allocated in the user code (typically as global variables). This allows for efficient allocation of memory for the variable number of pages and elements in the project. Note that pointer passed to GUIslice commands should generally be statically declared (ie. not local variables that will go out of scope after the call).
 
+= GUIslice Builder =
+The easiest way to build a GUI is to start with the GUIslice Builder desktop application.
+Please refer to the [GUIslice Builder wiki](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder) pages for more information.
+
+Once you have created a basic skeleton framework for your GUI, you can proceed to edit your application as shown below. Note that the Builder will automatically generate much of the boilerplate code described below.
 
 = Initialization =
 The following includes should be added:
