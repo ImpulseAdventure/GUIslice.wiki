@@ -21,7 +21,7 @@ GUIslice does not depend on dynamic memory allocation (which can lead to issues 
 
 = GUIslice Builder =
 The easiest way to build a GUI is to start with the GUIslice Builder desktop application.
-Please refer to the [GUIslice Builder wiki](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder) pages for more information.
+Please refer to the [https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder GUIslice Builder wiki] pages for more information.
 
 Once you have created a basic skeleton framework for your GUI, you can proceed to edit your application as shown below. Note that the Builder will automatically generate much of the boilerplate code described below.
 
