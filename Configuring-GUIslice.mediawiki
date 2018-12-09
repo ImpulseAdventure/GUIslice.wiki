@@ -1,3 +1,5 @@
+'''Please note''': the configuration guide will be rewritten in the next few days to greatly simplify the config process.
+
 = Configuring GUIslice_config_*.h =
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, settings such as pin selection and driver selection will need modification.
 
