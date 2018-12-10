@@ -1,22 +1,21 @@
-# Configuring GUIslice for Arduino
 This guide describes the steps to configure the GUIslice library for Arduino and related devices
 
-## Supported Devices
+# Supported Devices
 This page details configuration that applies to the following:
 - **Arduino UNO** (*ATmega328P*)
 - **Arduino Pro Mini** (*ATmega328P*)
 - **Arduino Mega** (*ATmega2560*)
 - ... and many other similar devices
 
-## Target Build Environment
+# Target Build Environment
 For Arduino devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, but please see (*link coming soon*) for the alternate operation within PlatformIO.
 
-## Step 1: Determine display and touch driver for your display
+# Step 1: Determine display and touch driver for your display
 As is the case with any library, you must determine exactly which display driver is appropriate for your display. In most cases this should be clearly marked on the product page. Look for **ILI9341**, **ST7735**, **SSD1306**, **HX8357**, **PCD8544**, etc. In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this. (This display driver will be later used in GUIslice's `DRV_DISP_*` setting.)
 
 Displays that support touch will also advertise a separate driver associated with the capacitive or resistive touch capability. Look for: **STMPE610**, **FT6206**, **XPT2046**, etc. (This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting will be used.)
 
-## Step 2: Confirm display works with standalone driver examples
+# Step 2: Confirm display works with standalone driver examples
 Before attempting to run GUIslice, it is essential that the standalone graphics example included in the Adafruit-GFX display library has been configured and runs correctly. If the Adafruit example code doesn't work, GUIslice will not work, so please don't skip this step!
 
 In all cases, the [Adafruit-GFX](https://github.com/adafruit/Adafruit-GFX-Library) base graphics library needs to be installed first.
@@ -33,12 +32,12 @@ If your display has been marked with "mcufriend" then please download and instal
 - File → Examples → MCUFRIEND_kbv → graphicstest_kbv
 - Confirm that the example successfully compiles and runs, showing a series of display patterns
 
-## Default Configuration
+# Default Configuration
 The GUIslice library supports a large number of microcontrollers and displays. The default library configuration in Arduino mode supports the **Arduino UNO** / **ATmega2560** with the **[Adafruit 2.8" TFT Touch Shield for Arduino w/ Capacitive Touch](https://www.adafruit.com/product/1947)**.
 
 If you are using this device and display combination, then no further changes should be required to run the examples that come with GUIslice. Otherwise, read on for the changes needed to adapt for other device combinations.
 
-## Step 3: Locating GUIslice_config_ard.h
+# Step 3: Locating GUIslice_config_ard.h
 GUIslice expects to read configuration settings from the following location: `GUIslice/src/GUIslice_config_ard.h`
 
 The developers of the Arduino IDE aimed to make it as easy as possible for beginners, but the downside is that advanced libraries such as GUIslice require an extra step in order to override a library's configuration defaults.
@@ -55,7 +54,7 @@ The configuration file (`GUIslice_config_ard.h`) is located within the `\src` fo
 
 It is recommended to make a backup copy of your original `GUIslice_config_ard.h` file before making changes (although one can always download a new copy from the repository later if needed).
 
-## Note about setting GUIslice Config modes
+# Note about setting GUIslice Config modes
 Many of the GUIslice configuration options are dictated by either `#define <mode> <value>` or `#define <mode>` lines within the config file.
 
 In some cases the config file provides multiple related `#define <mode>` lines (such as `DRV_DISP_*`, with one line uncommented, and the remainder of the related modes commented out (with `//`). In order to change one of these config options, uncomment the desired mode and then comment out (or delete) the other related modes.
@@ -64,12 +63,12 @@ For other configuration modes, a single line `#define <mode> <value>` is provide
 
 From this point onwards, references will be made to "enabling" or "disabling" a config setting, with the above convention used.
 
-## Step 4: Update GUIslice config for display & pinout
+# Step 4: Update GUIslice config for display & pinout
 GUIslice supports a wide range of display and touch hardware in addition to the accompanying software drivers. We need to start by ensuring that GUIslice imports the appropriate display and touch drivers.
 
 If you are using a display *shield*, then the pinout wiring between the microcontroller and the display is hardcoded, making it much easier to ensure proper configuration and setup. In fact, a few of the more common display combinations are provided as canned example configurations within GUIslice. If the display is not a shield, then care must be taken to note that the wiring and GUIslice's `ADAGFX_PIN_*` configuration matches.
 
-### Option 4A: Using included Example Configuration
+## Option 4A: Using included Example Configuration
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-<cpu>-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
 - Copy the example config `cfg###-xxx-yyy.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
@@ -77,7 +76,7 @@ Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/t
 
 Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
 
-### Option 4B: Using Manual Configuration
+## Option 4B: Using Manual Configuration
 In most cases, an matching Example Configuration won't be available, and therefore the GUIslice pin configuration needs to be updated to match the settings that worked in the Adafruit graphicstest example earlier.
 
 Ensure Adafruit-GFX is used as the main driver mode by enabling `DRV_DISP_ADAGFX` and disabling any others.
@@ -91,15 +90,17 @@ Finally, we need to ensure that the configuration matches the wiring pinout.
 - Note the settings on `TFT_DC`, `TFT_CS`, etc. that worked earlier. Copy these same values to the GUIslice_config_ard.h's `ADAGFX_PIN_*` settings:
 - ![image](https://user-images.githubusercontent.com/8510097/49716573-f418bd00-fc08-11e8-82e6-5b69fdc9a04e.png)
  
-## Step 5: Test Basic GUIslice Display Operation
+# Step 5: Test Basic GUIslice Display Operation
 Now that we have the basic driver and display settings configured, it is time to test the basic operation of the GUIslice library.
 
-In the Arduino IDE, open up the **ex01_ard_basic** example:
-- File → Examples → GUIslice → arduino → ex01_ard_basic
-
+## Step 5A: Enable Debug, Disable Touch
 In order to facilitate debug, it is best to enable debug output and disable touch support **temporarily**. Modify the GUIslice_config_ard.h file in the following way:
 - Look for `#define DEBUG_ERR`. Change the value from `0` to `1`. This step enables debug messages out the Serial Monitor at the expense of extra memory consumption. For Arduino devices tight on memory, it is expected that DEBUG_ERR will disabled later (with `0`) once the library is confirmed to operate as expected.
 - Look for the `#define DRV_TOUCH_*` lines. Change the enabled `DRV_TOUCH_*` setting to `DRV_TOUCH_NONE`. Once display operation is confirmed as functional, the `DRV_TOUCH_*` setting can be changed back to the expected driver.
+
+## Step 5B: Run Display Example
+In the Arduino IDE, open up the **ex01_ard_basic** example:
+- File → Examples → GUIslice → arduino → ex01_ard_basic
 
 Enable the Serial Monitor in the Arduino IDE:
 - Tools → Serial Monitor
@@ -110,18 +111,45 @@ Run the sketch with Sketch → Upload
 - See if the display shows a gray background with write-framed box:
 - ![snap01_c](https://user-images.githubusercontent.com/8510097/48299102-21911000-e47d-11e8-9f3f-47544dfaea23.png)
 
-## Step 6: Test Basic GUIslice Touch Operation
+# Step 6: Test Basic GUIslice Touch Operation
 
-If the above display test works properly, then it is time to enable the touch driver and test again (if a touch device is used):
+If the above display test works properly, then it is time to enable the touch driver and test again (if a touch device is used).
+
+
+## Step 6A: Enable Touch
 - Revert the `DRV_TOUCH_*` line so that the correct touch driver is enabled (comment out `DRV_TOUCH_NONE`).
+
+## Step 6B: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
 - File → Examples → GUIslice → arduino → ex02_ard_btn_txt
 - Upload and confirm that a button responds to touch presses OK. Note that after releasing a touch on the button that the sketch is expected to "quit" and stop responding. Resetting the device will start the test again.
+- ![snap02_c](https://user-images.githubusercontent.com/8510097/48299100-19d16b80-e47d-11e8-8315-e40fc2344aa5.png)
 
-If the touch presses don't appear to line up as expected, it may be necessary to adjust the touch-to-display mapping setting. In most cases this can be done by changing the `GSLC_TOUCH_ROTATE` setting to a value 0,1,2 or 3. These settings will adjust the flip and swapping of touch axes versus the display orientation.
+## Step 6C: Troubleshooting Touch Operation
+If the touch presses don't appear to line up as expected, it may be necessary to adjust the touch-to-display mapping setting.
+- In most cases this can be done by changing the `GSLC_TOUCH_ROTATE` setting to a value 0,1,2 or 3. These settings will adjust the flip and swapping of touch axes versus the display orientation.
 - To further help debug any touch handling, you can enable the `DBG_TOUCH` feature which will display yellow markers corresponding to where the display is detecting touch presses (according to the above mapping settings).
 - Also, note that resistive displays may require calibration to be performed in order to ensure the touch presses line up as expected.
 
-## Step 6: Customize GUIslice Configuration
+# Step 7: Run other GUIslice Examples
+If the display and touch appear to be working correctly, experiment by loading up the other examples provided with GUIslice. For arduino devices, these can be loaded from the Arduino IDE under:
+- File → Examples → GUIslice → arduino → ex01_ard_* (*normal memory examples*)
+- File → Examples → GUIslice → arduino_min → ex01_ardmin_* (*minimum memory examples*)
+
+In the repository, the above examples are located in the `/examples/` directory.
+
+## Note Regarding Memory on Arduino
+It is important to note that Arduino devices based on the **ATmega328P** microcontroller (such as **Arduino UNO**, **Arduino Pro Mini**, etc.) are *extremely* limited in the amount of memory (RAM) that they provide, 2KB! There is very little memory available for a GUI after including the Adafruit-GFX and Adafruit display/touch libraries. As a result, GUIslice offers an optimized "minimum memory" API that pushes as much of the GUI code into FLASH memory as possible, greatly reducing the demands on the limited RAM available.
+
+These minimum memory examples are provided in the **arduino_min** folder and via the Arduino IDE under the same name.
+
+For extensive GUI displays, it is highly recommended to upgrade a more capable Arduino-like device with greater memory capacity, including:
+- Arduino MEGA / ATmega2560 [8KB]
+- ESP8266 / NodeMCU / ESP-32 [>80KB]
+
+For more details about running the GUI on low-memory Arduino devices, please see:
+- [GUIslice on low-memory Arduino Devices](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-and-Memory-Consumption)
+
+# Step 7: Customize GUIslice Configuration
 
 *This section will be added soon*
