@@ -92,6 +92,18 @@ In the repository, the above examples are located in the `/examples/` directory.
 ## Note Regarding Touch on M5stack
 The majority of GUIslice examples were written for a touch-enabled display. As the M5stack does not include a touchscreen, most of the examples will display a GUI but not respond to the push-button presses. Example `ex23` above demonstrates how the addition of a few lines of code can add GUI navigation by push-button to any of the other examples.
 
-# Step 7: Customize GUIslice Configuration
+In most cases, updating an example to support push-button control can be done by adding an input map global as well as calling the `InputMap*` functions to configure the button-to-GUI mapping.
+```C++
+  #define MAX_INPUT_MAP       3
+  gslc_tsInputMap m_asInputMap[MAX_INPUT_MAP];
+  ...
+  // Create the GUI input mapping (pin event to GUI action)
+  gslc_InitInputMap(&m_gui, m_asInputMap, MAX_INPUT_MAP);
+  gslc_InputMapAdd(&m_gui, GSLC_INPUT_PIN_ASSERT, GSLC_PIN_BTN_A, GSLC_ACTION_FOCUS_PREV, 0);
+  gslc_InputMapAdd(&m_gui, GSLC_INPUT_PIN_ASSERT, GSLC_PIN_BTN_B, GSLC_ACTION_SELECT, 0);
+  gslc_InputMapAdd(&m_gui, GSLC_INPUT_PIN_ASSERT, GSLC_PIN_BTN_C, GSLC_ACTION_FOCUS_NEXT, 0);
+```
+
+# Step 8: Customize GUIslice Configuration
 
 *This section will be added soon*
