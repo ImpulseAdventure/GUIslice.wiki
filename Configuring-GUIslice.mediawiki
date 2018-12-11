@@ -6,6 +6,8 @@ In the meantime, here is a link to the revised Arduino config guide in progress:
 * [[Configure-GUIslice-for-M5stack|Configuring GUIslice for M5stack]]
 * ... more to come ...
 
+------
+
 = Configuring GUIslice_config_*.h =
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, settings such as pin selection and driver selection will need modification.
 
