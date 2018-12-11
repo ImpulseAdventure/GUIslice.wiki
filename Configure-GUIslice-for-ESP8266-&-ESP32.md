@@ -30,16 +30,6 @@ First, follow the directions in the TFT_eSPI library to configure your User_Setu
 - File → Examples → TFT_eSPI → 320x240 → TFT_graphicstest_one_lib (or select an example matching your resolution)
 - Confirm that the example successfully compiles and runs, showing a series of display patterns
 
-# Default Configuration
-
-***
-
-**THE FOLLOWING NEEDS TO BE REVISED**
-
-The GUIslice library supports a large number of microcontrollers and displays. The default library configuration in Arduino mode supports the **Arduino UNO** / **ATmega2560** with the **[Adafruit 2.8" TFT Touch Shield for Arduino w/ Capacitive Touch](https://www.adafruit.com/product/1947)**.
-
-If you are using this device and display combination, then no further changes should be required to run the examples that come with GUIslice. Otherwise, read on for the changes needed to adapt for other device combinations.
-
 # Step 3: Locating GUIslice_config_ard.h
 GUIslice expects to read configuration settings from the following location: `GUIslice/src/GUIslice_config_ard.h`
 
@@ -69,7 +59,10 @@ From this point onwards, references will be made to "enabling" or "disabling" a 
 # Step 4: Update GUIslice config for display & pinout
 GUIslice supports a wide range of display and touch hardware in addition to the accompanying software drivers. We need to start by ensuring that GUIslice imports the appropriate display and touch drivers.
 
-If you are using a display *shield*, then the pinout wiring between the microcontroller and the display is hardcoded, making it much easier to ensure proper configuration and setup. In fact, a few of the more common display combinations are provided as canned example configurations within GUIslice. If the display is not a shield, then care must be taken to note that the wiring and GUIslice's `ADAGFX_PIN_*` configuration matches.
+Since the TFT_eSPI library's User_Setup already takes care of the physical configuration, there is no wiring / pinout to be configured within GUIslice. An example GUIslice config file has been created for TFT_eSPI users.
+
+***
+**THE FOLLOWING NEEDS TO BE UPDATED**
 
 ## Option 4A: Using included Example Configuration
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-<cpu>-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
