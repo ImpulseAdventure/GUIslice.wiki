@@ -10,7 +10,7 @@ This page details configuration that applies to the following:
 # Target Build Environment
 For Arduino devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, but please see (*link coming soon*) for the alternate operation within PlatformIO.
 
-# Step 1: Determine display and touch driver for your display
+# Step 1: Select display and touch driver for your display
 As is the case with any library, you must determine exactly which display driver is appropriate for your display. In most cases this should be clearly marked on the product page. Look for **ILI9341**, **ST7735**, **SSD1306**, **HX8357**, **PCD8544**, etc. In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this. (This display driver will be later used in GUIslice's `DRV_DISP_*` setting.)
 
 Displays that support touch will also advertise a separate driver associated with the capacitive or resistive touch capability. Look for: **STMPE610**, **FT6206**, **XPT2046**, etc. (This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting will be used.)
