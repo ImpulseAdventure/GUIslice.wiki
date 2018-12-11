@@ -139,16 +139,9 @@ If the display and touch appear to be working correctly, experiment by loading u
 In the repository, the above examples are located in the `/examples/` directory.
 
 ## Note Regarding Memory on Arduino
-It is important to note that Arduino devices based on the **ATmega328P** microcontroller (such as **Arduino UNO**, **Arduino Pro Mini**, etc.) are *extremely* limited in the amount of memory (RAM) that they provide, 2KB! There is very little memory available for a GUI after including the Adafruit-GFX and Adafruit display/touch libraries. As a result, GUIslice offers an optimized "minimum memory" API that pushes as much of the GUI code into FLASH memory as possible, greatly reducing the demands on the limited RAM available.
-
-These minimum memory examples are provided in the **arduino_min** folder and via the Arduino IDE under the same name.
-
-For extensive GUI displays, it is highly recommended to upgrade a more capable Arduino-like device with greater memory capacity, including:
-- Arduino MEGA / ATmega2560 [8KB]
-- ESP8266 / NodeMCU / ESP-32 [>80KB]
-
-For more details about running the GUI on low-memory Arduino devices, please see:
-- [GUIslice on low-memory Arduino Devices](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-and-Memory-Consumption)
+It is important to note that Arduino devices based on the **ATmega328P** microcontroller (such as **Arduino UNO**, **Arduino Pro Mini**, etc.) are *extremely* limited in the amount of memory (RAM) that they provide, 2KB! In order to enable GUIs to work on these devices, it is recommended to use the GUIslice Flash-based Elements otherwise it is likely that you will encounter errors indicating "out of memory".
+- For more details, please see [GUIslice on low-memory Arduino Devices](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-and-Memory-Consumption)
+- Examples designed for low-memory operation are located in: `/examples/arduino_min/`
 
 # Step 7: Customize GUIslice Configuration
 
