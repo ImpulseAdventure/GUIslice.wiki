@@ -1,7 +1,4 @@
 This guide describes the steps to configure the GUIslice library for Arduino and related devices
-
-# Supported Devices
-This page details configuration that applies to the following:
 - **Arduino UNO** (*ATmega328P*)
 - **Arduino Pro Mini** (*ATmega328P*)
 - **Arduino Mega** (*ATmega2560*)
