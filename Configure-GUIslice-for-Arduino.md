@@ -139,9 +139,11 @@ If the display and touch appear to be working correctly, experiment by loading u
 In the repository, the above examples are located in the `/examples/` directory.
 
 ## Note Regarding Memory on Arduino
-It is important to note that Arduino devices based on the **ATmega328P** microcontroller (such as **Arduino UNO**, **Arduino Pro Mini**, etc.) are *extremely* limited in the amount of memory (RAM) that they provide, 2KB! In order to enable GUIs to work on these devices, it is recommended to use the GUIslice Flash-based Elements otherwise it is likely that you will encounter errors indicating "out of memory".
+It is important to note that Arduino devices based on the **ATmega328P** microcontroller (such as **Arduino UNO**, **Arduino Pro Mini**, etc.) are *extremely* limited in the amount of memory (RAM) that they provide, 2KB! In order to enable GUIs to work on these devices, it is recommended to use the GUIslice Flash-based Elements otherwise it is likely that you will encounter compiler errors indicating `Not enough memory`.
 - For more details, please see [GUIslice on low-memory Arduino Devices](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-and-Memory-Consumption)
 - Examples designed for low-memory operation are located in: `/examples/arduino_min/`
+
+Error m
 
 # Step 7: Customize GUIslice Configuration
 
