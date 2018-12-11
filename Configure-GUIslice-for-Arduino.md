@@ -157,6 +157,6 @@ It is important to note that Arduino devices based on the **ATmega328P** microco
 - For more details, please see [GUIslice on low-memory Arduino Devices](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-and-Memory-Consumption)
 - Examples designed for low-memory operation are located in: `/examples/arduino_min/`
 
-# Step 7: Customize GUIslice Configuration
+# Step 8: Customize GUIslice Configuration
 
 *This section will be added soon*
