@@ -6,7 +6,7 @@ A separate set of examples have been created to demonstrate the use of RAM optim
 
 To see these examples, please refer to the [/arduino_min](https://github.com/ImpulseAdventure/GUIslice/tree/master/examples/arduino_min) folder.
 
-Please see [[Elements-in-Flash-Memory| Creating elements in Flash Memory]]
+Please see [Creating elements in Flash Memory](https://github.com/ImpulseAdventure/GUIslice/wiki/Elements-in-Flash-Memory)
 
 ## Arduino-compatible CPUs with more RAM
 In order to support GUI projects with a larger number of elements (or inclusion of the SD library), it is recommended that one select a microcontroller that offers more than 2KB of SRAM. The following Arduino-compatible processors offer considerably more SRAM:
