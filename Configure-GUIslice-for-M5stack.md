@@ -79,6 +79,7 @@ If the above display test works properly, then it is time to test the button han
 - In the Arduino IDE, open up the **ex23_m5_input_btn** example:
 - File → Examples → GUIslice → arduino → ex23_m5_input_btn
 - Upload and confirm that the physical push-buttons respond to presses and navigate through the display.
+- ![snap04_c](https://user-images.githubusercontent.com/8510097/48299081-d5de6680-e47c-11e8-8b12-bb374eff735a.png)
 
 # Step 7: Run other GUIslice Examples
 If the display and touch appear to be working correctly, experiment by loading up the other examples provided with GUIslice. For the M5stack, these can be loaded from the Arduino IDE under:
