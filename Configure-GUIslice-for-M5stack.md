@@ -1,7 +1,4 @@
-This guide describes the steps to configure the GUIslice library for the M5stack
-
-# Supported Devices
-This page details configuration that applies to the following:
+This guide describes the steps to configure the GUIslice library for the M5stackL
 - **M5stack** (*ESP-32*)
 
 # Target Build Environment
