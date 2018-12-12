@@ -4,6 +4,8 @@ This guide describes the steps to configure the GUIslice library for Arduino and
 - **Arduino Mega** (*ATmega2560*)
 - ... and many other similar devices
 
+Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+
 # Target Build Environment
 For Arduino devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, but please see (*link coming soon*) for the alternate operation within PlatformIO.
 
