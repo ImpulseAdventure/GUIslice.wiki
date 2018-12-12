@@ -1,3 +1,5 @@
+Return to [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki)
+
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, a number of settings may need to be customized to match your hardware and desired feature set.
 
 Please refer to the detailed configuration guide for each device family:
