@@ -31,3 +31,10 @@ The above installation provides the same GUIslice configuration (<code>GUIslice_
      GUIslice_ex.c
      GUIslice_ex.h
 * Modify the GUIslice config in each of the ''GUIslice example sketch folders'' as required
+
+
+= Arduino and Memory Consumption =
+The traditional '''Arduino''' (ATmega328P) has very limited (read-write) SRAM available to programs: generally only 2KB!
+
+For GUIslice operation on these very limited devices, please refer to:
+* [[Arduino-and-Memory-Consumption| Arduino and Low Memory Devices]]
