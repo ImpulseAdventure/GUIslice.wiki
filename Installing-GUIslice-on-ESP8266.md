@@ -1,3 +1,5 @@
+Return to: [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki)
+
 **NOTE: This guide will be rewritten shortly**
 
 In general, running GUIslice on an ESP8266 / NodeMCU can be done in the same way as for [Installing GUIslice on Arduino](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Arduino) with a couple exceptions:
