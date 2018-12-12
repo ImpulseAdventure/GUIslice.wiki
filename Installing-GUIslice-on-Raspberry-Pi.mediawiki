@@ -34,4 +34,4 @@ TODO: Fix the recommendations here to include a make target and include `example
 == Running GUIslice ==
 * Compile the examples
 * Run the examples
- sudo ./gslc-ex03
+ sudo ./ex02_lnx_btn_txt
