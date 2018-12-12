@@ -22,11 +22,11 @@
 == Compiling GUIslice ==
 GUIslice comes with a Makefile that can be used directly with the make command. However, it is also possible to auto-generate a Makefile via `cmake`. The following summarizes the two approaches.
 === Method 1: Compiling with built-in Makefile ===
- cd tests
+ cd examples/linux
  make all
 
 === Method 2: Auto-generating Makefile with cmake ===
- cd tests
+ cd examples/linux
  cmake .
  make
 TODO: Fix the recommendations here to include a make target and include `examples/CMakeLists.txt`
