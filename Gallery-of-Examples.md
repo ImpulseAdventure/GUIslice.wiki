@@ -111,5 +111,15 @@ The following section details the various examples that are included with the GU
 - Features demonstrated:
   - Keyboard (LINUX SDL)
 
-## ex23_??? ##
+## ex23_m5_input_btn ##
+- Availability: M5stack
+- Features demonstrated:
+  - Integrated button control
+
+## ex24_tabs ##
+- Features demonstrated:
+  - Multiple page / layers / tab controls
+- Note that this feature is in proof-of-concept phase
+
+## ex25_??? ##
 - This example available for future pull requests
