@@ -1,0 +1,14 @@
+There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, a number of settings may need to be customized to match your hardware and desired feature set.
+
+Please refer to the detailed configuration guide for each device family:
+- [Configuring GUIslice for Arduino / AVR / ATmega](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-Arduino)
+- [Configuring GUIslice for M5stack](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-M5stack)
+- Configuring GUIslice for ESP8266 / ESP32 - *Currently in progress*
+- Configuring GUIslice for Cortex M0 / M3 / M4 / M4F - *Currently in progress*
+- Configuring GUIslice for STM32- *Currently in progress*
+- Configuring GUIslice for Raspberry Pi / LINUX / VM- *Currently in progress*
+
+**NOTE 2018/12/12**: More guides are currently in development, please check back in the next few days
+
+For detailed information regarding the various configuration options within the confile file:
+- [Config Mode Details](https://github.com/ImpulseAdventure/GUIslice/wiki/Config-Mode-Details)
