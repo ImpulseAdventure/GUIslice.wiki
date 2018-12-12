@@ -3,8 +3,9 @@
   - [Arduino](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Arduino)
   - [ESP8266/ESP32](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-ESP8266)
   - [Raspberry Pi](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Raspberry-Pi)
-- User Guide
+- Writing Code
   - [GUIslice Builder tool](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder)
   - [How to Configure GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
   - [GUIslice API Command Reference](https://github.com/ImpulseAdventure/GUIslice/wiki/API-Reference)
+  - [User Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/User-Guide)
 - [Troubleshooting](https://github.com/ImpulseAdventure/GUIslice/wiki/Troubleshooting)
