@@ -117,6 +117,7 @@ The following section details the various examples that are included with the GU
   - Integrated button control
 
 ## ex24_tabs ##
+![image](https://user-images.githubusercontent.com/8510097/49851282-7cc46400-fd95-11e8-855e-8a22de15f735.png)
 - Features demonstrated:
   - Multiple page / layers / tab controls
 - Note that this feature is in proof-of-concept phase
