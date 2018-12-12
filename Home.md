@@ -19,9 +19,13 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
 - [Gallery of Example Programs](https://github.com/ImpulseAdventure/GUIslice/wiki/Gallery-of-Examples)
 - [GUIslice Builder](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder) - Auto-generate your GUI layouts here!
 
-## User Guide
+## Configuring
 - [How to Configure GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+
+## Writing Code for GUIslice
 - [GUIslice API Command Reference](https://github.com/ImpulseAdventure/GUIslice/wiki/API-Reference)
+- [User Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/User-Guide) (*to be updated*)
+- [Developer Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Developer-Guide) (*to be updated*)
 
 ## Features & Bug Reports
 - [Troubleshooting Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Troubleshooting) - Start here if you encounter a problem
@@ -31,10 +35,6 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
 ## GUIslice Development Status
 - [Latest Updates & Work in Progress](https://github.com/ImpulseAdventure/GUIslice/issues/85)
 - [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) for major versions
-
-## Developer Guide
-- [User Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/User-Guide) (*to be updated*)
-- [Developer Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Developer-Guide) (*to be updated*)
 
 **Users are welcomed to edit/add to this wiki!**
 
