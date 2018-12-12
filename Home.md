@@ -24,8 +24,8 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
 
 ## Writing Code for GUIslice
 - [GUIslice API Command Reference](https://github.com/ImpulseAdventure/GUIslice/wiki/API-Reference)
-- [User Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/User-Guide) (*to be updated*)
-- [Developer Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Developer-Guide) (*to be updated*)
+- [User Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/User-Guide)
+- [Data Structures](https://github.com/ImpulseAdventure/GUIslice/wiki/Developer-Guide) (*to be updated*)
 
 ## Features & Bug Reports
 - [Troubleshooting Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Troubleshooting) - Start here if you encounter a problem
