@@ -14,12 +14,15 @@ In the case of ESP8266 / ESP32 devices, it is strongly recommended that users ut
 If using TFT_eSPI, the GUIslice configuration should enable the following display driver: `DRV_DISP_TFT_ESPI`. In this mode, GUIslice will depend on the correct display configuration in the TFT_eSPI library.
 
 Displays that support touch will generally advertise a separate driver associated with the capacitive or resistive touch capability. Look for:
-- **STMPE610** (resistive)
-- **FT6206** (capacitive)
-- **XPT2046**
-- etc.
 
-This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting can be used.
+|Touch Device|Type|GSLC_DRV_TOUCH_* setting|
+|---|---|---|
+|None|n/a|DRV_TOUCH_NONE|
+|**STMPE610**|resistive|DRV_TOUCH_ADA_STMPE610|
+|**FT6206**|capacitive|DRV_TOUCH_ADA_FT6206|
+|**XPT2046**|resistive|DRV_TOUCH_TFT_ESPI|
+
+This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting.
 
 # Step 2: Confirm display works with standalone driver examples
 Before attempting to run GUIslice, it is essential that the standalone graphics example included in the TFT_eSPI display library has been configured and runs correctly. If the TFT_eSPI example code doesn't work, GUIslice will not work, so please don't skip this step!
