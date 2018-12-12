@@ -1,3 +1,6 @@
+Return to: [https://github.com/ImpulseAdventure/GUIslice/wiki GUIslice Overview]
+
+
 = Running Raspberry Pi example =
 
 == Installing Prerequisites ==
