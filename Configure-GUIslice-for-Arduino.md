@@ -82,7 +82,11 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 If you are using a display *shield*, then the pinout wiring between the microcontroller and the display is hardcoded, making it much easier to ensure proper configuration and setup. In fact, a few of the more common display combinations are provided as canned example configurations within GUIslice. If the display is not a shield, then care must be taken to note that the wiring and GUIslice's `ADAGFX_PIN_*` configuration matches.
 
 ## Option 4A: Using included Example Configuration
-Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-<cpu>-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
+Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. At this time, the following example configs are provided:
+- [cfg013-ard-ada_shld28.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/cfg013-ard-ada_shld28.h): Arduino + Adafruit 2.8" TFT (resistive touch)
+- *More examples will appear shortly...*
+
+If a matching configuration exists, copy this file (`cfg###-<cpu>-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
 - Copy the example config `cfg###-xxx-yyy.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
 - Rename the example config to `GUIslice_config_ard.h`
