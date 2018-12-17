@@ -16,7 +16,7 @@ As is the case with any library, you must determine exactly which display driver
 - **SSD1306**
 - **HX8357**
 - **PCD8544**
-- **mcufriend** (support coming soon)
+- **mcufriend** (support [coming soon](https://github.com/ImpulseAdventure/GUIslice/issues/82))
 
 In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this. This display driver will be later used in GUIslice's `DRV_DISP_*` setting.
 
