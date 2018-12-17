@@ -76,7 +76,7 @@ Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/t
 Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
 
 ## Option 4B: Using Manual Configuration
-In most cases, an matching Example Configuration won't be available, and therefore the GUIslice pin configuration needs to be updated to match the settings that worked in the Adafruit graphicstest example earlier.
+In many cases, a matching Example Configuration won't be available, and therefore the GUIslice pin configuration needs to be updated to match the settings that worked in the Adafruit graphicstest example earlier.
 
 Ensure Adafruit-GFX is used as the main driver mode by enabling `DRV_DISP_ADAGFX` and disabling any others.
 - ![image](https://user-images.githubusercontent.com/8510097/49717015-735ac080-fc0a-11e8-8eee-8582f9abca8f.png)
@@ -137,10 +137,6 @@ If the display and touch appear to be working correctly, experiment by loading u
 
 In the repository, the above examples are located in the `/examples/` directory.
 
-## Note Regarding Memory on Arduino
-It is important to note that Arduino devices based on the **ATmega328P** microcontroller (such as **Arduino UNO**, **Arduino Pro Mini**, etc.) are *extremely* limited in the amount of memory (RAM) that they provide, 2KB! In order to enable GUIs to work on these devices, it is recommended to use the GUIslice Flash-based Elements otherwise it is likely that you will encounter compiler errors indicating `Not enough memory`.
-- For more details, please see [GUIslice on low-memory Arduino Devices](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-and-Memory-Consumption)
-- Examples designed for low-memory operation are located in: `/examples/arduino_min/`
 
 # Step 8: Customize GUIslice Configuration
 
