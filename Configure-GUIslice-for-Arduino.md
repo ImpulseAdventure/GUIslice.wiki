@@ -16,7 +16,7 @@ As is the case with any library, you must determine exactly which display driver
 - **SSD1306**
 - **HX8357**
 - **PCD8544**
-- etc.
+- **mcufriend** (support coming soon)
 
 In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this. This display driver will be later used in GUIslice's `DRV_DISP_*` setting.
 
@@ -24,7 +24,6 @@ Displays that support touch will also advertise a separate driver associated wit
 - **STMPE610** (resistive)
 - **FT6206** (capacitive)
 - **XPT2046** (resistive)
-- etc.
 
 This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting will be used.
 
