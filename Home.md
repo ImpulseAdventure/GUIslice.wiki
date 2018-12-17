@@ -17,12 +17,13 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
   - [Installing on ESP8266 / ESP32](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-ESP8266)
   - [Installing on Raspberry Pi](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Raspberry-Pi)
 - [Gallery of Example Programs](https://github.com/ImpulseAdventure/GUIslice/wiki/Gallery-of-Examples)
-- [GUIslice Builder](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder) - Auto-generate your GUI layouts here!
+
 
 ## Configuring
 - [How to Configure GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
 
 ## Writing Code for GUIslice
+- [GUIslice Builder](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder) - Auto-generate your GUI layouts here!
 - [GUIslice API Command Reference](https://github.com/ImpulseAdventure/GUIslice/wiki/API-Reference)
 - [User Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/User-Guide)
 - [Data Structures](https://github.com/ImpulseAdventure/GUIslice/wiki/Developer-Guide)
