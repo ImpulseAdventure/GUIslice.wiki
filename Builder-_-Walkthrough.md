@@ -5,6 +5,8 @@ Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/G
 The following is a walkthrough example that demonstrates how to create a functional GUI in only a couple minutes!
 The example application implements a simple button-controlled up/down counter and associated progress bar.
 
+Note that it is essential that the GUIslice examples have been [configured and running properly](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) before using the Builder.
+
 ## Overview of Steps
 **Walkthrough for Initial GUI generation**
 - GUIslice Builder Operation
@@ -27,6 +29,8 @@ The example application implements a simple button-controlled up/down counter an
 The last part of the walkthrough demonstrates how the Builder can be used to make further GUI updates based on top of any user modifications to the sketch code. In this part, a dynamic progress bar is added.
 
 ## GUIslice Builder operation
+The first essential step is to ensure that the GUIslice examples are [configured and running properly](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice).
+
 After installing GUIslice Builder (for [Windows](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-Windows) or [LINUX](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX)), launch the application.
 ![image](https://user-images.githubusercontent.com/8510097/48691168-59d3d500-eb86-11e8-84ef-1f4bed6a2adc.png)
 
@@ -137,5 +141,4 @@ The following sequence is used in order to make further GUI updates from within 
 ![image](https://user-images.githubusercontent.com/8510097/48757947-43e01600-ec53-11e8-9381-de2a1044a992.png)
 
 *Second part walkthrough to be documented soon...*
-
 
