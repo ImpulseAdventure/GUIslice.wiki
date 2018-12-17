@@ -52,36 +52,20 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 Since the TFT_eSPI library's User_Setup already takes care of the physical configuration, there is no wiring / pinout to be configured within GUIslice. An example GUIslice config file has been created for TFT_eSPI users.
 
 ***
-**THE FOLLOWING NEEDS TO BE UPDATED**
 
 ## Option 4A: Using included Example Configuration
-Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-<cpu>-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
+Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-esp-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
 - Copy the example config `cfg###-xxx-yyy.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
 - Rename the example config to `GUIslice_config_ard.h`
 
 Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
-
-## Option 4B: Using Manual Configuration
-In many cases, a matching Example Configuration won't be available, and therefore the GUIslice pin configuration needs to be updated to match the settings that worked in the Adafruit graphicstest example earlier.
-
-Ensure Adafruit-GFX is used as the main driver mode by enabling `DRV_DISP_ADAGFX` and disabling any others.
-- ![image](https://user-images.githubusercontent.com/8510097/49717015-735ac080-fc0a-11e8-8eee-8582f9abca8f.png)
-
-Now, select the appropriate Adafruit display driver matching the controller in Step 1, by enabling one of the `DRV_DISP_ADAGFX_*` modes.
-
-Finally, we need to ensure that the configuration matches the wiring pinout.
-- Look for the line that instantiates the Adafruit display (such as Adafruit_ILI9341):
-- ![image](https://user-images.githubusercontent.com/8510097/49716440-a308c900-fc08-11e8-9fd7-d09d7457d09e.png)
-- Note the settings on `TFT_DC`, `TFT_CS`, etc. that worked earlier. Copy these same values to the GUIslice_config_ard.h's `ADAGFX_PIN_*` settings:
-- ![image](https://user-images.githubusercontent.com/8510097/49716573-f418bd00-fc08-11e8-82e6-5b69fdc9a04e.png)
  
 # Step 5: Test Basic GUIslice Display Operation
 Now that we have the basic driver and display settings configured, it is time to test the basic operation of the GUIslice library.
 
-## Step 5A: Enable Debug, Disable Touch
-In order to facilitate debug, it is best to enable debug output and disable touch support **temporarily**. Modify the GUIslice_config_ard.h file in the following way:
-- Look for `#define DEBUG_ERR`. Change the value from `0` to `1`. This step enables debug messages out the Serial Monitor at the expense of extra memory consumption. For Arduino devices tight on memory, it is expected that DEBUG_ERR will disabled later (with `0`) once the library is confirmed to operate as expected.
+## Step 5A: Disable Touch
+In order to facilitate debug, it is best to disable touch support **temporarily**. Modify the GUIslice_config_ard.h file in the following way:
 - Look for the `#define DRV_TOUCH_*` lines. Change the enabled `DRV_TOUCH_*` setting to `DRV_TOUCH_NONE`. Once display operation is confirmed as functional, the `DRV_TOUCH_*` setting can be changed back to the expected driver.
 
 ## Step 5B: Run Display Example
