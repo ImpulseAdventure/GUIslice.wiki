@@ -51,9 +51,7 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 
 Since the TFT_eSPI library's User_Setup already takes care of the physical configuration, there is no wiring / pinout to be configured within GUIslice. An example GUIslice config file has been created for TFT_eSPI users.
 
-***
-
-## Option 4A: Using included Example Configuration
+## Using included Example Configuration
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-esp-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
 - Copy the example config `cfg###-xxx-yyy.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
