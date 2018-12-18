@@ -9,7 +9,7 @@ This guide describes the steps to configure the GUIslice library for Arduino and
 For ESP8266 / ESP32 devices, GUIslice can be built within the **Arduino IDE**.
 
 # Step 1: Select display and touch driver for your display
-In the case of ESP8266 / ESP32 devices, it is strongly recommended that users utilize bodmer's TFT_eSPI graphics library as the display driver. His library has been highly optimized for these devices.
+In the case of ESP8266 / ESP32 devices, it is strongly recommended that users utilize [bodmer's TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) graphics library as the display driver. His library has been highly optimized for these devices.
 
 If using TFT_eSPI, the GUIslice configuration should enable the following display driver: `DRV_DISP_TFT_ESPI`. In this mode, GUIslice will depend on the correct display configuration in the TFT_eSPI library.
 
