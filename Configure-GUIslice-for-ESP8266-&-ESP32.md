@@ -86,6 +86,9 @@ If the above display test works properly, then it is time to enable the touch dr
 
 ## Step 6A: Enable Touch
 - Revert the `DRV_TOUCH_*` line so that the correct touch driver is enabled (comment out `DRV_TOUCH_NONE`).
+- Refer to **Step 1** for details.
+
+- For TFT_eSPI, it is important that the `TOUCH_CS` is enabled (uncommented) in the TFT_eSPI library’s `User_Setup.h` file.
 
 ## Step 6B: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
