@@ -19,8 +19,9 @@ Displays that support touch will generally advertise a separate driver associate
 |---|---|---|
 |None|n/a|DRV_TOUCH_NONE|
 |**STMPE610**|resistive|DRV_TOUCH_ADA_STMPE610|
-|**FT6206**|capacitive|DRV_TOUCH_ADA_FT6206|
 |**XPT2046**|resistive|DRV_TOUCH_TFT_ESPI|
+|**FT6206**|capacitive|DRV_TOUCH_ADA_FT6206|
+
 
 This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting.
 
