@@ -21,9 +21,12 @@ As is the case with any library, you must determine exactly which display driver
 In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this. This display driver will be later used in GUIslice's `DRV_DISP_*` setting.
 
 Displays that support touch will also advertise a separate driver associated with the capacitive or resistive touch capability. Look for:
-- **STMPE610** (resistive)
-- **FT6206** (capacitive)
-- **XPT2046** (resistive)
+|Touch Device|Type|GSLC_DRV_TOUCH_* setting|
+|---|---|---|
+|None|n/a|DRV_TOUCH_NONE|
+|**STMPE610**|resistive|DRV_TOUCH_ADA_STMPE610|
+|**XPT2046**|resistive|DRV_TOUCH_ADA_XPT2046|
+|**FT6206**|capacitive|DRV_TOUCH_ADA_FT6206|
 
 This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting will be used.
 
