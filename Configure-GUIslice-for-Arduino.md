@@ -23,9 +23,9 @@ At this time, the following example configs are provided:
 |Arduino|**ILI9341**|**FT6206** (cap)|[`ard-adagfx-ili9341-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-ft6206.h)||
 |Arduino|**ST7735**|None|`ard-adagfx-st7735-notouch.h`|*Coming soon*|
 |Arduino|**SSD1306**|None|`ard-adagfx-ssd1306-notouch.h`|*Coming soon*|
-|Arduino|**HX8357**|None|`ard-adagfx-hx8357-notouch.h`|*Coming soon*|
-|Arduino|**HX8357**|**STMPE610** (res)|`ard-adagfx-hx8357-stmpe610.h`|*Coming soon*|
-|Arduino|**HX8357**|**FT6206** (cap)|`ard-adagfx-hx8357-ft6206.h`|*Coming soon*|
+|Arduino|**HX8357**|None|[`ard-adagfx-hx8357-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-notouch.h)||
+|Arduino|**HX8357**|**STMPE610** (res)|[`ard-adagfx-hx8357-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-stmpe610.h)||
+|Arduino|**HX8357**|**FT6206** (cap)|[`ard-adagfx-hx8357-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-ft6206.h)||
 |Arduino|**PCD8544**|None|`ard-adagfx-pcd8544-notouch.h`|*Coming soon*|
 |Arduino|**mcufriend**|None|`ard-adagfx-mcufriend-notouch.h`|[*Coming soon*](https://github.com/ImpulseAdventure/GUIslice/issues/82)|
 |Arduino|**mcufriend**|**STMPE610** (res)|`ard-adagfx-mcufriend-stmpe610.h`|[*Coming soon*](https://github.com/ImpulseAdventure/GUIslice/issues/82)|
