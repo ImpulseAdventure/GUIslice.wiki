@@ -21,7 +21,7 @@ At this time, the following example configs are provided:
 |---|---|---|---|---|
 |ESP8266 / ESP32|TFT_eSPI|None|[`esp-tftespi-default-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-notouch.h)||
 |ESP8266 / ESP32|TFT_eSPI|**STMPE610** (res)|[`esp-tftespi-default-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-stmpe610.h)||
-|ESP8266 / ESP32|TFT_eSPI|**FT6206** (cap)|`esp-tftespi-default-ft6206.h`|*Coming soon*|
+|ESP8266 / ESP32|TFT_eSPI|**FT6206** (cap)[`esp-tftespi-default-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-ft6206.h)||
 
 - *More examples will appear shortly...*
 
