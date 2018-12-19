@@ -13,17 +13,19 @@ In the case of ESP8266 / ESP32 devices, it is strongly recommended that users ut
 
 If using TFT_eSPI, the GUIslice configuration should enable the following display driver: `DRV_DISP_TFT_ESPI`. In this mode, GUIslice will depend on the correct display configuration in the TFT_eSPI library.
 
-Displays that support touch will generally advertise a separate driver associated with the capacitive or resistive touch capability. Look for:
+Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the `simple` touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
-|Touch Device|Type|GSLC_DRV_TOUCH_* setting|
-|---|---|---|
-|None|n/a|DRV_TOUCH_NONE|
-|**STMPE610**|resistive|DRV_TOUCH_ADA_STMPE610|
-|**XPT2046**|resistive|DRV_TOUCH_TFT_ESPI|
-|**FT6206**|capacitive|DRV_TOUCH_ADA_FT6206|
+At this time, the following example configs are provided:
 
+|CPU|Display Driver|Touch Driver|Example Config|Notes|
+|---|---|---|---|---|
+|ESP8266 / ESP32|TFT_eSPI|None|[`esp-tftespi-default-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-notouch.h)||
+|ESP8266 / ESP32|TFT_eSPI|**STMPE610** (res)|[`esp-tftespi-default-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-stmpe610.h)||
+|ESP8266 / ESP32|TFT_eSPI|**FT6206** (cap)|`esp-tftespi-default-ft6206.h`|*Coming soon*|
 
-This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting.
+- *More examples will appear shortly...*
+
+Take note of the *Example Config* that best matches your setup, as you will be selecting this file in Step 4.
 
 # Step 2: Confirm display works with standalone driver examples
 Before attempting to run GUIslice, it is essential that the standalone graphics example included in the TFT_eSPI display library has been configured and runs correctly. If the TFT_eSPI example code doesn't work, GUIslice will not work, so please don't skip this step!
@@ -53,9 +55,9 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 Since the TFT_eSPI library's User_Setup already takes care of the physical configuration, there is no wiring / pinout to be configured within GUIslice. An example GUIslice config file has been created for TFT_eSPI users.
 
 ## Using included Example Configuration
-Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`cfg###-esp-<display>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
+Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display combination that matches your setup. If one exists, copy this file (`esp-*.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
-- Copy the example config `cfg###-xxx-yyy.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
+- Copy the example config `esp-*.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
 - Rename the example config to `GUIslice_config_ard.h`
 
 Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
