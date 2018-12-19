@@ -49,7 +49,7 @@ If your display has been marked with "mcufriend" then please download and instal
 - Confirm that the example successfully compiles and runs, showing a series of display patterns
 
 # Default Configuration
-The GUIslice library supports a large number of microcontrollers and displays. The default library configuration in Arduino mode supports the **Arduino UNO** / **ATmega2560** with the **[Adafruit 2.8" TFT Touch Shield for Arduino w/ Capacitive Touch](https://www.adafruit.com/product/1947)**.
+The GUIslice library supports a large number of microcontrollers and displays. The default library configuration in Arduino mode supports the **Arduino UNO** / **ATmega2560** with an **ILI9341** display and **STMPE610** resistive touch controllers, for example: **[Adafruit 2.8" TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651)**.
 
 If you are using this device and display combination, then no further changes should be required to run the examples that come with GUIslice. Otherwise, read on for the changes needed to adapt for other device combinations.
 
