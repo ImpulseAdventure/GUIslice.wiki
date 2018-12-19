@@ -10,26 +10,30 @@ Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/w
 For Arduino devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, but please see (*link coming soon*) for the alternate operation within PlatformIO.
 
 # Step 1: Select display and touch driver for your display
-As is the case with any library, you must determine exactly which display driver is appropriate for your display. In most cases this should be clearly marked on the product page. Look for:
-- **ILI9341**
-- **ST7735**
-- **SSD1306**
-- **HX8357**
-- **PCD8544**
-- **mcufriend** (support [coming soon](https://github.com/ImpulseAdventure/GUIslice/issues/82))
+As is the case with any library, you must determine exactly which *Display Driver* is appropriate for your display device. In most cases this will be marked on the product page. In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this, especially because received parts don't always match the listing.
 
-In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this. This display driver will be later used in GUIslice's `DRV_DISP_*` setting.
+Display modules may incorporate a resistive or capacitive touch capability. These modules will also generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the `simple` touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
-Displays that support touch will also advertise a separate driver associated with the capacitive or resistive touch capability. Look for:
+At this time, the following example configs are provided:
 
-|Touch Device|Type|GSLC_DRV_TOUCH_* setting|
-|---|---|---|
-|None|n/a|DRV_TOUCH_NONE|
-|**STMPE610**|resistive|DRV_TOUCH_ADA_STMPE610|
-|**XPT2046**|resistive|DRV_TOUCH_ADA_XPT2046|
-|**FT6206**|capacitive|DRV_TOUCH_ADA_FT6206|
+|CPU|Display Driver|Touch Driver|Example Config|Notes|
+|---|---|---|---|---|
+|Arduino|**ILI9341**|None|[`ard-adagfx-ili9341-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-notouch.h)||
+|Arduino|**ILI9341**|**STMPE610** (res)|[`ard-adagfx-ili9341-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-stmpe610.h)||
+|Arduino|**ILI9341**|**FT6206** (cap)|[`ard-adagfx-ili9341-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-ft6206.h)||
+|Arduino|**ST7735**|None|`ard-adagfx-st7735-notouch.h`|*Coming soon*|
+|Arduino|**SSD1306**|None|`ard-adagfx-ssd1306-notouch.h`|*Coming soon*|
+|Arduino|**HX8357**|None|`ard-adagfx-hx8357-notouch.h`|*Coming soon*|
+|Arduino|**HX8357**|**STMPE610** (res)|`ard-adagfx-hx8357-stmpe610.h`|*Coming soon*|
+|Arduino|**HX8357**|**FT6206** (cap)|`ard-adagfx-hx8357-ft6206.h`|*Coming soon*|
+|Arduino|**PCD8544**|None|`ard-adagfx-pcd8544-notouch.h`|*Coming soon*|
+|Arduino|**mcufriend**|None|`ard-adagfx-mcufriend-notouch.h`|[*Coming soon*](https://github.com/ImpulseAdventure/GUIslice/issues/82)|
+|Arduino|**mcufriend**|**STMPE610** (res)|`ard-adagfx-mcufriend-stmpe610.h`|[*Coming soon*](https://github.com/ImpulseAdventure/GUIslice/issues/82)|
+|Arduino|**mcufriend**|**FT6206** (cap)|`ard-adagfx-mcufriend-ft6206.h`|[*Coming soon*](https://github.com/ImpulseAdventure/GUIslice/issues/82)|
 
-This touch driver will be later used in GUIslice's `DRV_TOUCH_*` setting. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting will be used.
+- *More examples will appear shortly...*
+
+Take note of the *Example Config* that best matches your setup, as you will be selecting this file in Step 4.
 
 # Step 2: Confirm display works with standalone driver examples
 Before attempting to run GUIslice, it is essential that the standalone graphics example included in the Adafruit-GFX display library has been configured and runs correctly. If the Adafruit example code doesn't work, GUIslice will not work, so please don't skip this step!
@@ -71,13 +75,10 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 If you are using a display *shield*, then the pinout wiring between the microcontroller and the display is hardcoded, making it much easier to ensure proper configuration and setup. In fact, a few of the more common display combinations are provided as canned example configurations within GUIslice. If the display is not a shield, then care must be taken to note that the wiring and GUIslice's `ADAGFX_PIN_*` configuration matches.
 
 ## Step 4A: Start with Example Configuration
-Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. At this time, the following example configs are provided:
-- [ard-adagfx-ili9341-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-notouch.h): Arduino + ILI9341
-- [ard-adagfx-ili9341-stmpe610.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-stmpe610.h): Arduino + ILI9341 + STMPE610 (resistive touch)
-- [ard-adagfx-ili9341-ft6206.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-stmpe610.h): Arduino + ILI9341 + FT6206 (capacitive touch)
-- *More examples will appear shortly...*
+Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
+- `<CPU>-<display_driver>-<display_controller>-<touch_controller>`.h
 
-If a matching configuration exists, copy this file (`<cpu>-<disp_drv>-<disp_ctl>-<touch_ctl>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
+If a matching configuration exists, copy the example config file (`<cpu>-<disp_drv>-<disp_ctl>-<touch_ctl>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
 - Copy the example config `<cpu>-<disp_drv>-<disp_ctl>-<touch_ctl>.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
 - Rename the example config to `GUIslice_config_ard.h`
