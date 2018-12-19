@@ -45,9 +45,9 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 Since the M5stack is a fully integrated device, there is no wiring / pinout to be configured within GUIslice. An example config file has been created for M5stack.
 
 ## Using included Example Configuration
-Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for the [`cfg032-m5stack.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/cfg032-m5stack.h) configuration file. Copy this file over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
+Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for the [`m5-m5-default-btn3.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/m5-m5-default-btn3.h) configuration file. Copy this file over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
 - Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
-- Copy the example config `cfg032-m5stack.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
+- Copy the example config `m5-*.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
 - Rename the example config to `GUIslice_config_ard.h`
 
 # Step 5: Test Basic GUIslice Display Operation
