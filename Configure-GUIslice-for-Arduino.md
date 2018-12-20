@@ -7,7 +7,12 @@ This guide describes the steps to configure the GUIslice library for Arduino and
 Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
 
 # Target Build Environment
-For Arduino devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, but please see (*link coming soon*) for the alternate operation within PlatformIO.
+For Arduino devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, documentation for PlatformIO may be written at a later date.
+
+**Important Note**
+Due to a bug in the Arduino IDE compiler, it is important that the **Arduino AVR Boards** is not set to version `1.6.22` or `1.6.23`. Please refer to the [Installing GUIslice for Arduino](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Arduino) guide.
+
+
 
 # Step 1: Select display and touch driver for your display
 As is the case with any library, you must determine exactly which *Display Driver* is appropriate for your display device. In most cases this will be marked on the product page. In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this, especially because received parts don't always match the listing.
