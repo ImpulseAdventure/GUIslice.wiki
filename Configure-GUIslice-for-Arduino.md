@@ -121,7 +121,7 @@ If the above display test works properly, then it is time to enable the touch dr
 
 
 ## Step 6A: Enable Touch
-- Revert the `DRV_TOUCH_*` line so that the correct touch driver is enabled (comment out `DRV_TOUCH_NONE`).
+- Reselect the original configuration (by overwriting GUIslice_config_ard.h) identified in Step 1.
 
 ## Step 6B: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
