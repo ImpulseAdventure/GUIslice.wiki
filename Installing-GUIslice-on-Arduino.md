@@ -4,11 +4,12 @@ Return to: [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki
 The following options are available for users who wish to use the **Arduino IDE** for development.
 
 ## Note about Arduino IDE Versions
-Please note that there is a bug in the compiler shipping with latest Arduino IDE versions (1.8.6, 1.8.7) that can impact build stability (resulting in a `lto1.exe` error). It is recommended that users select **Arduino AVR Boards** version **1.6.21** in the Board Manager:
+Please note that there is a [bug in the compiler](https://github.com/arduino/ArduinoCore-avr/issues/55) shipping with latest Arduino IDE versions (1.8.6, 1.8.7) that can impact build stability (resulting in a `lto1.exe` error). It is recommended that users select **Arduino AVR Boards** version **1.6.21** in the Board Manager:
 - In Arduino IDE, select *Tools* -> *Board: ...* -> *Boards Manager*
 - Find *Arduino AVR Boards* in the list
 - If the version is listed as **1.6.22** or **1.6.23**, then click on *Select version*, change it to **1.6.21** and then click on *Install*
 - ![image](https://user-images.githubusercontent.com/8510097/49354764-442bd880-f679-11e8-927f-371517412c0e.png)
+- An upcoming Arduino IDE release will fix the issue.
 
 ## Installing from Arduino IDE
 Installing a major release version of GUIslice can be done from the Arduino IDE:
