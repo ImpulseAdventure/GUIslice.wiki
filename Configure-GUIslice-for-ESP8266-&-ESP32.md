@@ -67,7 +67,7 @@ Now that we have the basic driver and display settings configured, it is time to
 
 ## Step 5A: Disable Touch
 In order to facilitate debug, it is best to disable touch support **temporarily**. Modify the GUIslice_config_ard.h file in the following way:
-- Look for the `#define DRV_TOUCH_*` lines. Change the enabled `DRV_TOUCH_*` setting to `DRV_TOUCH_NONE`. Once display operation is confirmed as functional, the `DRV_TOUCH_*` setting can be changed back to the expected driver.
+- Select the `-notouch` example config variant. Do this by copying `esp-tftespi-default-notouch.h` over the GUIslice_config_ard.h file. This variant will specify a `DRV_TOUCH_NONE` mode. Once display operation is confirmed as functional, the example config with touch enabled can be used instead.
 
 ## Step 5B: Run Display Example
 In the Arduino IDE, open up the **ex01_ard_basic** example:
@@ -88,8 +88,7 @@ If the above display test works properly, then it is time to enable the touch dr
 
 
 ## Step 6A: Enable Touch
-- Revert the `DRV_TOUCH_*` line so that the correct touch driver is enabled (comment out `DRV_TOUCH_NONE`).
-- Refer to **Step 1** for details.
+- Reselect the original configuration (by overwriting GUIslice_config_ard.h) identified in Step 1.
 
 - For TFT_eSPI, it is important that the `TOUCH_CS` is enabled (uncommented) in the TFT_eSPI library’s `User_Setup.h` file.
 
