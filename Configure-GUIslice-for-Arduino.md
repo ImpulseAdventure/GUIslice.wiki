@@ -12,7 +12,7 @@ For Arduino devices, GUIslice can be built either within the **Arduino IDE** (re
 # Step 1: Select display and touch driver for your display
 As is the case with any library, you must determine exactly which *Display Driver* is appropriate for your display device. In most cases this will be marked on the product page. In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this, especially because received parts don't always match the listing.
 
-Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the `simple` touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
+Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the simple **4-wire** touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
 At this time, the following example configs are provided:
 
@@ -20,11 +20,13 @@ At this time, the following example configs are provided:
 |---|---|---|---|---|
 |Arduino|**ILI9341**|None|[`ard-adagfx-ili9341-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-notouch.h)||
 |Arduino|**ILI9341**|**STMPE610** (res)|[`ard-adagfx-ili9341-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-stmpe610.h)||
+|Arduino|**ILI9341**|**4-wire** (res)|[`ard-adagfx-ili9341-simple.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-simple.h)||
 |Arduino|**ILI9341**|**FT6206** (cap)|[`ard-adagfx-ili9341-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-ft6206.h)||
 |Arduino|**ST7735**|None|`ard-adagfx-st7735-notouch.h`|*Coming soon*|
 |Arduino|**SSD1306**|None|`ard-adagfx-ssd1306-notouch.h`|*Coming soon*|
 |Arduino|**HX8357**|None|[`ard-adagfx-hx8357-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-notouch.h)||
 |Arduino|**HX8357**|**STMPE610** (res)|[`ard-adagfx-hx8357-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-stmpe610.h)||
+|Arduino|**HX8357**|**4-wire** (res)|[`ard-adagfx-hx8357-simple.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-simple.h)||
 |Arduino|**HX8357**|**FT6206** (cap)|[`ard-adagfx-hx8357-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-ft6206.h)||
 |Arduino|**PCD8544**|None|`ard-adagfx-pcd8544-notouch.h`|*Coming soon*|
 |Arduino|**mcufriend**|None|`ard-adagfx-mcufriend-notouch.h`|[*Coming soon*](https://github.com/ImpulseAdventure/GUIslice/issues/82)|
