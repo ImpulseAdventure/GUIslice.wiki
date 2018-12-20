@@ -17,6 +17,8 @@ Installing a major release version of GUIslice can be done from the Arduino IDE:
 - In the search bar, type: `GUIslice`
 - Select the latest version from the dropbox and click *Install*
 
+**Please Note**: GUIslice versions installed from the IDE may be several weeks out of date versus new features & fixes posted to the GitHub repository.
+
 ## Installing from GitHub source
 If you would like the most recent version of GUIslice under development, you can install the library directly from the GitHub repository:
 - Download the **GUIslice** library
