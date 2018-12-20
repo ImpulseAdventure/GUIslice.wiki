@@ -39,7 +39,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 # Feedback / Feature Discussion #
 The initial discussion thread regarding the GUIslice builder appears [here](https://github.com/ImpulseAdventure/GUIslice/issues/79)
 - For bug reports, please use [this issue](https://github.com/ImpulseAdventure/GUIslice/issues/80)
-- **EMAIL SUPPORT**: During the beta test, please feel free to send an email to *guislice @ impulseadventure.com* (no spaces) with any comments, questions or suggestions you might have
+- **EMAIL SUPPORT**: During the beta test, please feel free to send an email to *guislice@gmail.com* with any comments, questions or suggestions you might have
 
 # Acknowledgements #
 A special thanks to Paul Conti for the initiative in developing the Builder!
