@@ -11,7 +11,7 @@ A cross-platform desktop GUI application, **GUIslice Builder**, enables GUI skel
 Arduino users can run GUIslice in a LINUX environment as a simulator.
 
 ## Getting Started
-- **Support email**: `guislice @ impulseadventure . com` - Please feel free to contact if you have questions
+- **Support email**: guislice@gmail.com - Please feel free to contact if you have questions
 - Installation of GUIslice
   - [Installing on Arduino](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Arduino)
   - [Installing on ESP8266 / ESP32](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-ESP8266)
