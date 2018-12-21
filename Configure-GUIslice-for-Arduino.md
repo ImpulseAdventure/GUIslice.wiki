@@ -19,6 +19,9 @@ As is the case with any library, you must determine exactly which *Display Drive
 
 Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the simple analog **4-wire** touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
+For a list of common displays and the recommended drivers, please refer to:
+- [GUIslice TFT/OLED Display Table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
+
 At this time, the following example configs are provided:
 
 |CPU|Display Driver|Touch Driver|Example Config|Notes|
