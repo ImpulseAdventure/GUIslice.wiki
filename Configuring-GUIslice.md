@@ -12,5 +12,8 @@ Please refer to the detailed configuration guide for each device family:
 
 **NOTE 2018/12/12**: More guides are currently in development, please check back in the next few days
 
+For a list of common displays and the recommended drivers, please refer to:
+- [GUIslice TFT/OLED Display Table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
+
 For detailed information regarding the various configuration options within the confile file:
 - [Config Mode Details](https://github.com/ImpulseAdventure/GUIslice/wiki/Config-Mode-Details)
