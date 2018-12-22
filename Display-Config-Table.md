@@ -1,6 +1,6 @@
 # GUIslice TFT/OLED Display Configuration Table
 
-The following tables provide a mapping between many common displays and the corresponding Arduino IDE libraries to install, along with the GUIslice Example Configuration filename (as found in the ['/configs'](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory).
+The following tables provide a mapping between many common displays and the corresponding Arduino IDE libraries to install, along with the GUIslice Example Configuration filename (as found in the [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory).
 
 ## Arduino & Compatible Display Configurations
 The following displays are intended to support both Arduino and Arduino IDE-compatible devices (such as ESP8266, ESP-32, Cortex-M, STM32, etc.).
