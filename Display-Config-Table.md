@@ -1,3 +1,5 @@
+Return to [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+
 # GUIslice TFT/OLED Display Configuration Table
 
 The following tables provide a mapping between many common displays and the corresponding Arduino IDE libraries to install, along with the GUIslice Example Configuration filename (as found in the [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory).
