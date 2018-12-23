@@ -31,8 +31,8 @@ If you would like the most recent version of GUIslice under development, you can
   - Ensure that any old copies of GUIslice within the *Arduino Library* folder (either `GUIslice` or `GUIslice-master` are removed first. Note that if you have previously modified the GUIslice config file, you may want to save a copy of it or move it elsewhere first.
   - Drag the unzipped GUIslice folder into the Arduino libraries folder
 - Install selected graphics and hardware libraries
-  - The GUIslice Configuration Guide provides some guidance on determining which additional libraries may need to be installed via the Arduino IDE.
-  - Use the Arduino IDE's *Include Library -> Manage Libraries* option to add the libraries according to the `GUIslice_config_ard.h` settings. eg. **Adafruit-GFX** and **Adafruit-ILI9341**.
+  - The [GUIslice TFT/OLED Configuration table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table) provides some guidance on determining which drivers and additional libraries may need to be installed via the Arduino IDE for the more popular displays.
+  - Use the Arduino IDE's *Include Library -> Manage Libraries* option to add these libraries. eg. **Adafruit-GFX**, **Adafruit-ILI9341** and **Adafruit-STMPE610**.
 
 # Installation: PlatformIO
 The following method is available for users who wish to use **PlatformIO** for development. This is only an initial capture of the steps -- it will be revised soon.
