@@ -17,7 +17,7 @@ Due to a bug in the Arduino IDE compiler, it is important that the **Arduino AVR
 # Step 1: Select display and touch driver for your display
 As is the case with any library, you must determine exactly which *Display Driver* is appropriate for your display device. In most cases this will be marked on the product page. In the case of the cheaper eBay knock-offs, it can sometimes be more challenging to determine this, especially because received parts don't always match the listing.
 
-Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the simple analog **4-wire** touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
+Display modules may also incorporate a resistive (res) or capacitive (cap) touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the simple analog **4-wire** touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
 For a list of common displays and the recommended drivers, please refer to:
 - [GUIslice TFT/OLED Display Table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
