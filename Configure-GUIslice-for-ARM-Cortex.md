@@ -1,9 +1,12 @@
 This guide describes the steps to configure the GUIslice library for Arduino and related devices
 - **Adafruit Feather M0** (*ARM Cortex M0*)
 - **Adafruit Feather nRF52 Bluefruit LE** (*nRF52* / *nRF52832*)
-- (*ARM Cortex M3*)
-- (*ARM Cortex M4*)
-- (*ARM Cortex M4F*)
+- (*Cortex M3*)
+- (*Cortex M4*)
+- **Adafruit Feather M4 Express** (*Microchip ATSAMD51 Cortex M4*)
+- **Adafruit Metro M4** (*Microchip ATSAMD51 Cortex M4*)
+- **Adafruit ItsyBitsy M4 Express** (*Microchip ATSAMD51 Cortex M4*)
+- (*Cortex M4F*)
 
 Note: **STM32** (*ARM Cortex M3*) should use the STM32 Config Guide instead (coming soon).
 
