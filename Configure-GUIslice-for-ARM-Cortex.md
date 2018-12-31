@@ -1,7 +1,5 @@
 This guide describes the steps to configure the GUIslice library for Microchip / ARM Cortex and related devices
 - **Adafruit Feather M0** (*Microchip ATSAMD21G18 Cortex M0*)
-- (*Cortex M3*)
-- (*Cortex M4*)
 - **Adafruit Feather M4 Express** (*Microchip ATSAMD51 Cortex M4*)
 - **Adafruit Metro M4** (*Microchip ATSAMD51 Cortex M4*)
 - **Adafruit ItsyBitsy M4 Express** (*Microchip ATSAMD51 Cortex M4*)
