@@ -1,5 +1,5 @@
 This guide describes the steps to configure the GUIslice library for Microchip / ARM Cortex and related devices
-- **Adafruit Feather M0** (*ARM Cortex M0*)
+- **Adafruit Feather M0** (*Microchip ATSAMD21G18 Cortex M0*)
 - **Adafruit Feather nRF52 Bluefruit LE** (*nRF52* / *nRF52832*)
 - (*Cortex M3*)
 - (*Cortex M4*)
