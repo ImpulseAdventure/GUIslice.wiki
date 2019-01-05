@@ -6,7 +6,7 @@ Only three steps are required to get the Builder running for the first time:
 - Ensuring Java is available
 - Adding Java path to environment variables
 
-**EMAIL SUPPORT**: During the beta, please feel free to send an email to *guislice @ impulseadventure.com* (no spaces) with any comments, questions or suggestions you might have
+**EMAIL SUPPORT**: During the beta, please feel free to send an email to *guislice@gmail.com* with any comments, questions or suggestions you might have
 
 ## Downloading GUIslice Builder Executable ##
 GUIslice Builder binary location:
