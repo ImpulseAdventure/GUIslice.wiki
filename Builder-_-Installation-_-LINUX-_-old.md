@@ -4,8 +4,6 @@ Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/G
 
 NOTE: The following archived instructions are based on installing GUIslice Builder 0.10.4-beta5.
 
-*The following instructions for LINUX users will be updated shortly.*
-
 **EMAIL SUPPORT**: During the beta, please feel free to send an email to *guislice@gmail.com* with any comments, questions or suggestions you might have
 
 
