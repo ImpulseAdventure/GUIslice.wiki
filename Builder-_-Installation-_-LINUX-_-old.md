@@ -30,7 +30,7 @@ GUIslice Builder binary location:
 Download and unpack `builder-linux64-X.Y.Z.tar.gz` into your desired directory.
 Example:
 ```bash
-cd Desktop
+cd $HOME
 tar xvzf builder-linux64-X.Y.Z.tar.gz
 ```
 
