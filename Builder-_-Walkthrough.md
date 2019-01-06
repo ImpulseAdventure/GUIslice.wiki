@@ -82,12 +82,12 @@ Let's change the default background to black.
 - Change **Properties:Height** from `40` to `20`
 - Change **Properties:ENUM** from `E_BTN1` to `E_BTN_INC` (for ease of remembering)
 - Change **Properties:Label** from `Button` to `Increment`
-- ![image](https://user-images.githubusercontent.com/8510097/48718396-2453d980-ebd0-11e8-8450-b7669459613e.png)
+- ![image](https://user-images.githubusercontent.com/8510097/50733667-8b106080-1146-11e9-8066-f00d7f7cf37d.png)
 
 ### Create Decrement button
 - Repeat steps for *Create Increment* Button
 - Use `E_BTN_DEC` and `Decrement`
-- ![image](https://user-images.githubusercontent.com/8510097/48719972-90840c80-ebd3-11e8-9a70-ae773dd1821f.png)
+- ![image](https://user-images.githubusercontent.com/8510097/50733669-ab401f80-1146-11e9-9cae-b396a411d448.png)
 
 ### Generate Code
 - Save project with File → Save As
@@ -140,7 +140,7 @@ Locate the generated sketch (eg. `SimpCount.ino`) and double-click on it to open
 
 The following sequence is used in order to make further GUI updates from within the Builder on top of any modifications in the sketch user code.
 
-![image](https://user-images.githubusercontent.com/8510097/48757947-43e01600-ec53-11e8-9381-de2a1044a992.png)
+![image](https://user-images.githubusercontent.com/8510097/50733719-9fa12880-1147-11e9-91f9-4e10e0640fcd.png)
 
 *Second part walkthrough to be documented soon...*
 
