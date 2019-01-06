@@ -38,20 +38,6 @@ Oracle's latest version is 192 and the site is:
 You then need to run the downloaded file:
 - `jre-8u192-windows-x64.exe`
 
-
-## Adding Java to system path ##
-We need to tell Windows where to find the Java installation.
-- Add two environment variables (or modify if they already exist) to enable java programs to find the java binaries:
-- Open Windows **Control Panel** and then **System** → **Advanced system settings** → **Environment Variables...**
-  - ![image](https://user-images.githubusercontent.com/8510097/50730019-ae142380-10f8-11e9-9133-261f78edb710.png)
-- Create environment variables pointing to your install directory
-  - Click on "New..." and then create an entry for the variable `JAVA_HOME` with the path you identified in an earlier step. Click on OK to add.
-  - ![image](https://user-images.githubusercontent.com/8510097/50730058-372b5a80-10f9-11e9-8134-ccbe2d0d4fab.png)
-  - Click on "New..." again to create an entry for the variable `CLASSPATH` with the value of `.;%JAVA_HOME%\lib`.  Click on OK to add.
-  - ![image](https://user-images.githubusercontent.com/8510097/50730067-63df7200-10f9-11e9-944b-e34b55be3135.png)
-  - The final result may look like this:
-  - ![image](https://user-images.githubusercontent.com/8510097/50730080-a99c3a80-10f9-11e9-8623-ff1c82b43fc6.png)
-
 ## Launching GUIslice Builder Installer ##
 Now we are ready to continue with the Builder installer executable.
 - Double-click on the Builder installer executable that was unzipped earlier (`builder-win64-X-Y-Z.exe`).
