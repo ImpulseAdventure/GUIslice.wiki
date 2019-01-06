@@ -24,7 +24,7 @@ sudo apt install openjdk-8-jre
 
 GUIslice Builder binary location:
 - In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-linux64-X.Y.Z.zip`:
-  - [builder-linux64-0.10.4-beta5.zip](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.10.4/builder-linux64-0.10.4-beta5.zip)
+  - [builder-linux64-0.10.4-beta7.zip](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.10.4/builder-linux64-0.10.4-beta7.zip)
 
 
 Download and unpack `builder-linux64-X.Y.Z.tar.gz` into your desired directory.
