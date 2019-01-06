@@ -4,6 +4,8 @@ Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/G
 
 **EMAIL SUPPORT**: During the beta, please feel free to send an email to *guislice@gmail.com* with any comments, questions or suggestions you might have
 
+NOTE: The following instructions are intended for GUIslice Builder 0.10.4-beta7 and later releases. The installation guide for older versions can be found at: [Builder Installation LINUX - archive](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX-_-old)
+
 ## Java Installation
 The GUIslice Builder on LINUX requires Java to be installed on your system.
 - If the Arduino IDE 1.8.7 is installed, then the Java 8 JRE should already be present
