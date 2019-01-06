@@ -1,5 +1,7 @@
 Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder)
 
+NOTE: The following walkthrough is intended for GUIslice Builder version **0.10.4-beta7** and later. For older versions, please refer to [Builder Walkthrough (archive)](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Walkthrough-_-old)
+
 # GUIslice Builder - Example Walkthrough
 
 The following is a walkthrough example that demonstrates how to create a functional GUI in only a couple minutes!
