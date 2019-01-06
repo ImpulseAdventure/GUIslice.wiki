@@ -48,12 +48,12 @@ Let's change the default background to black.
 - Click on **Toolbox item: Text**
 - Drag to top of screen
 - Change **Properties: Text** to `Simple Counter` by double-clicking on the Value cell and pressing Enter when done
-- ![image](https://user-images.githubusercontent.com/8510097/48691602-f9459780-eb87-11e8-8bf9-d7b629dca8bc.png)
+- ![image](https://user-images.githubusercontent.com/8510097/50733583-15f05b80-1145-11e9-944c-68548f5dfe7d.png)
 - Change to a larger font by clicking on the **Properties: Font** value cell
 - In the Font Chooser, select `BuiltIn(2x)->10x16pt7b` and click OK
 - ![image](https://user-images.githubusercontent.com/8510097/48691641-23975500-eb88-11e8-9df3-7093c09912fc.png)
 - Reposition the text to the top middle of the screen
-- ![image](https://user-images.githubusercontent.com/8510097/48691674-40338d00-eb88-11e8-8cc5-17561c8c80c0.png)
+- ![image](https://user-images.githubusercontent.com/8510097/50733597-38827480-1145-11e9-97ca-7637e3b525b9.png)
 
 ### Create Counter label
 - Click on **Toolbox item: Text**
@@ -61,20 +61,20 @@ Let's change the default background to black.
 - Change **Properties: Text** to `Current count:`
 - Change color from yellow to light blue by enabling custom colors
   - Disable the checkbox on **Properties: Use Default Colors?**. This will enable the customized color selection fields.
-  - ![image](https://user-images.githubusercontent.com/8510097/48691894-1038b980-eb89-11e8-89cf-e69f1b85e0d1.png)
+  - ![image](https://user-images.githubusercontent.com/8510097/50733607-6b2c6d00-1145-11e9-8d52-2329b505dc7c.png)
   - Click on the **Properties: Text Color** value cell, and select `GSLC_COL_BLUE_LT4`
-- ![image](https://user-images.githubusercontent.com/8510097/48691909-2181c600-eb89-11e8-9482-a0728d852f10.png)
+- ![image](https://user-images.githubusercontent.com/8510097/50733617-90b97680-1145-11e9-8f27-eeb9030e9c8c.png)
 
 ### Create Counter dynamic value
 - Click on **Toolbox item: Text**
-- Drag down to align with the "Current count:" label
+- Drag over to align with the "Current count:" label
 - Change **Properties: External Storage Size** from `0` to `12`. This specifies that we want a dynamic text element. This value indicates the max string length that we should allocate to this field. When this field is 0, it means that the text is static and won't be changed (no extra storage is provided for the string).
-- ![image](https://user-images.githubusercontent.com/8510097/48717028-76473000-ebcd-11e8-9765-ba6ef08fe9b1.png)
+- ![image](https://user-images.githubusercontent.com/8510097/50733627-c4949c00-1145-11e9-80ee-9463163a6f44.png)
 - Enabling the dynamic element also enables the ability to rename the **ElementRef** property, which is the handle used in code to access this element later (eg. for updating).
 - Rename **Properties: ElementRef** from `m_pElemTxt3` to `m_pElemCounter` to make it easier to remember.
 - Similarly, for clarity, rename **Properties: ENUM** from `E_TXT3` to `E_COUNTER`. Again, the enumeration provides an alternate way to access the element later.
-- ![image](https://user-images.githubusercontent.com/8510097/48717277-ec4b9700-ebcd-11e8-9584-e355a2e3da94.png)
-- Note that although we have left the default text "Text Field", it will be replaced in the user code with the counter value. We could have also changed the text string value shown in the Builder, eg. to `0`.
+- Finally, change **Properties: Text** to `0` to reflect the initial value of the dynamic field (alternately, change it to an empty string)
+- ![image](https://user-images.githubusercontent.com/8510097/50733660-3371f500-1146-11e9-9f5e-ccf9a896820f.png)
 
 ### Create Increment button
 - Click on **Toolbox item: TextButton**
