@@ -42,7 +42,7 @@ Let's change the default background to black.
 - Click on the **Background Color** value
 - Select `GSLC_COL_BLACK` and click OK
 - ![image](https://user-images.githubusercontent.com/8510097/48691199-81c33880-eb86-11e8-8372-261c547b8a33.png)
-- Optional: Note that we have changed the background color to the same color as the grid, so you can change the grid to a more visible color from Options → Grid and then change Major / Minor colors as you like.
+- Optional: Note that we have changed the background color to the same color as the grid, so you can change the grid to a more visible color from Options → Grid and then change Major / Minor colors as you like (eg. `GSLC_COL_BLUE` and `GSLC_COL_BLUE_DK2`).
 
 ### Create Title text
 - Click on **Toolbox item: Text**
