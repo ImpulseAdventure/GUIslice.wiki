@@ -27,7 +27,7 @@ The Arduino IDE automatically included a Java8 installation. You will need to en
 * `C:\Program Files (x86)\Arduino\java`
 * `C:\arduino-1.8.7\java`
 
-Once you have confirmed this location, we will use this path in the Environment Variable setup.
+Once you have confirmed this location, note it down as we will use this path in the Installer.
 
 ### Option B: Installing Java 8 Runtime ###
 
