@@ -23,6 +23,7 @@ With shields, the wiring between the microcontroller and the display is hardcode
 |  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-adagfx-mcufriend-notouch | 240x320 | MCUFRIEND_kbv |
 |  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | 240x320 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen |
 |  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | 240x320 | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* |
+|  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | ttgo-adagfx-ili9341-notouch | 240x320 | Adafruit_ILI9341 |
 
 ### Breakout Boards
 
