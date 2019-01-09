@@ -72,7 +72,7 @@ The GUIslice library supports a large number of microcontrollers and displays. T
 If you are using this device and display combination, then no further changes should be required to run the examples that come with GUIslice. Otherwise, read on for the changes needed to adapt for other device combinations.
 
 # Step 3: Locating GUIslice_config
-GUIslice selects a configuration file to load according to the [`/src/GUIslice_config.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/src/GUIslice_config.h). This file includes a line for each of the example configurations provided in the [/configs](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs) directory. Uncommenting one of these example configuration lines will load the corresponding config file settings. If no row is uncommented, then the default [`/src/GUIslice_config_ard.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/src/GUIslice_config_ard.h) file will be loaded.
+GUIslice selects a configuration file to load according to the [`/src/GUIslice_config.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/src/GUIslice_config.h). This file includes a line for each of the example configurations provided in the [/configs](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs) directory. Uncommenting one of these example configuration lines will load the corresponding config file settings. If no row is uncommented, then the default combined [`/src/GUIslice_config_ard.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/src/GUIslice_config_ard.h) file will be loaded.
 
 Users can also create their own configurations by copying one of the existing example configurations and adding an uncommented row to the `GUIslice_config.h` file.
 
