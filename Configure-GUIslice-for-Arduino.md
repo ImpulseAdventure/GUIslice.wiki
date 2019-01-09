@@ -96,10 +96,7 @@ If you are using a display *shield*, then the pinout wiring between the microcon
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
 - `<CPU>-<display_driver>-<display_controller>-<touch_controller>`.h
 
-If a matching configuration exists, copy the example config file (`<cpu>-<disp_drv>-<disp_ctl>-<touch_ctl>.h`) over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
-- Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
-- Copy the example config `<cpu>-<disp_drv>-<disp_ctl>-<touch_ctl>.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
-- Rename the example config to `GUIslice_config_ard.h`
+If a matching configuration exists, uncomment the corresponding line in the `GUIslice_config.h` file. Alternately, a user config file can be included in this `GUIslice_config.h` file.
 
 Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
 
@@ -113,12 +110,7 @@ If you are using a shield, the example configuration pinouts may be adequate as-
 # Step 5: Test Basic GUIslice Display Operation
 Now that we have the basic driver and display settings configured, it is time to test the basic operation of the GUIslice library.
 
-## Step 5A: Enable Debug, Disable Touch
-In order to facilitate debug, it is best to enable debug output and disable touch support **temporarily**. Modify the GUIslice_config_ard.h file in the following way:
-- Select the same example config, but look for a `-notouch` variant. Use this config (overwriting the GUIslice_config_ard.h file). This variant will specify a `DRV_TOUCH_NONE` mode. Once display operation is confirmed as functional, the example config with touch enabled can be used instead.
-- Within the config file, look for `#define DEBUG_ERR`. Change the value from `0` to `1`. This step enables debug messages out the Serial Monitor at the expense of extra memory consumption. For Arduino devices tight on memory, it is expected that DEBUG_ERR will disabled later (with `0`) once the library is confirmed to operate as expected.
-
-## Step 5B: Run Display Example
+## Step 5: Run Display Example
 In the Arduino IDE, open up the **ex01_ard_basic** example:
 - File → Examples → GUIslice → arduino → ex01_ard_basic
 
@@ -135,17 +127,13 @@ Run the sketch with Sketch → Upload
 
 If the above display test works properly, then it is time to enable the touch driver and test again (if a touch device is used).
 
-
-## Step 6A: Enable Touch
-- Reselect the original configuration (by overwriting GUIslice_config_ard.h) identified in Step 1.
-
-## Step 6B: Run Touch Example
+## Step 6A: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
 - File → Examples → GUIslice → arduino → ex02_ard_btn_txt
 - Upload and confirm that a button responds to touch presses OK. Note that after releasing a touch on the button that the sketch is expected to "quit" and stop responding. Resetting the device will start the test again.
 - ![snap02_c](https://user-images.githubusercontent.com/8510097/48299100-19d16b80-e47d-11e8-8315-e40fc2344aa5.png)
 
-## Step 6C: Troubleshooting Touch Operation
+## Step 6B: Troubleshooting Touch Operation
 If the touch presses don't appear to line up as expected, it may be necessary to adjust the touch-to-display mapping setting.
 - In most cases this can be done by changing the `GSLC_TOUCH_ROTATE` setting to a value 0,1,2 or 3. These settings will adjust the flip and swapping of touch axes versus the display orientation.
 - To further help debug any touch handling, you can enable the `DBG_TOUCH` feature which will display yellow markers corresponding to where the display is detecting touch presses (according to the above mapping settings).
