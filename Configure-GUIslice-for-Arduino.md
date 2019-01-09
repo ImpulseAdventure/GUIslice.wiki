@@ -96,7 +96,7 @@ If you are using a display *shield*, then the pinout wiring between the microcon
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
 - `<CPU>-<display_driver>-<display_controller>-<touch_controller>`.h
 
-If a matching configuration exists, uncomment the corresponding line in the `GUIslice_config.h` file. Alternately, a user config file can be included in this `GUIslice_config.h` file.
+If a matching configuration exists, uncomment the corresponding line in the `GUIslice_config.h` file. Alternately, a user config file can be linked in by adding an uncommented line with its filename in the `GUIslice_config.h` file. Note that only one configuration line should be uncommented.
 
 Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
 
