@@ -27,8 +27,12 @@ Open up the graphics test example for M5stack:
 - File → Examples → M5stack → Advanced → Display → graphicstest_one_lib
 - Confirm that the example successfully compiles and runs, showing a series of display patterns
 
-# Step 3: Locating GUIslice_config_ard.h
-GUIslice expects to read configuration settings from the GUIslice_config_ard.h file in the library. Please see [how to locate GUIslice_config](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Config-Location) for details.
+# Step 3: Locating GUIslice_config
+GUIslice selects a configuration file to load according to the [`/src/GUIslice_config.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/src/GUIslice_config.h). This file includes a line for each of the example configurations provided in the [/configs](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs) directory. Uncommenting one of these example configuration lines will load the corresponding config file settings. If no row is uncommented, then the default combined [`/src/GUIslice_config_ard.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/src/GUIslice_config_ard.h) file will be loaded.
+
+Users can also create their own configurations by copying one of the existing example configurations and adding an uncommented row to the `GUIslice_config.h` file.
+
+Please see [how to locate GUIslice_config](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Config-Location) for details.
 
 # Note about setting GUIslice Config modes
 Many of the GUIslice configuration options are dictated by either `#define <mode> <value>` or `#define <mode>` lines within the config file.
@@ -42,13 +46,17 @@ From this point onwards, references will be made to "enabling" or "disabling" a 
 # Step 4: Update GUIslice config for display & pinout
 GUIslice supports a wide range of display and touch hardware in addition to the accompanying software drivers. We need to start by ensuring that GUIslice imports the appropriate display and touch drivers.
 
-Since the M5stack is a fully integrated device, there is no wiring / pinout to be configured within GUIslice. An example config file has been created for M5stack.
+Since the M5stack library already takes care of the physical configuration, there is no wiring / pinout to be configured within GUIslice. An example GUIslice config file has been created for M5stack users.
 
-## Using included Example Configuration
-Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for the [`m5-m5-default-btn3.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/m5-m5-default-btn3.h) configuration file. Copy this file over top of the default `GUIslice_config_ard.h` file in the library's `/src` folder from Step 3. The easiest way to do this is:
-- Rename the existing `GUIslice_config_ard.h` file to `GUIslice_config_ard.h.bak`
-- Copy the example config `m5-*.h` into the `/src` folder (which had the `GUIslice_config_ard.h` file)
-- Rename the example config to `GUIslice_config_ard.h`
+## Start with Example Configuration
+Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
+- `<CPU>-<display_driver>-<display_controller>-<touch_controller>.h`
+- For M5stack devices, they will generally be of the form:
+- `m5-m5-default-<touch_controller>.h`
+
+If a matching configuration exists, uncomment the corresponding line in the `GUIslice_config.h` file. Alternately, a user config file can be linked in by adding an uncommented line with its filename in the `GUIslice_config.h` file. Note that only one configuration line should be uncommented.
+
+Note that more example configurations will be added to the library over time, and users are encouraged to submit their own (if it is a combination that hasn't been provided yet).
 
 # Step 5: Test Basic GUIslice Display Operation
 Now that we have the basic driver and display settings configured, it is time to test the basic operation of the GUIslice library.
