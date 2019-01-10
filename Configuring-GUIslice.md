@@ -10,7 +10,7 @@ Please refer to the detailed configuration guide for each device family:
 - Configuring GUIslice for STM32- *Currently in progress*
 - Configuring GUIslice for Raspberry Pi / LINUX / VM- *Currently in progress*
 
-**NOTE 2018/12/12**: More guides are currently in development, please check back in the next few days
+**NOTE 2019/01/10**: More guides are currently in development, please check back in the next few days
 
 For a list of common displays and the recommended drivers, please refer to:
 - [GUIslice TFT/OLED Display Table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
