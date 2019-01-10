@@ -40,7 +40,7 @@ At this time, the following example configs are provided:
 |  Arduino | HX8357 | 4-wire (res) | [ard-adagfx-hx8357-simple.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-simple.h "ard-adagfx-hx8357-simple.h") |  |
 |  Arduino | HX8357 | FT6206 (cap) | [ard-adagfx-hx8357-ft6206.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-ft6206.h "ard-adagfx-hx8357-ft6206.h") |  |
 |  Arduino | PCD8544 | None | ard-adagfx-pcd8544-notouch.h | Coming soon |
-|  Arduino | mcufriend | None | ard-adagfx-mcufriend-notouch.h | Coming soon |
+|  Arduino | mcufriend | None | [ard-adagfx-mcufriend-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-mcufriend-notouch.h "ard-adagfx-mcufriend-notouch.h") |  |
 |  Arduino | mcufriend | 4-wire (res) | [ard-adagfx-mcufriend-simple.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-mcufriend-simple.h "ard-adagfx-mcufriend-simple.h") |  |
 |  Arduino | mcufriend | STMPE610 (res) | ard-adagfx-mcufriend-stmpe610.h | Coming soon |
 |  Arduino | mcufriend | FT6206 (cap) | ard-adagfx-mcufriend-ft6206.h | Coming soon |
