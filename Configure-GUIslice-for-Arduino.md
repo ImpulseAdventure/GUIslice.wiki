@@ -110,7 +110,7 @@ If you are using a shield, the example configuration pinouts may be adequate as-
 # Step 5: Test Basic GUIslice Display Operation
 Now that we have the basic driver and display settings configured, it is time to test the basic operation of the GUIslice library.
 
-## Step 5: Run Display Example
+## Run Display Example
 In the Arduino IDE, open up the **ex01_ard_basic** example:
 - File → Examples → GUIslice → arduino → ex01_ard_basic
 
