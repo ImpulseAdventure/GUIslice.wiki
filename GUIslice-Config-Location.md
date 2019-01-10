@@ -1,5 +1,5 @@
 # Locating GUIslice_config_ard.h
-GUIslice expects to read configuration settings from the following location: `GUIslice/src/GUIslice_config_ard.h`
+GUIslice expects to read configuration settings from the following location: `GUIslice/src/GUIslice_config.h`
 
 The developers of the Arduino IDE aimed to make it as easy as possible for beginners, but the downside is that advanced libraries such as GUIslice require an extra step in order to override a library's configuration defaults.
 
@@ -10,7 +10,9 @@ Locate the GUIslice library within the Arduino libraries folder. The libraries f
 
 Within the Arduino libraries folder, you should find the GUIslice library that you installed earlier. It will either be named `GUIslice` or `GUIslice-master`, depending on whether you used the Arduino IDE Library Manager or manually downloaded the latest version from GitHub.
 
-The configuration file (`GUIslice_config_ard.h`) is located within the `\src` folder within the GUIslice library folder. It is important to confirm that you can locate this file so that modifications can be made later. For example, the full path to this config file may be:
-- `C:\Users\<username>\Documents\Arduino\libraries\GUIslice-master\src\GUIslice_config_ard.h`
+The configuration file (`GUIslice_config.h`) is located within the `\src` folder within the GUIslice library folder. It is important to confirm that you can locate this file so that modifications can be made later. For example, the full path to this config file may be:
+- `C:\Users\<username>\Documents\Arduino\libraries\GUIslice-master\src\GUIslice_config.h`
 
-It is recommended to make a backup copy of your original `GUIslice_config_ard.h` file before making changes (although one can always download a new copy from the repository later if needed).
+It is recommended to make a backup copy of your original configuration files before making changes (although one can always download a new copy from the repository later if needed).
+
+Note that `GUIslice_config.h` is configured by the user to load a specific example config file or user config file (from `\configs`) by uncommenting a single line.
