@@ -1,4 +1,4 @@
-# Locating GUIslice_config_ard.h
+# Locating GUIslice_config.h
 GUIslice expects to read configuration settings from the following location: `GUIslice/src/GUIslice_config.h`
 
 The developers of the Arduino IDE aimed to make it as easy as possible for beginners, but the downside is that advanced libraries such as GUIslice require an extra step in order to override a library's configuration defaults.
