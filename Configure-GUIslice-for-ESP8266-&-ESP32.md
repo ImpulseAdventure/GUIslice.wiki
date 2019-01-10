@@ -5,7 +5,9 @@ This guide describes the steps to configure the GUIslice library for Arduino and
 - **ESP32** (*ESP32*)
 - **Adafruit HUZZAH32** (*ESP32*)
 
-Please note that users of **M5stack** ESP-32 devices should refer to the [Configuration Guide for M5stack](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-M5stack) instead.
+NOTE: users of **M5stack** ESP-32 devices should refer to the [Configuration Guide for M5stack](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-M5stack) instead.
+
+Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
 
 # Target Build Environment
 For ESP8266 / ESP32 devices, GUIslice can be built within the **Arduino IDE**.
