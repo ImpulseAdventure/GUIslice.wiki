@@ -61,7 +61,7 @@ GUIslice supports a wide range of display and touch hardware in addition to the 
 
 Since the TFT_eSPI library's User_Setup already takes care of the physical configuration, there is no wiring / pinout to be configured within GUIslice. An example GUIslice config file has been created for TFT_eSPI users.
 
-## Step 4: Start with Example Configuration
+## Step 4A: Start with Example Configuration
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
 - `<CPU>-<display_driver>-<display_controller>-<touch_controller>.h`
 - For ESP8266/ESP-32 devices, they will generally be of the form:
