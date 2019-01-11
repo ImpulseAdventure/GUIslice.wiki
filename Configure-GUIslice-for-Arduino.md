@@ -33,13 +33,13 @@ At this time, the following example configs are provided:
 |  Arduino | ILI9341 | 4-wire (res) | [ard-adagfx-ili9341-simple.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-simple.h "ard-adagfx-ili9341-simple.h") |  |
 |  Arduino | ILI9341 | FT6206 (cap) | [ard-adagfx-ili9341-ft6206.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-ft6206.h "ard-adagfx-ili9341-ft6206.h") |  |
 |  Arduino | ILI9341 | GPIO | [ard-adagfx-ili9341-input.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ili9341-input.h "ard-adagfx-ili9341-input.h") |  |
-|  Arduino | ST7735 | None | ard-adagfx-st7735-notouch.h | Coming soon |
-|  Arduino | SSD1306 | None | ard-adagfx-ssd1306-notouch.h | Coming soon |
+|  Arduino | ST7735 | None | [ard-adagfx-st7735-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-st7735-notouch.h "ard-adagfx-st7735-notouch.h") |  |
+|  Arduino | SSD1306 | None | [ard-adagfx-ssd1306-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-ssd1306-notouch.h "ard-adagfx-ssd1306-notouch.h") |  |
 |  Arduino | HX8357 | None | [ard-adagfx-hx8357-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-notouch.h "ard-adagfx-hx8357-notouch.h") |  |
 |  Arduino | HX8357 | STMPE610 (res) | [ard-adagfx-hx8357-stmpe610.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-stmpe610.h "ard-adagfx-hx8357-stmpe610.h") |  |
 |  Arduino | HX8357 | 4-wire (res) | [ard-adagfx-hx8357-simple.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-simple.h "ard-adagfx-hx8357-simple.h") |  |
 |  Arduino | HX8357 | FT6206 (cap) | [ard-adagfx-hx8357-ft6206.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-hx8357-ft6206.h "ard-adagfx-hx8357-ft6206.h") |  |
-|  Arduino | PCD8544 | None | ard-adagfx-pcd8544-notouch.h | Coming soon |
+|  Arduino | PCD8544 | None | [ard-adagfx-pcd8544-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-pcd8544-notouch.h "ard-adagfx-pcd8544-notouch.h") |  |
 |  Arduino | mcufriend | None | [ard-adagfx-mcufriend-notouch.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-mcufriend-notouch.h "ard-adagfx-mcufriend-notouch.h") |  |
 |  Arduino | mcufriend | 4-wire (res) | [ard-adagfx-mcufriend-simple.h](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/ard-adagfx-mcufriend-simple.h "ard-adagfx-mcufriend-simple.h") |  |
 |  Arduino | mcufriend | STMPE610 (res) | ard-adagfx-mcufriend-stmpe610.h | Coming soon |
