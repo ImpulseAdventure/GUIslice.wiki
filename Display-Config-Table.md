@@ -20,7 +20,8 @@ With shields, the wiring between the microcontroller and the display is hardcode
 |  Adafruit | [TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers](https://www.adafruit.com/product/3315 "TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers") | misc-adagfx-shld-featherwing24 | 240x320 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |
 |  Adafruit | [Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers](https://www.adafruit.com/product/3651 "Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers") | misc-adagfx-shld-featherwing35 | 320x480 | Adafruit_HX8357_Library<br/>Adafruit_STMPE610 |
 |  Adafruit | [Adafruit Mini Color TFT with Joystick FeatherWing](https://www.adafruit.com/product/3321 "Adafruit Mini Color TFT with Joystick FeatherWing") | ard-adagfx-st7735-notouch | 160x80 | Adafruit-ST7735-Library |
-|  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-adagfx-mcufriend-notouch | 240x320 | MCUFRIEND_kbv |
+|  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-adagfx-mcufriend-simple | 240x320 | MCUFRIEND_kbv<br/>Adafruit_TouchScreen |
+|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | 240x320 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen |
 |  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | 240x320 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen |
 |  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | 240x320 | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* |
 |  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | ttgo-adagfx-ili9341-notouch | 240x320 | Adafruit_ILI9341 |
