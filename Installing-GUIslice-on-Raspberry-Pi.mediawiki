@@ -6,13 +6,20 @@ Return to: [https://github.com/ImpulseAdventure/GUIslice/wiki GUIslice Overview]
 == Installing Prerequisites ==
 * Ensure Raspbian is configured for the display
 ** The following was written for the PiTFT 2.8" display, but a similar setup should accommodate other displays (such as WaveShare)
-** [http://impulseadventure.com/elec/rpi-install-pitft.html Installing PiTFT in LINUX]
+** [https://github.com/ImpulseAdventure/GUIslice/wiki/Install-PiTFT-on-Raspberry-Pi Installing PiTFT on Raspberry Pi]
 
 * Installing SDL1.2
-** [http://impulseadventure.com/elec/rpi-install-sdl.html Installing SDL 1.2 for Raspberry Pi]
+** [https://github.com/ImpulseAdventure/GUIslice/wiki/Install-SDL-on-Raspberry-Pi Installing SDL 1.2 for Raspberry Pi]
 
 * Installing tslib
 ** In my experience, it seems that the native SDL touch handling is not very reliable. Instead, I recommend that the tslib library is installed instead:
+** [http://impulseadventure.com/elec/rpi-install-tslib.html Installing tslib for Raspberry Pi]
+
+* Old Archived Installation pages
+** The original installation guide pages can be located at:
+** https://github.com/ImpulseAdventure/GUIslice/wiki/Install-PiTFT-on-Raspberry-Pi
+** [http://impulseadventure.com/elec/rpi-install-pitft.html Installing PiTFT in LINUX]
+** [http://impulseadventure.com/elec/rpi-install-sdl.html Installing SDL 1.2 for Raspberry Pi]
 ** [http://impulseadventure.com/elec/rpi-install-tslib.html Installing tslib for Raspberry Pi]
 
 == Installing GUIslice ==
