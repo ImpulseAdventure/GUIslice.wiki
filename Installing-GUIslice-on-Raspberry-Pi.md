@@ -1,6 +1,6 @@
 Return to: [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki)
 
-# Running Raspberry Pi example
+# Installing & Running on Raspberry Pi
 
 ## Installing Prerequisites
 - Installing **Raspbian** and **PiTFT** configuration
