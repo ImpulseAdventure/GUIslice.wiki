@@ -23,5 +23,5 @@ make test_sdl1
 - Run the example with `sudo ./test_sdl1`
   - If SDL1.2 has been installed and configured correctly, you should see the PiTFT display show a colorful gradient
 
-# Installing Touch drivers
+## Continue with Touch driver installation
 - Now that the graphics drivers are working correctly, we can proceed to install the touch drivers
