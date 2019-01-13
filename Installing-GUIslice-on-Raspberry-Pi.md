@@ -10,7 +10,7 @@ Return to: [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki
   - [Installing SDL 1.2 for Raspberry Pi](https://github.com/ImpulseAdventure/GUIslice/wiki/Install-SDL-on-Raspberry-Pi)
 - Installing **tslib**
   - In my experience, it seems that the native SDL touch handling is not very reliable. Instead, I recommend that the tslib library is installed instead:
-  - [Installing tslib for Raspberry Pi](http://impulseadventure.com/elec/rpi-install-tslib.html)
+  - [Installing tslib for Raspberry Pi](https://github.com/ImpulseAdventure/GUIslice/wiki/Install-tslib-on-Raspberry-Pi)
 
 - Old Archived Installation pages
   - The original installation guide pages can be located at:
