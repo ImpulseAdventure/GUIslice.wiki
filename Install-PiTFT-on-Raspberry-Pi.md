@@ -72,6 +72,7 @@ sudo ./adafruit-pitft.sh
   - Configuration: `PiTFT 2.8" capacitive touch (240x320)`
   - Rotation: `90 degrees (landscape)`
 - At the prompt for "console to appear on the PiTFT display?", enter `Y`
+  - This setting will correspond to the Adafruit notes under "PiTFT as Text Console"
   - ![image](https://user-images.githubusercontent.com/8510097/51082979-3f216680-16c6-11e9-8677-17729f84da6c.png)
 - Reboot
 - Disconnect HDMI & USB
