@@ -79,5 +79,5 @@ sudo ./adafruit-pitft.sh
 - Should now see boot console appear on PiTFT display
 
 ## Continue with SDL Installation
-- Now that the PiTFT is functional, it is time to install the SDL graphics driver
+- Now that the PiTFT is functional, it is time to [install the SDL graphics driver](https://github.com/ImpulseAdventure/GUIslice/wiki/Install-SDL-on-Raspberry-Pi)
 
