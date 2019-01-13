@@ -45,14 +45,40 @@ The following walkthrough assumes the user is using Windows 10. Steps for other 
 - You should see the Raspbian "Pixel" desktop boot
 
 ### RPi Configuration
-In this step we'll enable WiFi access, adjust the keyboard settings and enable several interfaces
-- Click on the WiFi icon on the top right menubar
-  - Find your local WLAN's SSID, click on it and enter your passphrase
-- From the Settings menu
-  - *... TO BE COMPLETED SOON ...*
+In this step we'll enable WiFi access, adjust the keyboard settings and enable several interfaces.
+- Enabling WiFi
+  - By default, it is unlikely that the desktop environment will have connectivity to your wireless LAN network, so you will see an icon on the top right of the menubar with two vertical gray lines and two red Xs (signaling no wireless connectivity)
+  - Click on the WiFi icon on the top right menubar
+  - Find your local WLAN's SSID, click on it and enter your Pre Shared Key (wireless password)
+  - You should now see a familiar blue wireless beacon icon, indicating connectivity is present
+- Configuring system settings
+  - Click on **Preferences -> Raspberry Pi Configuration** from the menu (accessed via the raspberry icon in the top left of the menu bar)
+  - In the System configuration tab:
+    - The default is "Boot: To Desktop". Select "To CLI" (command-line interface).
+    - This is an optional step, but appropriate for most users of GUIslice from the shell (ie. without the desktop)
+  - In the Interfaces configuration tab:
+    - All interfaces are disabled by default. Enable SSH, SPI and I2C
+  - In the Localisation configuration tab:
+    - Use **Set Locale...** to change from Country: **GB** to **US** or other appropriate option
+    - Use **Set TImezone...** to change your time zone
+    - Use **Set Keyboard...** to change your keyboard layout. For users in the US, failing to change the keyboard layout from the default **United Kingdom / English (UK)** will cause some unexpected keyboard mappings (eg. try shift-4 `$`).
+- After completing your reconfiguration and pressing OK, you will be asked to perform a reboot. Press Yes.
+
+### Identifying the Raspberry Pi's IP address
+- Upon reboot, you should see the console login prompt.
+- Enter username (`pi`) and password (default: `raspberry`)
+- After the login is authenticated, we need to determine the IP address assigned to the RPi. While it is possible that your wireless router and RPi may change their assignments (DHCP) over time, in most cases you can continue to use the address reported by the `ifconfig` command:
+- Enter `ifconfig` and look for a section like the following:
+```
+wlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.0.20  netmask 255.255.255.0  broadcast 192.168.0.255
+```
+- Note down the IP address shown after **inet** (`192.168.0.20` in my case)
+- More advanced users may want to configure a static IP address, but that is out of scope for this walkthrough. I have some description of this additional configuration on my ImpulseAdventure website.
 
 ## Connect to RPi via SSH
 - Load PuTTY (or other SSH client) and connect to the RPi via the IP address noted above
+  - PuTTY can be downloaded from [here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 - Upon connecting for the first time, PuTTY may present a security alert. Click Yes.
   - ![image](https://user-images.githubusercontent.com/8510097/51082921-52800200-16c5-11e9-8f06-d6d6a5044b5a.png)
 - Now you should see the terminal window and should be connected to the RPi
