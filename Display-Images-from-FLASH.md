@@ -20,7 +20,12 @@ For the purposes of this walkthrough, the process with UTFT's ImageConverter wil
 ![image](https://user-images.githubusercontent.com/8510097/51099276-a3a2fb00-1784-11e9-92d3-c1e82312e4cc.png)
 
 A couple modifications will be necessary for the generated file to be used:
-- Replace the lines between `#if defined(__AVR__)` and `#endif` with the following:
+- Modify the includes
+- Change the image array type
+- Insert the image dimensions and increase the array size accordingly
+
+
+Replace the lines between `#if defined(__AVR__)` and `#endif` with the following:
 ```c
 #include "GUIslice.h"
 #include "GUIslice_config.h"
@@ -28,20 +33,24 @@ A couple modifications will be necessary for the generated file to be used:
   #include <avr/pgmspace.h>
 #endif
 ```
-- Now change the array declaration line:
-  - From:
+Now change the array declaration line:
+- From:
 ```c
 const unsigned short <image_name>[1024] PROGMEM={
 <image data here> ... 0x0000, ...
 ```
-  - To:
+- To:
 ```c
 const unsigned short <image_name>[1024+2] GSLC_PMEM ={
 32, // Height of image
 32, // Width of image
 <image data here> ... 0x0000, ...
 ```
-  - Note that `PROGMEM` was replaced by `GSLC_PMEM`, 2 was added to the image array size and two new values were inserted before the image data: the height and width in pixels.
+
+In the above, note that:
+- `PROGMEM` was replaced by `GSLC_PMEM`
+- 2 was added to the image array size
+- Two new values were inserted before the image data: the height and width in pixels
 
 Example output after modification:
 
