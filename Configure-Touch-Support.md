@@ -27,7 +27,7 @@ The FT6206 provides filtering and direct access to the calculated touch coordina
 ### Connection from MCU to Touchscreen
 With the FT6206 touch driver, the default hardware two-wire I2C interface is always used.
 
-### Configuring display sensitivity
+### Configuring touch sensitivity
 The FT6206 touch driver only requires one configuration parameter: the touch sensitivity (configured by `ADATOUCH_SENSITIVITY`). In most cases the default setting can be used.
 
 ## Configuring STMPE610 Resistive Touch Handler
@@ -55,6 +55,12 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
 
+### Configuring touch sensitivity
+The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
+- `ADATOUCH_PRESS_MIN`
+- `ADATOUCH_PRESS_MAX`
+
+
 ## Configuring XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_XPT2046`
 - Library used: `XPT2046_touch.h` from **Arduino_STM32**
@@ -76,6 +82,11 @@ The XPT2046 uses calibration settings that are specific to your display, describ
 - `ADATOUCH_X_MAX`
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
+
+### Configuring touch sensitivity
+The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
+- `ADATOUCH_PRESS_MIN`
+- `ADATOUCH_PRESS_MAX`
 
 
 ## Configuring 4-wire Simple Resistive Touch Handler
@@ -100,5 +111,9 @@ The 4-wire mode uses calibration settings that are specific to your display, des
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
 
+### Configuring touch sensitivity
+The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
+- `ADATOUCH_PRESS_MIN`
+- `ADATOUCH_PRESS_MAX`
 
 
