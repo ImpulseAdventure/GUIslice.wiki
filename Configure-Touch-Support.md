@@ -15,10 +15,14 @@ Configuration for TFT diagnostic coming soon...
 - [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-ft6206-capacitive-touch-handler)
 - [STMPE610 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-stmpe610-resistive-touch-handler)
 - [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-xpt2046-resistive-touch-handler)
+- [4-wire Simple Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-4-wire-simple-resistive-touch-handler)
 
+***
 
 ## Configuring FT6206 Capacitive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_FT6206`
+
+The FT6206 provides filtering and direct access to the calculated touch coordinates. No calibration is required.
 
 ### Connection from MCU to Touchscreen
 With the FT6206 touch driver, the default two-wire I2C interface is always used.
@@ -28,6 +32,8 @@ The FT6206 touch driver only requires one configuration parameter: the touch sen
 
 ## Configuring STMPE610 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_STMPE610`
+
+The STMPE610 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
 ### Connection from MCU to Touchscreen
 With the STMPE610 touch driver, there are three supported modes of connectivity:
@@ -52,12 +58,14 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 ## Configuring XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_XPT2046`
 
+The XPT2046 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
+
 Documentation TBD
 
 ## Configuring 4-wire Simple Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_SIMPLE`
 
-The simple 4-wire touch handler mode is used for cheap TFT displays that have a 4-wire resistive touch overlay but no touch driver chip (like the STMPE610). In these cases, it is up to the MCU (eg. Arduino) to drive certain voltages across 2 of the 4 pins and then perform an analog read of the remaining 2 pins. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
+The 4-wire simple mode is intended for cheap TFT displays that have a 4-wire resistive touch overlay but no touch driver chip (like the STMPE610). To sample the raw touch readings the MCU (eg. Arduino) is responsible for driving certain voltages across 2 of the 4 pins and then performing an analog read of the remaining 2 pins. The software is also responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
 ### Connection from MCU to Touchscreen
 For the purposes of the touch interface, 4 additional pins are required between the MCU and the touchscreen overlay. Two of these pins must support analog read capability, whereas the other two can be digital IOs.
