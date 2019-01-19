@@ -86,6 +86,13 @@ The 4-wire simple mode is intended for cheap TFT displays that have a 4-wire res
 ### Connection from MCU to Touchscreen
 For the purposes of the touch interface, 4 additional pins are required between the MCU and the touchscreen overlay. Two of these pins must support analog read capability, whereas the other two can be digital IOs.
 
+The pin connectivity is defined by the following configuration:
+- `ADATOUCH_PIN_YP`: Defines the **Y+** pin, which must be an analog-capable pin (eg. A1)
+- `ADATOUCH_PIN_XM`: Defines the **X-** pin, which must be an analog-capable pin (eg. A2)
+- `ADATOUCH_PIN_YM`: Defines the **Y-** pin, which can be a digital pin (eg. 7)
+- `ADATOUCH_PIN_XP`: Defines the **X+** pin, which can be a digital pin (eg. 6)
+- `ADATOUCH_RX`: Defines the **rxplate**, which is the measure of the resistance between the **X+** and **X-** pins (default of `300` is usually OK)
+
 ### Calibration
 The 4-wire mode uses calibration settings that are specific to your display, described in the following configuration parameters:
 - `ADATOUCH_X_MIN`
