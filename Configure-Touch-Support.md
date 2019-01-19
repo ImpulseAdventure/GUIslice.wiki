@@ -63,20 +63,15 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 The XPT2046 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
 ### Connection from MCU to Touchscreen
-With the XPT2046 touch driver, there are three supported modes of connectivity:
-- Hardware I2C interface: `ADATOUCH_I2C_HW 1`
-  - The I2C address is configured by `ADATOUCH_I2C_ADDR`
-- Hardware SPI interface: `ADATOUCH_SPI_HW 1`
-- Software SPI interface: `ADATOUCH_SPI_SW 1`
-  - This particular mode has not been tested thoroughly.
-  - It requires some additional configuration to define which pins should be used for the software SPI interface:
-  - `ADATOUCH_PIN_CS`
-  - `ADATOUCH_PIN_SDI`
-  - `ADATOUCH_PIN_SDO`
-  - `ADATOUCH_PIN_SCK`
+With the XPT2046 touch driver, connectivity is provided via the SPI interface.
+
+On some devices (such as STM32), multiple hardware SPI interfaces may be available. In order to maximize compatibility, the SPI interface can be selected via the `XPT2046_DEFINE_DPICLASS` setting (documentation coming soon).
+
+To configure the hardware SPI interface:
+- `XPT2046_CS`: Selects the chip-select pin
 
 ### Calibration
-The STMPE610 uses calibration settings that are specific to your display, described in the following configuration parameters:
+The XPT2046 uses calibration settings that are specific to your display, described in the following configuration parameters:
 - `ADATOUCH_X_MIN`
 - `ADATOUCH_X_MAX`
 - `ADATOUCH_Y_MIN`
