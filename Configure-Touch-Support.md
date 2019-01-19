@@ -9,6 +9,8 @@ A sketch has been provided (`examples/diag_ard_tft`) to both test and configure 
 
 For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
 
+Configuration for TFT diagnostic coming soon...
+
 ## Configuring FT6206 Capacitive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_FT6206`
 
