@@ -9,7 +9,8 @@ A sketch has been provided (`examples/diag_ard_tft`) to both test and configure 
 
 For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
 
-## Configuring FT6206 Capacitive Touch Handler (`DRV_TOUCH_FT6206`)
+## Configuring FT6206 Capacitive Touch Handler
+- Touch mode selected by: `DRV_TOUCH_FT6206`
 
 ### Connection from MCU to Touchscreen
 With the FT6206 touch driver, the default two-wire I2C interface is always used.
@@ -17,7 +18,8 @@ With the FT6206 touch driver, the default two-wire I2C interface is always used.
 ### Configuring display sensitivity
 The FT6206 touch driver only requires one configuration parameter: the touch sensitivity (configured by `ADATOUCH_SENSITIVITY`). In most cases the default setting can be used.
 
-## Configuring STMPE610 Resistive Touch Handler (`DRV_TOUCH_STMPE610`)
+## Configuring STMPE610 Resistive Touch Handler
+- Touch mode selected by: `DRV_TOUCH_STMPE610`
 
 ### Connection from MCU to Touchscreen
 With the STMPE610 touch driver, there are three supported modes of connectivity:
@@ -39,9 +41,14 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
 
-## Configuring XPT2046 Resistive Touch Handler (`DRV_TOUCH_XPT2046`)
+## Configuring XPT2046 Resistive Touch Handler
+- Touch mode selected by: `DRV_TOUCH_XPT2046`
 
-## Configuring 4-wire Simple Resistive Touch Handler (`DRV_TOUCH_SIMPLE`)
+Documentation TBD
+
+## Configuring 4-wire Simple Resistive Touch Handler
+- Touch mode selected by: `DRV_TOUCH_SIMPLE`
+
 The simple 4-wire touch handler mode is used for cheap TFT displays that have a 4-wire resistive touch overlay but no touch driver chip (like the STMPE610). In these cases, it is up to the MCU (eg. Arduino) to drive certain voltages across 2 of the 4 pins and then perform an analog read of the remaining 2 pins. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
 ### Connection from MCU to Touchscreen
