@@ -11,6 +11,12 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 
 Configuration for TFT diagnostic coming soon...
 
+## Configuring various touch handlers:
+- [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-ft6206-capacitive-touch-handler)
+- [STMPE610 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-stmpe610-resistive-touch-handler)
+- [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-xpt2046-resistive-touch-handler)
+
+
 ## Configuring FT6206 Capacitive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_FT6206`
 
