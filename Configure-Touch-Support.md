@@ -30,6 +30,8 @@ With the FT6206 touch driver, the default hardware two-wire I2C interface is alw
 ### Configuring touch sensitivity
 The FT6206 touch driver only requires one configuration parameter: the touch sensitivity (configured by `ADATOUCH_SENSITIVITY`). In most cases the default setting can be used.
 
+***
+
 ## Configuring STMPE610 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_STMPE610`
 
@@ -60,6 +62,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 - `ADATOUCH_PRESS_MIN`
 - `ADATOUCH_PRESS_MAX`
 
+***
 
 ## Configuring XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_XPT2046`
@@ -88,6 +91,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 - `ADATOUCH_PRESS_MIN`
 - `ADATOUCH_PRESS_MAX`
 
+***
 
 ## Configuring 4-wire Simple Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_SIMPLE`
