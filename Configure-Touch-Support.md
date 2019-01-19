@@ -57,10 +57,31 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 
 ## Configuring XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_XPT2046`
+- Library used: `XPT2046_touch.h` from **Arduino_STM32**
+- NOTE: Support for the **[PaulStoffregen/XPT2046_Touchscreen](https://github.com/PaulStoffregen/XPT2046_Touchscreen)** library will be added soon.
 
 The XPT2046 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
-Documentation TBD
+### Connection from MCU to Touchscreen
+With the XPT2046 touch driver, there are three supported modes of connectivity:
+- Hardware I2C interface: `ADATOUCH_I2C_HW 1`
+  - The I2C address is configured by `ADATOUCH_I2C_ADDR`
+- Hardware SPI interface: `ADATOUCH_SPI_HW 1`
+- Software SPI interface: `ADATOUCH_SPI_SW 1`
+  - This particular mode has not been tested thoroughly.
+  - It requires some additional configuration to define which pins should be used for the software SPI interface:
+  - `ADATOUCH_PIN_CS`
+  - `ADATOUCH_PIN_SDI`
+  - `ADATOUCH_PIN_SDO`
+  - `ADATOUCH_PIN_SCK`
+
+### Calibration
+The STMPE610 uses calibration settings that are specific to your display, described in the following configuration parameters:
+- `ADATOUCH_X_MIN`
+- `ADATOUCH_X_MAX`
+- `ADATOUCH_Y_MIN`
+- `ADATOUCH_Y_MAX`
+
 
 ## Configuring 4-wire Simple Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_SIMPLE`
