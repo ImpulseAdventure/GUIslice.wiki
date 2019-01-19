@@ -1,0 +1,58 @@
+This page details the steps involved in configuring GUIslice to use the touchscreen functionality.
+
+Once the display has been configured correctly to run with GUIslice, there may still be additional configuration required in order to ensure the touchscreen is functioning properly.
+
+With a wide range of displays and touch overlays supported by GUIslice, it is important to first ensure that the correct **touch driver** has been selected (`DRV_TOUCH_*` in the config). Depending on the touch driver selected, there may be different configuration options needed for proper operation.
+
+## Using GUIslice TFT Diagnostic / Calibration sketch
+A sketch has been provided (`examples/diag_ard_tft`) to both test and configure the touchscreen support. It is strongly recommended that users run this program before any other examples that use touch support.
+
+For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
+
+## Configuring FT6206 Capacitive Touch Handler (`DRV_TOUCH_FT6206`)
+
+### Connection from MCU to Touchscreen
+With the FT6206 touch driver, the default two-wire I2C interface is always used.
+
+### Configuring display sensitivity
+The FT6206 touch driver only requires one configuration parameter: the touch sensitivity (configured by `ADATOUCH_SENSITIVITY`). In most cases the default setting can be used.
+
+## Configuring STMPE610 Resistive Touch Handler (`DRV_TOUCH_STMPE610`)
+
+### Connection from MCU to Touchscreen
+With the STMPE610 touch driver, there are three supported modes of connectivity:
+- Hardware I2C interface: `ADATOUCH_I2C_HW 1`
+  - The I2C address is configured by `ADATOUCH_I2C_ADDR`
+- Hardware SPI interface: `ADATOUCH_SPI_HW 1`
+- Software SPI interface: `ADATOUCH_SPI_SW 1`
+  - This particular mode has not been tested thoroughly.
+  - It requires some additional configuration to define which pins should be used for the software SPI interface:
+  - `ADATOUCH_PIN_CS`
+  - `ADATOUCH_PIN_SDI`
+  - `ADATOUCH_PIN_SDO`
+  - `ADATOUCH_PIN_SCK`
+
+### Calibration
+The STMPE610 uses calibration settings that are specific to your display, described in the following configuration parameters:
+- `ADATOUCH_X_MIN`
+- `ADATOUCH_X_MAX`
+- `ADATOUCH_Y_MIN`
+- `ADATOUCH_Y_MAX`
+
+## Configuring XPT2046 Resistive Touch Handler (`DRV_TOUCH_XPT2046`)
+
+## Configuring 4-wire Simple Resistive Touch Handler (`DRV_TOUCH_SIMPLE`)
+The simple 4-wire touch handler mode is used for cheap TFT displays that have a 4-wire resistive touch overlay but no touch driver chip (like the STMPE610). In these cases, it is up to the MCU (eg. Arduino) to drive certain voltages across 2 of the 4 pins and then perform an analog read of the remaining 2 pins. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
+
+### Connection from MCU to Touchscreen
+For the purposes of the touch interface, 4 additional pins are required between the MCU and the touchscreen overlay. Two of these pins must support analog read capability, whereas the other two can be digital IOs.
+
+### Calibration
+The 4-wire mode uses calibration settings that are specific to your display, described in the following configuration parameters:
+- `ADATOUCH_X_MIN`
+- `ADATOUCH_X_MAX`
+- `ADATOUCH_Y_MIN`
+- `ADATOUCH_Y_MAX`
+
+
+
