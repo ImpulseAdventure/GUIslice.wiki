@@ -120,6 +120,8 @@ Run the sketch with Sketch → Upload
 
 If the above display test works properly, then it is time to enable the touch driver and test again (if a touch device is used).
 
+Please refer to the [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support) for details.
+
 ## Step 6A: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
 - File → Examples → GUIslice → arduino → ex02_ard_btn_txt
