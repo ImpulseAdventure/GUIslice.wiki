@@ -25,7 +25,7 @@ Configuration for TFT diagnostic coming soon...
 The FT6206 provides filtering and direct access to the calculated touch coordinates. No calibration is required.
 
 ### Connection from MCU to Touchscreen
-With the FT6206 touch driver, the default two-wire I2C interface is always used.
+With the FT6206 touch driver, the default hardware two-wire I2C interface is always used.
 
 ### Configuring display sensitivity
 The FT6206 touch driver only requires one configuration parameter: the touch sensitivity (configured by `ADATOUCH_SENSITIVITY`). In most cases the default setting can be used.
