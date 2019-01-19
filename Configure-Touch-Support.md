@@ -9,7 +9,7 @@ A sketch has been provided (`examples/diag_ard_tft`) to both test and configure 
 
 For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
 
-Configuration for TFT diagnostic coming soon...
+**NOTE**: The diagnostic TFT is currently in testing. The code and associated details will be posted soon...
 
 ## Configuring various touch handlers:
 - [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-ft6206-capacitive-touch-handler)
