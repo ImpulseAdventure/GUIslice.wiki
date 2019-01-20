@@ -19,8 +19,8 @@ At this time, the following example configs are provided:
 
 |CPU|Display Driver|Touch Driver|Example Config|Notes|
 |---|---|---|---|---|
-|STM32|**ILI9341**|None|[`stm-adagfxas-ili9341-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm-adagfxas-ili9341-notouch.h)||
-|STM32|**ILI9341**|**XPT2046** (res)|[`stm-adagfxas-ili9341-xpt2046.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm-adagfxas-ili9341-xpt2046.h)||
+|STM32|**ILI9341**|None|[`stm32-adagfxas-ili9341-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm32-adagfxas-ili9341-notouch.h)||
+|STM32|**ILI9341**|**XPT2046** (res)|[`stm32-adagfxas-ili9341-xpt2046.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm32-adagfxas-ili9341-xpt2046.h)||
 
 - *More examples will appear shortly...*
 
