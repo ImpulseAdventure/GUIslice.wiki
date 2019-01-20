@@ -17,12 +17,10 @@ By convention, the Example Configurations are named as: `(cpu)-(display_driver)-
 
 At this time, the following example configs are provided:
 
-*Please note that this table will be updated soon to match STM32*
-
 |CPU|Display Driver|Touch Driver|Example Config|Notes|
 |---|---|---|---|---|
 |STM32|**ILI9341**|None|[`stm-adagfxas-ili9341-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm-adagfxas-ili9341-notouch.h)||
-|Arduino|**ILI9341**|**XPT2046** (res)|[`stm-adagfxas-ili9341-xpt2046.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm-adagfxas-ili9341-xpt2046.h)||
+|STM32|**ILI9341**|**XPT2046** (res)|[`stm-adagfxas-ili9341-xpt2046.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm-adagfxas-ili9341-xpt2046.h)||
 
 - *More examples will appear shortly...*
 
