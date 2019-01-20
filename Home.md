@@ -21,6 +21,7 @@ Arduino users can run GUIslice in a LINUX environment as a simulator.
 
 ## Configuring
 - [How to Configure GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+- [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
 - [Table of TFT / OLED shields & breakout boards](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
 
 ## Writing Code for GUIslice
