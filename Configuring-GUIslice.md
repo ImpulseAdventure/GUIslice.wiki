@@ -7,7 +7,7 @@ Please refer to the detailed configuration guide for each device family:
 - [Configuring GUIslice for M5stack](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-M5stack)
 - [Configuring GUIslice for ESP8266 / ESP32](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-ESP8266-&-ESP32)
 - [Configuring GUIslice for ARM Cortex M0 / M3 / M4 / M4F, nRF52](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-ARM-Cortex) - *Updates in progress*
-- Configuring GUIslice for STM32- *Currently in progress*
+- [Configuring GUIslice for STM32](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-GUIslice-for-STM32) *Currently in progress*
 - Configuring GUIslice for Raspberry Pi / LINUX / VM- *Currently in progress*
 
 **NOTE 2019/01/10**: More guides are currently in development, please check back in the next few days
