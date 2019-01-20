@@ -23,6 +23,8 @@ At this time, the following example configs are provided:
 |---|---|---|---|---|
 |STM32|**ILI9341**|None|[`stm32-adagfxas-ili9341-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm32-adagfxas-ili9341-notouch.h)||
 |STM32|**ILI9341**|**XPT2046** (res)|[`stm32-adagfxas-ili9341-xpt2046.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/stm32-adagfxas-ili9341-xpt2046.h)||
+|STM32|**SSD1306**|None|`stm32-adagfxas-ssd1306-notouch.h`|*Coming soon*|
+
 
 - *More examples will appear shortly...*
 
