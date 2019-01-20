@@ -66,7 +66,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ## Configuring XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_XPT2046`
-- Library used: `XPT2046_touch.h` from **Arduino_STM32**
+- Library used: `XPT2046_touch.h` from **[rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)**
 - NOTE: Support for the **[PaulStoffregen/XPT2046_Touchscreen](https://github.com/PaulStoffregen/XPT2046_Touchscreen)** library will be added soon.
 
 The XPT2046 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
