@@ -13,7 +13,9 @@ Display modules may also incorporate a resistive (res) or capacitive (cap) touch
 For a list of common displays and the recommended drivers, please refer to:
 - [GUIslice TFT/OLED Display Table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
 
-By convention, the Example Configurations are named as: `(cpu)-(display_driver)-(display_controller)-(touch_controller)-cfg###.h`.
+By convention, the Example Configurations are named as:
+- `(cpu)-(display_driver)-(display_controller)-(touch_controller)-cfg###.h`
+- In the case of STM32, the configs will start with `stm32-`
 
 At this time, the following example configs are provided:
 
