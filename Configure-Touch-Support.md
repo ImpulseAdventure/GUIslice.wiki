@@ -10,6 +10,8 @@ In order to ensure the touchscreen has been configured correctly, three diagnost
 - `diag_ard_touch_calib`: Detects touch calibration settings for resistive touch displays
 - `diag_ard_touch_test`: Demonstrates operation with current touch calibration settings for all displays
 
+Note that some of the above diagnostic sketches are specific to certain touch display types (eg. resistive) and is not intended to run on other displays.
+
 *It is strongly recommended that users run the diagnostic sketches before attempting to run any other examples using touch support.*
 
 For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
@@ -22,6 +24,7 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 - [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-xpt2046-resistive-touch-handler)
 - [TFT_eSPI XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-tft_espi-xpt2046-resistive-touch-handler)
 - [4-wire Simple Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-4-wire-simple-resistive-touch-handler)
+- [Importing calibration settings](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#importing-calibration-settings-from-other-libraries)
 
 ***
 
