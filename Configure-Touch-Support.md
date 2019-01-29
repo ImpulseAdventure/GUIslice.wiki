@@ -180,3 +180,12 @@ The [mcufriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library incl
 - `#define ADATOUCH_Y_MIN` {TS_TOP value}
 - `#define ADATOUCH_X_MAX` {TS_RT value}
 - `#define ADATOUCH_Y_MAX` {TS_BOT value}
+
+### Adafruit-GFX calibration
+Displays such as the Adafruit 2.8" resistive TFT require calibration. Adafruit has described this calibration on their [Touchscreen paint demo documentation page](https://learn.adafruit.com/adafruit-2-8-tft-touch-shield-v2/resistive-touchscreen-paint-demo).
+
+The Adafruit calibration settings can be assigned to the GUIslice config settings shown below: 
+- `#define ADATOUCH_X_MIN` {TS_MINX value}
+- `#define ADATOUCH_Y_MIN` {TS_MINY value}
+- `#define ADATOUCH_X_MAX` {TS_MAXX value}
+- `#define ADATOUCH_Y_MAX` {TS_MAXY value}
