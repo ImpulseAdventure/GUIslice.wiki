@@ -230,6 +230,10 @@ To create a multi-page application, call <code>gslc_PageAdd()</code> once for ea
 
 In the main loop (or on button callback function), one can switch between pages by calling <code>gslc_SetPageCur()</code>.
 
+# Displaying images from FLASH / PROGMEM
+It may be desirable to display images that are stored in the Flash program memory instead of on the SD card. This can sometimes make image rendering faster. Please refer to the following guide for details:
+- [Displaying images from FLASH](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Images-from-FLASH)
+
 ***
 
 # Original PROGRAMMING text
