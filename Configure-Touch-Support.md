@@ -4,7 +4,7 @@ Once the display has been configured correctly to run with GUIslice, there may s
 
 With a wide range of displays and touch overlays supported by GUIslice, it is important to first ensure that the correct **touch driver** has been selected (`DRV_TOUCH_*` in the config). Depending on the touch driver selected, there may be different configuration options needed for proper operation.
 
-# Using GUIslice TFT Diagnostic / Calibration sketch
+# Using GUIslice Touch Diagnostic / Calibration
 In order to ensure the touchscreen has been configured correctly, three diagnostic sketches have been provided:
 - `diag_ard_touch_detect`: Detects pin configuration for simple 4-wire resistive touch displays
 - `diag_ard_touch_calib`: Detects touch calibration settings for resistive touch displays
