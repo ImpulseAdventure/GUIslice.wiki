@@ -24,7 +24,10 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 - [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-xpt2046-resistive-touch-handler)
 - [TFT_eSPI XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-tft_espi-xpt2046-resistive-touch-handler)
 - [4-wire Simple Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-4-wire-simple-resistive-touch-handler)
+
+# Other touch configuration details:
 - [Importing calibration settings](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#importing-calibration-settings-from-other-libraries)
+- Running the diagnostic sketches - coming soon
 
 ***
 
