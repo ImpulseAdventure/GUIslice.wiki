@@ -4,14 +4,19 @@ Once the display has been configured correctly to run with GUIslice, there may s
 
 With a wide range of displays and touch overlays supported by GUIslice, it is important to first ensure that the correct **touch driver** has been selected (`DRV_TOUCH_*` in the config). Depending on the touch driver selected, there may be different configuration options needed for proper operation.
 
-## Using GUIslice TFT Diagnostic / Calibration sketch
-A sketch has been provided for both calibrating the touchscreen (`examples/arduino/diag_ard_touch_calib`) and testing it (`examples/arduino/diag_ard_touch_calib`). It is strongly recommended that users run this program before any other examples that use touch support.
+# Using GUIslice TFT Diagnostic / Calibration sketch
+In order to ensure the touchscreen has been configured correctly, three diagnostic sketches have been provided:
+- `diag_ard_touch_detect`: Detects pin configuration for simple 4-wire resistive touch displays
+- `diag_ard_touch_calib`: Detects touch calibration settings for resistive touch displays
+- `diag_ard_touch_test`: Demonstrates operation with current touch calibration settings for all displays
+
+*It is strongly recommended that users run the diagnostic sketches before attempting to run any other examples using touch support.*
 
 For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
 
 **NOTE**: The diagnostic sketches are currently in a [test branch](https://github.com/ImpulseAdventure/GUIslice/pull/105) and will be integrated into the main library code shortly.
 
-## Configuring various touch handlers:
+# Configuring various touch handlers:
 - [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-ft6206-capacitive-touch-handler)
 - [STMPE610 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-stmpe610-resistive-touch-handler)
 - [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#configuring-xpt2046-resistive-touch-handler)
@@ -20,7 +25,7 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 
 ***
 
-## Configuring FT6206 Capacitive Touch Handler
+# Configuring FT6206 Capacitive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_FT6206`
 
 The FT6206 provides filtering and direct access to the calculated touch coordinates. No calibration is required.
@@ -31,9 +36,12 @@ With the FT6206 touch driver, the default hardware two-wire I2C interface is alw
 ### Configuring touch sensitivity
 The FT6206 touch driver only requires one configuration parameter: the touch sensitivity (configured by `ADATOUCH_SENSITIVITY`). In most cases the default setting can be used.
 
+### Testing your display
+Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+
 ***
 
-## Configuring STMPE610 Resistive Touch Handler
+# Configuring STMPE610 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_STMPE610`
 
 The STMPE610 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
@@ -58,14 +66,19 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
 
+In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
+
 ### Configuring touch sensitivity
 The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
 - `ADATOUCH_PRESS_MIN`
 - `ADATOUCH_PRESS_MAX`
 
+### Testing your display
+Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+
 ***
 
-## Configuring XPT2046 Resistive Touch Handler
+# Configuring XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_XPT2046`
 - Library used: `XPT2046_touch.h` from **[rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)**
 - NOTE: Support for the **[PaulStoffregen/XPT2046_Touchscreen](https://github.com/PaulStoffregen/XPT2046_Touchscreen)** library will be added soon.
@@ -92,9 +105,12 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 - `ADATOUCH_PRESS_MIN`
 - `ADATOUCH_PRESS_MAX`
 
+### Testing your display
+Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+
 ***
 
-## Configuring TFT_eSPI XPT2046 Resistive Touch Handler
+# Configuring TFT_eSPI XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_TFT_ESPI`
 - Library used: `TFT_eSPI` from **[Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)**
 
@@ -112,9 +128,12 @@ To configure the hardware SPI interface:
 The TFT_eSPI XPT2046 uses calibration settings that are specific to your display, defined in the following configuration parameters:
 - `TFT_ESPI_TOUCH_CALIB`: Calibration parameter output by TFT_eSPI's calibration utility
 
+### Testing your display
+Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+
 ***
 
-## Configuring 4-wire Simple Resistive Touch Handler
+# Configuring 4-wire Simple Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_SIMPLE`
 
 The 4-wire simple mode is intended for cheap TFT displays that have a 4-wire resistive touch overlay but no touch driver chip (like the STMPE610). To sample the raw touch readings the MCU (eg. Arduino) is responsible for driving certain voltages across 2 of the 4 pins and then performing an analog read of the remaining 2 pins. The software is also responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
@@ -129,6 +148,8 @@ The pin connectivity is defined by the following configuration:
 - `ADATOUCH_PIN_XP`: Defines the **X+** pin, which can be a digital pin (eg. 6)
 - `ADATOUCH_RX`: Defines the **rxplate**, which is the measure of the resistance between the **X+** and **X-** pins (default of `300` is usually OK)
 
+In order to detect these pin settings (on Arduino), please run the `examples/arduino/diag_ard_touch_detect` sketch.
+
 ### Calibration
 The 4-wire mode uses calibration settings that are specific to your display, described in the following configuration parameters:
 - `ADATOUCH_X_MIN`
@@ -136,12 +157,17 @@ The 4-wire mode uses calibration settings that are specific to your display, des
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
 
+In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
+
 ### Configuring touch sensitivity
 The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
 - `ADATOUCH_PRESS_MIN`
 - `ADATOUCH_PRESS_MAX`
 
-## Importing calibration settings from other libraries
+### Testing your display
+Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+
+# Importing calibration settings from other libraries
 It is strongly recommended that the GUIslice calibration sketch (`/examples/arduino/diag_ard_touch_calib`) is run on your display to generate the necessary calibration settings for resistive touch displays. However, it is also possible to import settings output from other library calibration sketches:
 
 
@@ -151,5 +177,3 @@ The [mcufriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library incl
 - `#define ADATOUCH_Y_MIN` {TS_TOP value}
 - `#define ADATOUCH_X_MAX` {TS_RT value}
 - `#define ADATOUCH_Y_MAX` {TS_BOT value}
-
-
