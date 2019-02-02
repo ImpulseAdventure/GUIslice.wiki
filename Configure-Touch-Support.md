@@ -44,7 +44,7 @@ The FT6206 touch driver only requires one configuration parameter: the touch sen
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
-- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Test diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-testing)
 
 
 ***
@@ -75,7 +75,7 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 - `ADATOUCH_Y_MAX`
 
 In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
-- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Calibration diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-calibration)
 
 
 ### Configuring touch sensitivity
@@ -85,7 +85,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
-- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Test diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-testing)
 
 
 ***
@@ -112,6 +112,9 @@ The XPT2046 uses calibration settings that are specific to your display, describ
 - `ADATOUCH_Y_MIN`
 - `ADATOUCH_Y_MAX`
 
+In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
+- Instructions: [Running the Touch Calibration diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-calibration)
+
 ### Configuring touch sensitivity
 The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
 - `ADATOUCH_PRESS_MIN`
@@ -119,7 +122,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
-- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Test diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-testing)
 
 ***
 
@@ -143,7 +146,7 @@ The TFT_eSPI XPT2046 uses calibration settings that are specific to your display
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
-- Instructions: [Running the Touch Pin Detect diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Test diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-testing)
 
 ***
 
@@ -173,7 +176,7 @@ The 4-wire mode uses calibration settings that are specific to your display, des
 - `ADATOUCH_Y_MAX`
 
 In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
-- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Calibration diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-calibration)
 
 
 ### Configuring touch sensitivity
@@ -183,7 +186,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
-- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+- Instructions: [Running the Touch Test diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-testing)
 
 
 # Importing calibration settings from other libraries
