@@ -1,3 +1,5 @@
+- Return to [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+
 This page details the steps involved in configuring GUIslice to use the touchscreen functionality.
 
 Once the display has been configured correctly to run with GUIslice, there may still be additional configuration required in order to ensure the touchscreen is functioning properly.
