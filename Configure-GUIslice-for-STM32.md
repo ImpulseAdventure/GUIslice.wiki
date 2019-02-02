@@ -65,7 +65,7 @@ If you are using a display *shield*, then the pinout wiring between the microcon
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
 - `<CPU>-<display_driver>-<display_controller>-<touch_controller>`.h
 
-For **STM32**, look for examples starting with `stm-`.
+For **STM32**, look for examples starting with `stm32-`.
 
 If a matching configuration exists, uncomment the corresponding line in the `GUIslice_config.h` file. Alternately, a user config file can be linked in by adding an uncommented line with its filename in the `GUIslice_config.h` file. Note that only one configuration line should be uncommented.
 
