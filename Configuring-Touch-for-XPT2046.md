@@ -1,3 +1,5 @@
+- Return to [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
+
 # Configuring XPT2046 Resistive Touch Handler
 
 - For Arduino users:
