@@ -11,6 +11,8 @@ The following displays are intended to support both Arduino and Arduino IDE-comp
 
 With shields, the wiring between the microcontroller and the display is hardcoded. Therefore, no additional PIN configurations should be necessary. Please note that many of these GUIslice Example Configurations have not been tested against each shield yet, so some updates are expected to be made in the future. Any user feedback for these would be greatly appreciated.
 
+The file name in the **GUIslice Config** column indicates which included config file should be selected (by uncommenting the line) in the `src/GUIslice_config.h` file.
+
 |  **Manufacturer** | **Model** | **GUIslice Config** | **Resolution** | **Arduino Libs** |
 | --- | --- | --- | --- | --- |
 |  Adafruit | [2.8“ TFT Touch Shield for Arduino](https://www.adafruit.com/product/376 "2.8“ TFT Touch Shield for Arduino") | *ard-adagfx-tftlcd-simple* | 240x320 | TFTLCD-Library<br/>Adafruit_TouchScreen |
