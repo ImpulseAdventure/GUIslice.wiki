@@ -112,6 +112,8 @@ If the display and touch appear to be working correctly, experiment by loading u
 
 In the repository, the above examples are located in the `/examples/` directory.
 
+## Note regarding ESP examples
+RAM constraints are less of a problem on the ESP8266 platform versus other Arduino devices. Therefore, the simpler examples in `examples/arduino` can be used. Note that the Flash-optimized examples (under `examples/arduino_min`) may have some incompatibility issues with ESP8266 at this time.
 
 # Step 8: Customize GUIslice Configuration
 
