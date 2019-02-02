@@ -1,3 +1,5 @@
+- Return to [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
+
 # Configuring STMPE610 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_STMPE610`
 
