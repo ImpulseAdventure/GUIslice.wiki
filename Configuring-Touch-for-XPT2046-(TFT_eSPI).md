@@ -1,0 +1,21 @@
+# Configuring TFT_eSPI XPT2046 Resistive Touch Handler
+- Touch mode selected by: `DRV_TOUCH_TFT_ESPI`
+- Library used: `TFT_eSPI` from **[Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)**
+
+The TFT_eSPI's XPT2046 library provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
+
+### Connection from MCU to Touchscreen
+With the XPT2046 touch driver, connectivity is provided via the SPI interface.
+
+On some devices (such as STM32), multiple hardware SPI interfaces may be available. In order to maximize compatibility, the SPI interface can be selected via the `XPT2046_DEFINE_DPICLASS` setting (documentation coming soon).
+
+To configure the hardware SPI interface:
+- TFT_eSPI's User_Setup: `TOUCH_CS`: Selects the chip-select pin
+
+### Calibration
+The TFT_eSPI XPT2046 uses calibration settings that are specific to your display, defined in the following configuration parameters:
+- `TFT_ESPI_TOUCH_CALIB`: Calibration parameter output by TFT_eSPI's calibration utility
+
+### Testing your display
+Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+- Instructions: [Running the Touch Test diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-testing)
