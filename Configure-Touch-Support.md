@@ -27,23 +27,7 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 
 # Other touch configuration details:
 - [Importing calibration settings](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support#importing-calibration-settings-from-other-libraries)
-- Running the diagnostic sketches - coming soon
-
-***
-
-
-***
-
-
-***
-
-
-***
-
-
-***
-
-
+- [Running the Touch diagnostics](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics)
 
 # Importing calibration settings from other libraries
 It is strongly recommended that the GUIslice calibration sketch (`/examples/arduino/diag_ard_touch_calib`) is run on your display to generate the necessary calibration settings for resistive touch displays. However, it is also possible to import settings output from other library calibration sketches:
