@@ -15,7 +15,7 @@ For ESP8266 / ESP32 devices, GUIslice can be built within the **Arduino IDE**.
 # Step 1: Select display and touch driver for your display
 In the case of ESP8266 / ESP32 devices, it is strongly recommended that users utilize [bodmer's TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) graphics library as the display driver. His library has been highly optimized for these devices.
 
-If using TFT_eSPI, the GUIslice configuration should enable the following display driver: `DRV_DISP_TFT_ESPI`. In this mode, GUIslice will depend on the correct display configuration in the TFT_eSPI library.
+If using TFT_eSPI, the GUIslice configuration should enable the following display driver: `DRV_DISP_TFT_ESPI`. In this mode, GUIslice will depend on the correct display configuration in the TFT_eSPI library. This is done by default in the ESP example configurations: `configs/esp-tftespi-*`.
 
 Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the `simple` touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
