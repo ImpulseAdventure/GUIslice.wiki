@@ -1,4 +1,6 @@
-This page details the steps involved in running the diagnostic touch tests.
+This page details the steps involved in running the diagnostic touch tests
+
+- Return to [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
 
 # Diagnostics for Arduino
 
