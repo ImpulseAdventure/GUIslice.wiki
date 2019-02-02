@@ -44,6 +44,8 @@ The FT6206 touch driver only requires one configuration parameter: the touch sen
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+
 
 ***
 
@@ -73,6 +75,8 @@ The STMPE610 uses calibration settings that are specific to your display, descri
 - `ADATOUCH_Y_MAX`
 
 In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+
 
 ### Configuring touch sensitivity
 The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
@@ -81,13 +85,15 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+
 
 ***
 
 # Configuring XPT2046 Resistive Touch Handler
-- Touch mode selected by: `DRV_TOUCH_XPT2046`
-- Library used: `XPT2046_touch.h` from **[rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)**
-- NOTE: Support for the **[PaulStoffregen/XPT2046_Touchscreen](https://github.com/PaulStoffregen/XPT2046_Touchscreen)** library will be added soon.
+- Touch mode selected by: `DRV_TOUCH_XPT2046_PS`
+- Library used: `XPT2046_TouchScreen.h` from **[PaulStoffregen/XPT2046_Touchscreen](https://github.com/PaulStoffregen/XPT2046_Touchscreen)**
+- Alternate Library available (For STM32 users): `XPT2046_Touch.h` from **[rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)**
 
 The XPT2046 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
@@ -113,6 +119,7 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
 
 ***
 
@@ -136,6 +143,7 @@ The TFT_eSPI XPT2046 uses calibration settings that are specific to your display
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+- Instructions: [Running the Touch Pin Detect diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
 
 ***
 
@@ -155,6 +163,7 @@ The pin connectivity is defined by the following configuration:
 - `ADATOUCH_RX`: Defines the **rxplate**, which is the measure of the resistance between the **X+** and **X-** pins (default of `300` is usually OK)
 
 In order to detect these pin settings (on Arduino), please run the `examples/arduino/diag_ard_touch_detect` sketch.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
 
 ### Calibration
 The 4-wire mode uses calibration settings that are specific to your display, described in the following configuration parameters:
@@ -164,6 +173,8 @@ The 4-wire mode uses calibration settings that are specific to your display, des
 - `ADATOUCH_Y_MAX`
 
 In order to determine these calibration settings, please run the `examples/arduino/diag_ard_touch_calib` sketch.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+
 
 ### Configuring touch sensitivity
 The touch sensitivity can be defined by the following parameters. In most cases the default setting can be used.
@@ -172,6 +183,8 @@ The touch sensitivity can be defined by the following parameters. In most cases 
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
+- Instructions: [Running the Touch Pin Detection diagnostic](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics#touch-pin-detection)
+
 
 # Importing calibration settings from other libraries
 It is strongly recommended that the GUIslice calibration sketch (`/examples/arduino/diag_ard_touch_calib`) is run on your display to generate the necessary calibration settings for resistive touch displays. However, it is also possible to import settings output from other library calibration sketches:
