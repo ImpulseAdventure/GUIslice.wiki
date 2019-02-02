@@ -66,10 +66,10 @@ With breakout boards, the wiring between the microcontroller and the display is 
 
 |  **Manufacturer** | **Model** | **GUIslice Config** | **Resolution** |
 | --- | --- | --- | --- |
-|  Adafruit | [PiTFT 2.8“ TFT 320x240 + Capacitive Touchscreen for Raspberry Pi ](https://www.adafruit.com/product/1983 "PiTFT 2.8“ TFT 320x240 + Capacitive Touchscreen for Raspberry Pi ") | *(coming soon)* | 240x320 |
-|  Adafruit | [Adafruit PiTFT Plus 320x240 2.8“ TFT + Capacitive Touchscreen](https://www.adafruit.com/product/2423 "Adafruit PiTFT Plus 320x240 2.8“ TFT + Capacitive Touchscreen") | *(coming soon)* | 240x320 |
-|  Adafruit | [PiTFT Plus Assembled 320x240 2.8“ TFT + Resistive Touchscreen](https://www.adafruit.com/product/2298 "PiTFT Plus Assembled 320x240 2.8“ TFT + Resistive Touchscreen") | *(coming soon)* | 240x320 |
-|  Adafruit | [Adafruit PiTFT - 320x240 2.8“ TFT+Touchscreen for Raspberry Pi](https://www.adafruit.com/product/1601 "Adafruit PiTFT - 320x240 2.8“ TFT+Touchscreen for Raspberry Pi") | *(coming soon)* | 240x320 |
+|  Adafruit | [PiTFT 2.8“ TFT 320x240 + Capacitive Touchscreen for Raspberry Pi ](https://www.adafruit.com/product/1983 "PiTFT 2.8“ TFT 320x240 + Capacitive Touchscreen for Raspberry Pi ") | [rpi-sdl1-default-tslib](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/rpi-sdl1-default-tslib.h) | 240x320 |
+|  Adafruit | [Adafruit PiTFT Plus 320x240 2.8“ TFT + Capacitive Touchscreen](https://www.adafruit.com/product/2423 "Adafruit PiTFT Plus 320x240 2.8“ TFT + Capacitive Touchscreen") | [rpi-sdl1-default-tslib](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/rpi-sdl1-default-tslib.h) | 240x320 |
+|  Adafruit | [PiTFT Plus Assembled 320x240 2.8“ TFT + Resistive Touchscreen](https://www.adafruit.com/product/2298 "PiTFT Plus Assembled 320x240 2.8“ TFT + Resistive Touchscreen") | [rpi-sdl1-default-tslib](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/rpi-sdl1-default-tslib.h) | 240x320 |
+|  Adafruit | [Adafruit PiTFT - 320x240 2.8“ TFT+Touchscreen for Raspberry Pi](https://www.adafruit.com/product/1601 "Adafruit PiTFT - 320x240 2.8“ TFT+Touchscreen for Raspberry Pi") | [rpi-sdl1-default-tslib](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/rpi-sdl1-default-tslib.h) | 240x320 |
 |  Adafruit | [PiTFT - Assembled 480x320 3.5“ TFT+Touchscreen for Raspberry Pi ](https://www.adafruit.com/product/2097 "PiTFT - Assembled 480x320 3.5“ TFT+Touchscreen for Raspberry Pi ") | *(coming soon)* | 480x320 |
 |  Adafruit | [PiTFT Plus 320x240 3.2“ TFT + Resistive Touchscreen](https://www.adafruit.com/product/2616 "PiTFT Plus 320x240 3.2“ TFT + Resistive Touchscreen") | *(coming soon)* | 320x240 |
 |  Adafruit | [Adafruit PiTFT 2.4“ HAT Mini Kit - 320x240 TFT Touchscreen](https://www.adafruit.com/product/2455 "Adafruit PiTFT 2.4“ HAT Mini Kit - 320x240 TFT Touchscreen") | *(coming soon)* | 320x240 |
