@@ -1,3 +1,5 @@
+- Return to [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
+
 # Configuring TFT_eSPI XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_TFT_ESPI`
 - Library used: `TFT_eSPI` from **[Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)**
