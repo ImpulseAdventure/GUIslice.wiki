@@ -1,3 +1,5 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
+
 This guide describes the steps to configure the GUIslice library for Microchip / ARM Cortex and related devices
 - **Adafruit Feather M0** (*Microchip ATSAMD21G18 Cortex M0*)
 - **Adafruit Metro M4** (*Microchip ATSAMD51 Cortex M4*)
@@ -7,8 +9,6 @@ This guide describes the steps to configure the GUIslice library for Microchip /
   - **Adafruit ItsyBitsy M4 Express** (*Microchip ATSAMD51 Cortex M4*)
 
 Note: **STM32** (*ARM Cortex M3*) should use the STM32 Config Guide instead (coming soon).
-
-Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
 
 # Target Build Environment
 For ARM Cortex devices, GUIslice can be built either within the **Arduino IDE** (recommended for most users) or within **PlatformIO**. This guide will describe operation within the Arduino IDE, documentation for PlatformIO may be written at a later date.
