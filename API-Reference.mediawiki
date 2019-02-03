@@ -1,3 +1,5 @@
+[https://github.com/ImpulseAdventure/GUIslice/wiki Overview] >
+
 The GUIslice source code has been instrumented with ''doxygen'' markup to support generation of API documentation. The latest API document is available in PDF format.
 
 = Latest API documentation =
