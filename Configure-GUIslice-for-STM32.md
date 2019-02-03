@@ -1,6 +1,6 @@
-This guide describes the steps to configure the GUIslice library for STM32 (ARM Cortex M4).
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
 
-Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+This guide describes the steps to configure the GUIslice library for STM32 (ARM Cortex M4).
 
 # Target Build Environment
 For STM32 devices, GUIslice can be built with the **Arduino IDE**.
