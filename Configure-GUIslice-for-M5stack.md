@@ -1,7 +1,7 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
+
 This guide describes the steps to configure the GUIslice library for the M5stack:
 - **M5stack** (*ESP-32*)
-
-Return to [GUIslice Config Guide](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
 
 # Target Build Environment
 For M5stack, GUIslice is typically built within the **Arduino IDE**.
