@@ -39,6 +39,11 @@ It is strongly recommended that the GUIslice calibration sketch (`/examples/ardu
 The [mcufriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library includes a calibration sketch: [TouchScreen_Calibr_native](https://github.com/prenticedavid/MCUFRIEND_kbv/blob/master/examples/TouchScreen_Calibr_native/TouchScreen_Calibr_native.ino). To load this utility, ensure the Arduino IDE serial monitor is connected, select **File → Examples → MCUFRIEND_kbv → TouchScreen_Calibr_native** and then Upload.
 
 There are two parts of the output: the detected pin configuration and the calibration settings.
+
+![image](https://user-images.githubusercontent.com/8510097/52174371-90fa6100-2747-11e9-91a0-bc9430958dc9.png)
+
+...
+
 ![image](https://user-images.githubusercontent.com/8510097/52174167-057fd080-2745-11e9-9b4e-6b495c3f91c5.png)
 
 ### Pin settings
