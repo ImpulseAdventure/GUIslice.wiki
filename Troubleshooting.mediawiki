@@ -1,3 +1,5 @@
+[https://github.com/ImpulseAdventure/GUIslice/wiki Overview] >
+
 = General Troubleshooting =
 * Ensure that debug/error messages are enabled
 ** In <code>GUIslice_config.h</code>: <code>#define DEBUG_ERR 1</code>
