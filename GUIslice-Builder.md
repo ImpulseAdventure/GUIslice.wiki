@@ -1,4 +1,4 @@
-Return to [GUIslice Repository](https://github.com/ImpulseAdventure/GUIslice)
+Return to [GUIslice Repository](https://github.com/ImpulseAdventure/GUIslice) - [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
 
 # Introduction to GUIslice Builder #
 The GUIslice Builder is a standalone desktop application that is designed to help generate layouts for GUIslice.
