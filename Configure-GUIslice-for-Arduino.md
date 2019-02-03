@@ -1,3 +1,5 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
+
 This guide describes the steps to configure the GUIslice library for Arduino and related devices
 - **Arduino UNO** (*ATmega328P*)
 - **Arduino Pro Mini** (*ATmega328P*)
