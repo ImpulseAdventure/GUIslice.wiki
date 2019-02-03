@@ -1,4 +1,4 @@
-Return to: [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki)
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
 
 # Installation: Arduino IDE
 The following options are available for users who wish to use the **Arduino IDE** for development.
