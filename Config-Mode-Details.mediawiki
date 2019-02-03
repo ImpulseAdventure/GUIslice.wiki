@@ -1,6 +1,6 @@
 [https://github.com/ImpulseAdventure/GUIslice/wiki Overview] > [https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice Configuring GUIslice] >
 
-This page provides some additional detail behind the various options available in the <code>GUIslice_config</code> files.
+This page provides some additional detail behind the various options available in the <code>GUIslice_config</code> files. Please note that some of this content may be somewhat out-of-date and is subject to revision.
 
 = Configuring GUIslice_config_*.h =
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, settings such as pin selection and driver selection will need modification.
