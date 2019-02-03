@@ -1,4 +1,4 @@
-- Return to [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice)
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
 
 This page details the steps involved in configuring GUIslice to use the touchscreen functionality.
 
