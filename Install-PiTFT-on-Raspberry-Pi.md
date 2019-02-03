@@ -1,3 +1,5 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Installing on Raspberry Pi](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Raspberry-Pi) >
+
 # Installing PiTFT on Raspberry Pi
 
 The following walkthrough assumes the user is using Windows 10. Steps for other operating systems should be similar.
