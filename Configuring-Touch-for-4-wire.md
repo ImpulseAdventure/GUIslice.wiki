@@ -1,4 +1,4 @@
-- Return to [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) > [Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support) >
 
 # Configuring 4-wire Simple Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_SIMPLE`
