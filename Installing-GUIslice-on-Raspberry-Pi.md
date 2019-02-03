@@ -1,4 +1,4 @@
-Return to: [GUIslice Overview](https://github.com/ImpulseAdventure/GUIslice/wiki)
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
 
 # Installing & Running on Raspberry Pi
 
