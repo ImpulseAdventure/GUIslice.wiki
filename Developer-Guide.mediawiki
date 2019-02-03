@@ -1,3 +1,5 @@
+[https://github.com/ImpulseAdventure/GUIslice/wiki Overview] >
+
 Detailed view of GUIslice structures
 
 [[https://github.com/ImpulseAdventure/GUIslice/blob/master/docs/images/GUIslice-arch-detail.png]]
