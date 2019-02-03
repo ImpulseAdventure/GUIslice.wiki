@@ -1,3 +1,5 @@
+[https://github.com/ImpulseAdventure/GUIslice/wiki Overview] > [https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice Configuring GUIslice] >
+
 This page provides some additional detail behind the various options available in the `GUIslice_config` files.
 
 = Configuring GUIslice_config_*.h =
