@@ -1,3 +1,5 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Installing on Raspberry Pi](https://github.com/ImpulseAdventure/GUIslice/wiki/Installing-GUIslice-on-Raspberry-Pi) >
+
 The PiTFT install script includes a basic installation of the tslib touch library.
 We will start by testing to see if it can communicate with your touch display correctly.
 
