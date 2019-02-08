@@ -9,6 +9,10 @@ This page details the steps involved in running the diagnostic touch tests
 - **Purpose**: Detects pin configuration for simple 4-wire resistive touch displays.
 - **Output**: Settings used in the `ADATOUCH_PIN_*` configuration values.
 
+### Operation
+- Ensure the Arduino IDE's Serial Monitor window is open.
+- Upon running this sketch, the current pin connections between the MCU and the touch overlay are detected. These will be reported via the Serial Monitor.
+- Copy the `ADATOUCH_PIN_*` output from the Serial Monitor into SECTION 4A of your config.
 
 ## Touch Calibration
 - **Sketch**: `examples/arduino/diag_ard_touch_calib`
@@ -30,7 +34,8 @@ After uploading the sketch, the program will guide the user through a number of 
 - Step 4: If supported by the display controller, the content on the screen should now rotate **clockwise** and a final target will be presented in the top-right. This step is very important as it helps GUIslice determine how the touch overlay and screen logical rotation operations match up. Releasing this touch will proceed to the next step.
 - Step 5: a read-out will now be presented with the results of the calibration. In most cases, the calibration will be successful and a message to this effect will be shown in green. In some cases, calibration will result in a failure —- please refer to the information provided in the Serial Monitor output for details.
 - Step 6: the calibration sketch will now proceed to demonstrate the behavior with the newly-computed calibration values. A red tracer will be shown as the user drags around on the display. If everything is working correctly, then the red dots should align with the location of the stylus. Each time the stylus pressure is released, the display will rotate. It is important to test all 4 orientations of the screen to see that the touch mapping works in all 4 modes.
-- Step 7: assuming the calibration was successful, copy the ADATOUCH_X/Y_MIN/MAX values (shown in the serial output) into your configuration file. Continue to run GUIslice examples with your new calibration settings.
+- Step 7: assuming the calibration was successful, copy the ADATOUCH_X/Y_MIN/MAX values (shown in the serial output) into your configuration file under SECTION 4B.
+- Continue to run GUIslice examples with your new calibration settings.
 
 ### Calibration Issues
 Coming soon...
@@ -39,5 +44,11 @@ Coming soon...
 ## Touch Testing
 - **Sketch**: `examples/arduino/diag_ard_touch_test`
 - **Purpose**: Demonstrates operation with current touch calibration settings for all displays
+
+### Operation
+- This sketch simply provides a visual confirmation of the current calibration settings.
+- While touching the screen, a red tracer dot should appear under the stylus point.
+- Upon releasing the touch, the screen will rotate into the next orientation mode. Again, touch presses in the next orientation will be tested and displayed.
+- During the diagnostic, additional details are reported on the screen: X/Y coordinates, touch pressure and the min/max ranges of each.
 
 # Diagnostics for LINUX / Raspberry Pi
