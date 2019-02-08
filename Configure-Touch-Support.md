@@ -1,16 +1,18 @@
 [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
 
-This page details the steps involved in configuring GUIslice to use the touchscreen functionality.
+This page details the steps involved in configuring GUIslice to ensure that the touchscreen is operating properly.
 
-Once the display has been configured correctly to run with GUIslice, there may still be additional configuration required in order to ensure the touchscreen is functioning properly.
+# Select the correct Display & Touch Drivers!
 
-With a wide range of displays and touch overlays supported by GUIslice, it is important to first ensure that the correct **touch driver** has been selected (`DRV_TOUCH_*` in the config). Depending on the touch driver selected, there may be different configuration options needed for proper operation.
+A prerequisite for configuring the touch handling is to confirm the correct display driver (`DRV_DISP_*`) and touch drivers (`DRV_TOUCH_*`) have been selected (in your config file SECTION 1). Please refer to the [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) for details. Some specific examples have been provided for [common TFT displays](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table).
+
+Once the display has been configured correctly to run with GUIslice and the correct touch driver has been selected, certain touchscreen devices may require some additional steps to ensure the touch presses are responding accurately.
 
 # Using GUIslice Touch Diagnostic / Calibration
 In order to ensure the touchscreen has been configured correctly, three diagnostic sketches have been provided:
-- `diag_ard_touch_detect`: Detects pin configuration for simple 4-wire resistive touch displays
-- `diag_ard_touch_calib`: Detects touch calibration settings for resistive touch displays
-- `diag_ard_touch_test`: Demonstrates operation with current touch calibration settings for all displays
+- `diag_ard_touch_detect`: Detects pin configuration for **simple 4-wire resistive touch** displays
+- `diag_ard_touch_calib`: Detects touch calibration settings for **resistive touch** displays
+- `diag_ard_touch_test`: Demonstrates operation with current touch calibration settings for **all** displays
 
 Note that some of the above diagnostic sketches are specific to certain touch display types (eg. resistive) and is not intended to run on other displays.
 
@@ -21,11 +23,12 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 **NOTE**: The diagnostic sketches are currently in a [test branch](https://github.com/ImpulseAdventure/GUIslice/pull/105) and will be integrated into the main library code shortly.
 
 # Configuring various touch handlers:
-- [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-FT6206)
-- [STMPE610 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-STMPE610)
-- [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-XPT2046)
-- [TFT_eSPI XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-XPT2046-(TFT_eSPI))
-- [4-wire Simple Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-4-wire)
+- Please select the appropriate guide based on the type of touch controller. The `DRV_TOUCH_*` setting will be found in SECTION 1 of your config file.
+- **`DRV_TOUCH_FT6206`**: [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-FT6206)
+- **`DRV_TOUCH_STMPE610`**: [STMPE610 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-STMPE610)
+- **`DRV_TOUCH_XPT2046`**: [XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-XPT2046)
+- **`DRV_TOUCH_TFT_ESPI`**: [TFT_eSPI XPT2046 Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-XPT2046-(TFT_eSPI))
+- **`DRV_TOUCH_SIMPLE`**: [4-wire Simple Resistive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-4-wire)
 
 # Other touch configuration details:
 - [Importing calibration settings](https://github.com/ImpulseAdventure/GUIslice/wiki/Touch-Calibration-Import)
