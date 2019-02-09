@@ -12,13 +12,14 @@ This page details the steps involved in running the diagnostic touch tests
 ### Operation
 - Ensure the Arduino IDE's Serial Monitor window is open.
 - Upon running this sketch, the current pin connections between the MCU and the touch overlay are detected. These will be reported via the Serial Monitor.
-- A message will indicate whether the current config matches recommendations
-- If it matches:
+- ![image](https://user-images.githubusercontent.com/8510097/52513557-6fbec800-2bc0-11e9-8b84-3ffddd372a40.png)
+- A message will indicate whether the current config matches recommendations.
+- IF `OK - No need to update config`:
   - No changes are required to SECTION 4A of your config file
-- If it doesn't match:
-  - Copy the `ADATOUCH_PIN_*` output from the Serial Monitor into SECTION 4A of your config.
-  - After saving your updated config, you can re-upload the diagnostic sketch and rerun it.
-  - This time, it should report that the configuration matches.
+- IF `MISMATCH - Please update config`:
+  - Copy the `ADATOUCH_PIN_*` output from the Serial Monitor into SECTION 4A of your config. Save the config.
+  - To rerun the diagnostic after updating the config, it is best to close all Arduino IDE windows and then re-open (as sometimes the Arduino IDE caches library settings).
+  - Re-upload the diagnostic sketch and run it. This time, it should report that the configuration matches.
 
 ## Touch Calibration
 - **Sketch**: `examples/arduino/diag_ard_touch_calib`
