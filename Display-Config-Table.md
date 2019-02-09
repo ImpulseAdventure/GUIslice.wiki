@@ -28,8 +28,8 @@ NOTE: A direct link to the spreadsheet may be provided later.
 |  Adafruit | [Adafruit Mini Color TFT with Joystick FeatherWing](https://www.adafruit.com/product/3321 "Adafruit Mini Color TFT with Joystick FeatherWing") | ard-adagfx-st7735-notouch | Adafruit-ST7735-Library |  |
 |  Waveshare | [2.8inch Touch LCD Shield for Arduino](https://www.waveshare.com/2.8inch-tft-touch-shield.htm "2.8inch Touch LCD Shield for Arduino") | ard-adagfx-hx8347-xpt2046 | HX8347D_kbv<br/>XPT2046_Touchscreen |  |
 |  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-adagfx-mcufriend-notouch | MCUFRIEND_kbv | Shield with no touch |
-|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-simple | MCUFRIEND_kbv<br/>Adafruit_TouchScreen | Shield with 4-wire touch |
-|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen | Shield with XPT2046 touch |
+|  mcufriend | MCUFRIEND 2.4“ TFT 4-wire Touch shield (UNO/MEGA) | ard-shld-mcufriend_4wire | MCUFRIEND_kbv<br/>Adafruit_TouchScreen | Shield with 4-wire touch |
+|  mcufriend | MCUFRIEND 2.4“ TFT XPT2046 Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen | Shield with XPT2046 touch |
 |  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* | Not yet tested |
 |  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | m5-m5-default-notouch | M5stack |  |
 |  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | m5-m5-default-btn3 | M5stack | With support for 3 btns |
