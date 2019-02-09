@@ -31,6 +31,8 @@ NOTE: A direct link to the spreadsheet may be provided later.
 |  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-simple | MCUFRIEND_kbv<br/>Adafruit_TouchScreen | Shield with 4-wire touch |
 |  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen | Shield with XPT2046 touch |
 |  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* | Not yet tested |
+|  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | m5-m5-default-notouch | M5stack |  |
+|  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | m5-m5-default-btn3 | M5stack | With support for 3 btns |
 |  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | ttgo-adagfx-ili9341-notouch | Adafruit_ILI9341 |  |
 
 ### Breakout Boards
