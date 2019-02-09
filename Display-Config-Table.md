@@ -26,7 +26,7 @@ NOTE 2019/02/09: A number of shield configurations will be updated over the next
 |  Adafruit | [TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers](https://www.adafruit.com/product/3315 "TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers") | misc-adagfx-shld-featherwing24 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
 |  Adafruit | [Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers](https://www.adafruit.com/product/3651 "Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers") | misc-adagfx-shld-featherwing35 | Adafruit_HX8357_Library<br/>Adafruit_STMPE610 |  |
 |  Adafruit | [Adafruit Mini Color TFT with Joystick FeatherWing](https://www.adafruit.com/product/3321 "Adafruit Mini Color TFT with Joystick FeatherWing") | ard-adagfx-st7735-notouch | Adafruit-ST7735-Library |  |
-|  Waveshare | [2.8inch Touch LCD Shield for Arduino](https://www.waveshare.com/2.8inch-tft-touch-shield.htm "2.8inch Touch LCD Shield for Arduino") | ard-adagfx-hx8347-xpt2046 | HX8347D_kbv<br/>XPT2046_Touchscreen |  |
+|  Waveshare | [2.8inch Touch LCD Shield for Arduino](https://www.waveshare.com/2.8inch-tft-touch-shield.htm "2.8inch Touch LCD Shield for Arduino") | ard-shld-waveshare_28_touch | HX8347D_kbv<br/>XPT2046_Touchscreen |  |
 |  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-shld-mcufriend | MCUFRIEND_kbv | Shield with no touch |
 |  mcufriend | MCUFRIEND 2.4“ TFT 4-wire Touch shield (UNO/MEGA) | ard-shld-mcufriend_4wire | MCUFRIEND_kbv<br/>Adafruit_TouchScreen | Shield with 4-wire touch |
 |  mcufriend | MCUFRIEND 2.4“ TFT XPT2046 Touch shield (UNO/MEGA) | ard-shld-mcufriend_xpt2046 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen | Shield with XPT2046 touch |
