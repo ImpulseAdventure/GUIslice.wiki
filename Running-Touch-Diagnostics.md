@@ -49,7 +49,13 @@ After uploading the sketch, the program will guide the user through a number of 
 - Continue to run GUIslice examples with your new calibration settings.
 
 ### Calibration Issues
-Coming soon...
+
+- If you receive the error message "Calibration failed", then it usually means that the `ADATOUCH_PIN_*` settings in the configuration are incorrect.
+
+  - 
+![image](https://user-images.githubusercontent.com/8510097/52517346-15892b80-2bef-11e9-93de-25def96377cd.png)
+  - These pin settings define the mapping between the touch overlay pins XP/XM/YP/YM and the MCU, and the error often means that these mappings are swapped or wrong.
+  - For the simple 4-wire resistive touchscreens (`DRV_TOUCH_ADA_SIMPLE`), this can usually be resolved by running the `diag_ard_touch_detect` diagnostic.
 
 
 ## Touch Testing
