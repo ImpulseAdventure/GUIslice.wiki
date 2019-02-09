@@ -2,7 +2,7 @@
 
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, a number of settings may need to be customized to match your hardware and desired feature set.
 
-Summary of steps to get a new display working with GUIslice:
+Here is a summary of the recommended steps to get a new display working effectively with GUIslice:
 - Identify the display and the appropriate graphics & touch drivers for it.
 - Confirm the stand-alone  graphics and touch library tests work (ie. Adafruit graphicstest) without GUIslice
 - Select a GUIslice Example Config suitable for your display
