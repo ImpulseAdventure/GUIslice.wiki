@@ -48,15 +48,16 @@ After uploading the sketch, the program will guide the user through a number of 
 - Step 7: assuming the calibration was successful, copy the ADATOUCH_X/Y_MIN/MAX values (shown in the serial output) into your configuration file under SECTION 4B.
 - Continue to run GUIslice examples with your new calibration settings.
 
+Example of a successful calibration run:
+
+![image](https://user-images.githubusercontent.com/8510097/52517431-20908b80-2bf0-11e9-9e92-af81f244717d.png)
+
+
 ### Calibration Issues
 
 - If you receive the error message "Calibration failed", then it usually means that the `ADATOUCH_PIN_*` settings in the configuration are incorrect.
-
-  - 
-![image](https://user-images.githubusercontent.com/8510097/52517346-15892b80-2bef-11e9-93de-25def96377cd.png)
   - These pin settings define the mapping between the touch overlay pins XP/XM/YP/YM and the MCU, and the error often means that these mappings are swapped or wrong.
   - For the simple 4-wire resistive touchscreens (`DRV_TOUCH_ADA_SIMPLE`), this can usually be resolved by running the `diag_ard_touch_detect` diagnostic.
-
 
 ## Touch Testing
 - **Sketch**: `examples/arduino/diag_ard_touch_test`
