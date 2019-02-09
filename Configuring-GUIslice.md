@@ -10,6 +10,7 @@ Here is a summary of the recommended steps to get a new display working effectiv
 - For breakout boards, modify the config pinout to match the wiring connections
 - Confirm GUIslice basic graphics diagnostic (ex01_ard_basic) works
 - For TouchScreen displays, Run GUIslice diagnostic touch tests. Update the pin / calibration settings in your config as indicated by the diagnostic sketch
+- Customize the config for optional features or adjustments
 - Run other GUIslice examples
 - Optionally, use the GUIslice Builder to create a GUI
 
