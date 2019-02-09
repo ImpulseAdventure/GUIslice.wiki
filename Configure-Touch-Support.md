@@ -20,8 +20,6 @@ Note that some of the above diagnostic sketches are specific to certain touch di
 
 For resistive displays that require touchscreen calibration, the TFT Diagnostic provides the values that can be copied into your config file for accurate touchscreen operation. Note that most example configurations include default calibration parameters, but these defaults will not provide accurate touch handling for all displays.
 
-**NOTE**: The diagnostic sketches are currently in a [test branch](https://github.com/ImpulseAdventure/GUIslice/pull/105) and will be integrated into the main library code shortly.
-
 # Configuring various touch handlers:
 - Please select the appropriate guide based on the type of touch controller. The `DRV_TOUCH_*` setting will be found in SECTION 1 of your config file.
 - **`DRV_TOUCH_FT6206`**: [FT6206 Capacitive Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-FT6206)
