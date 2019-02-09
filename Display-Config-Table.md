@@ -3,8 +3,8 @@
 # GUIslice TFT/OLED Display Configuration Table
 
 The following tables provide a list of common displays along with some additional information useful in configuring GUIslice:
-- **Example Config**: This is the most important detail as it provides the filename of the sample configuration that is intended to work with the display. These example configs are located in the [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory. Ultimately, we will instruct GUIslice to include this specific config by modifying the `GUIslice_config.h` file.
-- **Arduino Libs**: For Arduino devices, this column provides a list of supporting display / touch libraries that need to be installed in the Arduino IDE as the GUIslice Example Config will expect to load these.
+- **Example Config**: This column provides the filename for the sample configuration that is intended to work with the display. These example configs can be found in the [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory. Ultimately, we will instruct GUIslice to use this specific configuration by modifying the `GUIslice_config.h` file to `#include` it.
+- **Arduino Libs**: For Arduino devices, this column provides a list of supporting display / touch libraries that need to be installed in the Arduino IDE Library Manager as the GUIslice Example Configs will expect to load these.
 
 ## Arduino & Compatible Display Configurations
 The following displays are intended to support both Arduino and Arduino IDE-compatible devices (such as ESP8266, ESP-32, Cortex-M, STM32, etc.).
