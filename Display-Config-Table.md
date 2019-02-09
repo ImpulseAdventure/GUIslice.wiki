@@ -13,21 +13,21 @@ With shields, the wiring between the microcontroller and the display is hardcode
 
 The file name in the **GUIslice Config** column indicates which included config file should be selected (by uncommenting the line) in the `src/GUIslice_config.h` file.
 
-|  **Manufacturer** | **Model** | **GUIslice Config** | **Resolution** | **Arduino Libs** |
-| --- | --- | --- | --- | --- |
-|  Adafruit | [2.8“ TFT Touch Shield for Arduino](https://www.adafruit.com/product/376 "2.8“ TFT Touch Shield for Arduino") | *ard-adagfx-tftlcd-simple* | 240x320 | TFTLCD-Library<br/>Adafruit_TouchScreen |
-|  Adafruit | [2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651 "2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen") | ard-adagfx-ili9341-stmpe610 | 240x320 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |
-|  Adafruit | [2.8“ TFT Touch Shield for Arduino w/Capacitive Touch](https://www.adafruit.com/product/1947 "2.8“ TFT Touch Shield for Arduino w/Capacitive Touch") | ard-adagfx-ili9341-ft6206 | 240x320 | Adafruit_ILI9341<br/>Adafruit_FT6206_Library |
-|  Adafruit | [Adafruit 1.8“ Color TFT Shield w/microSD and Joystick - v 2](https://www.adafruit.com/product/802 "Adafruit 1.8“ Color TFT Shield w/microSD and Joystick - v 2") | ard-adagfx-shld-tft18v2 | 128x160 | Adafruit-ST7735-Library |
-|  Adafruit | [TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers](https://www.adafruit.com/product/3315 "TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers") | misc-adagfx-shld-featherwing24 | 240x320 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |
-|  Adafruit | [Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers](https://www.adafruit.com/product/3651 "Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers") | misc-adagfx-shld-featherwing35 | 320x480 | Adafruit_HX8357_Library<br/>Adafruit_STMPE610 |
-|  Adafruit | [Adafruit Mini Color TFT with Joystick FeatherWing](https://www.adafruit.com/product/3321 "Adafruit Mini Color TFT with Joystick FeatherWing") | ard-adagfx-st7735-notouch | 160x80 | Adafruit-ST7735-Library |
-|  Waveshare | [2.8inch Touch LCD Shield for Arduino](https://www.waveshare.com/2.8inch-tft-touch-shield.htm "2.8inch Touch LCD Shield for Arduino") | ard-adagfx-hx8347-xpt2046 | 240x320 | HX8347D_kbv<br/>XPT2046_Touchscreen |
-|  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-adagfx-mcufriend-notouch | 240x320 | MCUFRIEND_kbv |
-|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-simple | 240x320 | MCUFRIEND_kbv<br/>Adafruit_TouchScreen |
-|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | 240x320 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen |
-|  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | 240x320 | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* |
-|  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | ttgo-adagfx-ili9341-notouch | 240x320 | Adafruit_ILI9341 |
+|  **Manufacturer** | **Model** | **GUIslice Config** | **Resolution** | **Arduino Libs** | **Notes** |
+| --- | --- | --- | --- | --- | --- |
+|  Adafruit | [2.8“ TFT Touch Shield for Arduino](https://www.adafruit.com/product/376 "2.8“ TFT Touch Shield for Arduino") | *ard-adagfx-tftlcd-simple* | 240x320 | TFTLCD-Library<br/>Adafruit_TouchScreen | Not yet supported |
+|  Adafruit | [2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651 "2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen") | ard-adagfx-ili9341-stmpe610 | 240x320 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
+|  Adafruit | [2.8“ TFT Touch Shield for Arduino w/Capacitive Touch](https://www.adafruit.com/product/1947 "2.8“ TFT Touch Shield for Arduino w/Capacitive Touch") | ard-adagfx-ili9341-ft6206 | 240x320 | Adafruit_ILI9341<br/>Adafruit_FT6206_Library |  |
+|  Adafruit | [Adafruit 1.8“ Color TFT Shield w/microSD and Joystick - v 2](https://www.adafruit.com/product/802 "Adafruit 1.8“ Color TFT Shield w/microSD and Joystick - v 2") | ard-adagfx-shld-tft18v2 | 128x160 | Adafruit-ST7735-Library |  |
+|  Adafruit | [TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers](https://www.adafruit.com/product/3315 "TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers") | misc-adagfx-shld-featherwing24 | 240x320 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
+|  Adafruit | [Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers](https://www.adafruit.com/product/3651 "Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers") | misc-adagfx-shld-featherwing35 | 320x480 | Adafruit_HX8357_Library<br/>Adafruit_STMPE610 |  |
+|  Adafruit | [Adafruit Mini Color TFT with Joystick FeatherWing](https://www.adafruit.com/product/3321 "Adafruit Mini Color TFT with Joystick FeatherWing") | ard-adagfx-st7735-notouch | 160x80 | Adafruit-ST7735-Library |  |
+|  Waveshare | [2.8inch Touch LCD Shield for Arduino](https://www.waveshare.com/2.8inch-tft-touch-shield.htm "2.8inch Touch LCD Shield for Arduino") | ard-adagfx-hx8347-xpt2046 | 240x320 | HX8347D_kbv<br/>XPT2046_Touchscreen |  |
+|  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-adagfx-mcufriend-notouch | 240x320 | MCUFRIEND_kbv | Shield with no touch |
+|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-simple | 240x320 | MCUFRIEND_kbv<br/>Adafruit_TouchScreen | Shield with 4-wire touch |
+|  mcufriend | MCUFRIEND 2.4“ TFT Touch shield (UNO/MEGA) | ard-adagfx-mcufriend-xpt2046 | 240x320 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen | Shield with XPT2046 touch |
+|  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | 240x320 | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* | Not yet tested |
+|  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | ttgo-adagfx-ili9341-notouch | 240x320 | Adafruit_ILI9341 |  |
 
 ### Breakout Boards
 
