@@ -8,12 +8,12 @@ The first step is to determine what display & touch hardware you are using with 
 ### Using a Shield?
 By far the easiest type of devices are **shields** (sometimes called **hats**), which are displays that connect directly to the MCU/processor board. The advantage is that no additional wiring is needed, making them should be plug-and-play!
 
-If you are using a shield, please identify the corresponding **Example Config** file in the [Common Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice/#table-of-common-displays) table below.
+If you are using a shield, please identify the corresponding **Example Config** file in the [GUIslice Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table).
 
 ### Using a Breakout Board?
 While Shields are very convenient, a more common display type is the **breakout board**. This is simply a display module with headers that you must manually connect/wire to your MCU/processor board. Some additional configuration is required for breakout boards as we need to instruct GUIslice what pins were used when wiring to your display.
 
-If you are using a breakout board, please identify the corresponding **Example Config** file from the closest match in the [Common Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice/#table-of-common-displays) below.
+If you are using a breakout board, please identify the corresponding **Example Config** file from the closest match in the [GUIslice Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table).
 
 ## Table of Common Displays
 
