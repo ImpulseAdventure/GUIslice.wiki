@@ -37,7 +37,7 @@ NOTE 2019/02/09: A number of shield configurations will be updated over the next
 
 ### Breakout Boards
 
-With breakout boards, the wiring between the microcontroller and the display is up to the user. Therefore, the PIN_* settings in the configuration must be changed to match your setup.
+With breakout boards, the wiring between the microcontroller and the display is up to the user. Therefore, the pin settings in the configuration file’s SECTIONs 2 & 4A must be changed to match your setup.
 
 |  **Manufacturer** | **Model** | **Example Config** | **Arduino Libs** | **Notes** |
 | --- | --- | --- | --- | --- |
