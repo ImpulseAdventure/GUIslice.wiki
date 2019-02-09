@@ -64,9 +64,13 @@ For example, if you are intending to use an ILI9341-based display, then open the
 - For more details, please refer to the Adafruit display library documentation (eg. [Connecting Adafruit 2.8" Touch Shield](https://learn.adafruit.com/adafruit-2-8-tft-touch-shield-v2/connecting))
 - For any other devices, please locate the corresponding Adafruit display driver library and run its corresponding graphicstest sketch
 
+## MCUFRIEND users
 If your display has been marked with "mcufriend" then please download and install David Prentice's [MCUfriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library. After installing the library, please run the following example instead of the Adafruit examples:
+- File → Examples → MCUFRIEND_kbv → diagnose_TFT_support
+  - Confirm that the example successfully compiles and runs, and reporting no errors on the serial monitor
 - File → Examples → MCUFRIEND_kbv → graphicstest_kbv
-- Confirm that the example successfully compiles and runs, showing a series of display patterns
+  - Confirm that the example successfully compiles and runs, showing a series of display patterns
+- If either of the above sketches report errors, then please followup with the [MCUfriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library for support. GUIslice will not work correctly unless these examples are working!
 
 # Default Configuration
 The GUIslice library supports a large number of microcontrollers and displays. The default library configuration in Arduino mode supports the **Arduino UNO** / **ATmega2560** with an **ILI9341** display and **STMPE610** resistive touch controllers, for example: **[Adafruit 2.8" TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651)**.
