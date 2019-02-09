@@ -2,9 +2,11 @@
 
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, a number of settings may need to be customized to match your hardware and desired feature set.
 
-## Identify your Display!
+## Identify your Display
+The first step is to determine what display & touch hardware you are using with GUIslice.
+
 ### Using a Shield?
-The first step is to determine what display & touch hardware you are using with GUIslice. By far the easiest type of devices are **shields** (sometimes called **hats**), which are displays that connect directly to the MCU/processor board. The advantage is that no additional wiring is needed, making them should be plug-and-play!
+By far the easiest type of devices are **shields** (sometimes called **hats**), which are displays that connect directly to the MCU/processor board. The advantage is that no additional wiring is needed, making them should be plug-and-play!
 
 If you are using a shield, please identify the corresponding **Example Config** file in the [Common Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice/_edit#table-of-common-displays) table below.
 
