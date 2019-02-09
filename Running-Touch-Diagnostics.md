@@ -20,6 +20,7 @@ This page details the steps involved in running the diagnostic touch tests
   - Copy the `ADATOUCH_PIN_*` output from the Serial Monitor into SECTION 4A of your config. Save the config.
   - To rerun the diagnostic after updating the config, it is best to close all Arduino IDE windows and then re-open (as sometimes the Arduino IDE caches library settings).
   - Re-upload the diagnostic sketch and run it. This time, it should report that the configuration matches.
+- At this point, you can usually proceed to perform the Touch Calibration
 
 ## Touch Calibration
 - **Sketch**: `examples/arduino/diag_ard_touch_calib`
