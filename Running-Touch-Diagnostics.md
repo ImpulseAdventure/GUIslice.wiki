@@ -9,6 +9,9 @@ This page details the steps involved in running the diagnostic touch tests
 - **Purpose**: Detects pin configuration for simple 4-wire resistive touch displays.
 - **Output**: Settings used in the `ADATOUCH_PIN_*` configuration values.
 
+### Compatibility
+NOTE: This pin detection utility does not support ARM or ESP32 / ESP8266 devices.
+
 ### Operation
 - Ensure the Arduino IDE's Serial Monitor window is open.
 - Upon running this sketch, the current pin connections between the MCU and the touch overlay are detected. These will be reported via the Serial Monitor.
