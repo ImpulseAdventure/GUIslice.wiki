@@ -15,7 +15,7 @@ The file name in the **GUIslice Config** column indicates which included config 
 
 NOTE: A direct link to the spreadsheet may be provided later.
 
-|  **Manufacturer** | **Model** | **GUIslice Config** | **Arduino Libs** | **Notes** |
+|  **Manufacturer** | **Model** | **Example Config** | **Arduino Libs** | **Notes** |
 | --- | --- | --- | --- | --- |
 |  Adafruit | [2.8“ TFT Touch Shield for Arduino](https://www.adafruit.com/product/376 "2.8“ TFT Touch Shield for Arduino") | *ard-adagfx-tftlcd-simple* | TFTLCD-Library<br/>Adafruit_TouchScreen | Not yet supported |
 |  Adafruit | [2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651 "2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen") | ard-adagfx-ili9341-stmpe610 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
@@ -35,7 +35,7 @@ NOTE: A direct link to the spreadsheet may be provided later.
 
 With breakout boards, the wiring between the microcontroller and the display is up to the user. Therefore, the PIN_* settings in the configuration must be changed to match your setup.
 
-|  **Manufacturer** | **Model** | **GUIslice Config** | **Resolution** | **Arduino Libs** |
+|  **Manufacturer** | **Model** | **Example Config** | **Resolution** | **Arduino Libs** |
 | --- | --- | --- | --- | --- |
 |  Adafruit | [2.8“ TFT LCD with Touchscreen Breakout Board w/MicroSD Socket - ILI9341](https://www.adafruit.com/product/1770 "2.8“ TFT LCD with Touchscreen Breakout Board w/MicroSD Socket - ILI9341") | ili9341-simple | 240x320 | Adafruit_ILI9341<br/>Adafruit_TouchScreen |
 |  Adafruit | [2.8“ TFT LCD with Cap Touch Breakout Board w/MicroSD Socket](https://www.adafruit.com/product/2090 "2.8“ TFT LCD with Cap Touch Breakout Board w/MicroSD Socket") | ili9341-ft6206 | 240x320 | Adafruit_ILI9341<br/>Adafruit_FT6206_Library |
@@ -66,7 +66,7 @@ With breakout boards, the wiring between the microcontroller and the display is 
 
 ## Raspberry Pi Display Configurations
 
-|  **Manufacturer** | **Model** | **GUIslice Config** | **Resolution** |
+|  **Manufacturer** | **Model** | **Example Config** | **Resolution** |
 | --- | --- | --- | --- |
 |  Adafruit | [PiTFT 2.8“ TFT 320x240 + Capacitive Touchscreen for Raspberry Pi ](https://www.adafruit.com/product/1983 "PiTFT 2.8“ TFT 320x240 + Capacitive Touchscreen for Raspberry Pi ") | [rpi-sdl1-default-tslib](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/rpi-sdl1-default-tslib.h) | 240x320 |
 |  Adafruit | [Adafruit PiTFT Plus 320x240 2.8“ TFT + Capacitive Touchscreen](https://www.adafruit.com/product/2423 "Adafruit PiTFT Plus 320x240 2.8“ TFT + Capacitive Touchscreen") | [rpi-sdl1-default-tslib](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/rpi-sdl1-default-tslib.h) | 240x320 |
