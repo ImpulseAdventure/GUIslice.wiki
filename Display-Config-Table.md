@@ -15,7 +15,7 @@ With shields, the wiring between the microcontroller and the display is hardcode
 
 The file name in the **Example Config** column indicates which included config file should be selected (by uncommenting the line) in the `src/GUIslice_config.h` file.
 
-NOTE: A direct link to the spreadsheet may be provided later.
+NOTE 2019/02/09: A number of shield configurations will be updated over the next few days. A direct link to the spreadsheet may be provided later.
 
 |  **Manufacturer** | **Model** | **Example Config** | **Arduino Libs** | **Notes** |
 | --- | --- | --- | --- | --- |
