@@ -11,7 +11,7 @@ The following displays are intended to support both Arduino and Arduino IDE-comp
 
 With shields, the wiring between the microcontroller and the display is hardcoded. Therefore, no additional PIN configurations should be necessary. Please note that many of these GUIslice Example Configurations have not been tested against each shield yet, so some updates are expected to be made in the future. Any user feedback for these would be greatly appreciated.
 
-The file name in the **GUIslice Config** column indicates which included config file should be selected (by uncommenting the line) in the `src/GUIslice_config.h` file.
+The file name in the **Example Config** column indicates which included config file should be selected (by uncommenting the line) in the `src/GUIslice_config.h` file.
 
 NOTE: A direct link to the spreadsheet may be provided later.
 
