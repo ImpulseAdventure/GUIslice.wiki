@@ -19,13 +19,14 @@ If using TFT_eSPI, the GUIslice configuration should enable the following displa
 
 Display modules may also incorporate a resistive or capacitive touch capability. These modules will generally have a separate *Touch Driver*, which may be marked on the product info. In some cases, a display with a resistive overlay will provide an analog 4-wire interface without a controller. In these cases, the `simple` touch driver (`DRV_TOUCH_ADA_SIMPLE`) should be selected. If no touch support is provided / desired, the `notouch` driver (`DRV_TOUCH_NONE`) should be selected.
 
+Note that the **Adafruit_TouchScreen** library does not support ESP8266 or ESP32, so the simple 4-wire resistive touchscreen mode (`DRV_TOUCH_ADA_SIMPLE`) is not recommended.
+
 At this time, the following example configs are provided:
 
 |CPU|Display Driver|Touch Driver|Example Config|Notes|
 |---|---|---|---|---|
 |ESP8266 / ESP32|TFT_eSPI|None|[`esp-tftespi-default-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-notouch.h)||
 |ESP8266 / ESP32|TFT_eSPI|**STMPE610** (res)|[`esp-tftespi-default-stmpe610.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-stmpe610.h)||
-|ESP8266 / ESP32|TFT_eSPI|**4-wire** (res)|[`esp-tftespi-default-simple.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-simple.h)||
 |ESP8266 / ESP32|TFT_eSPI|**XPT2046** (res)|[`esp-tftespi-default-xpt2046.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-xpt2046.h)||
 |ESP8266 / ESP32|TFT_eSPI|**FT6206** (cap)|[`esp-tftespi-default-ft6206.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-tftespi-default-ft6206.h)||
 
