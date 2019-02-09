@@ -3,17 +3,19 @@
 There a number of settings that must be configured in order for GUIslice to access your display hardware. While reasonable defaults have been provided, a number of settings may need to be customized to match your hardware and desired feature set.
 
 ## Identify your Display
-The first step is to determine what display & touch hardware you are using with GUIslice.
+The first step is to determine what display & touch hardware you are using.
 
 ### Using a Shield?
-By far the easiest type of devices are **shields** (sometimes called **hats**), which are displays that connect directly to the MCU/processor board. The advantage is that no additional wiring is needed, making them should be plug-and-play!
+By far the easiest type of devices are **shields** (also called hats), which are display modules that connect directly to the MCU/processor board. The advantage is that no additional wiring is needed, making them almost plug-and-play!
 
 If you are using a shield, please identify the corresponding **Example Config** file in the [GUIslice Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table).
 
 ### Using a Breakout Board?
-While Shields are very convenient, a more common display type is the **breakout board**. This is simply a display module with headers that you must manually connect/wire to your MCU/processor board. Some additional configuration is required for breakout boards as we need to instruct GUIslice what pins were used when wiring to your display.
+While Shields are very convenient, a more common display type is the **breakout board**. This is simply a display module with headers that you must manually connect/wire to your MCU/processor board. Some additional configuration is required for breakout boards since we need to instruct GUIslice what pins were used when wiring to your display.
 
-If you are using a breakout board, please identify the corresponding **Example Config** file from the closest match in the [GUIslice Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table).
+If you are using a breakout board, please identify the corresponding **Example Config** file in the [GUIslice Display table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table) that looks like the closest match.
+
+For the breakout board example config files, some sample wiring connections have been provided. Users will likely need to update the physical wiring to match the config or update the config wiring to match the hardware.
 
 ## Table of Common Displays
 
