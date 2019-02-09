@@ -67,7 +67,7 @@ For example, if you are intending to use an ILI9341-based display, then open the
 ## MCUFRIEND users
 If your display has been marked with "mcufriend" then please download and install David Prentice's [MCUfriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library. After installing the library, please run the following example instead of the Adafruit examples:
 - File → Examples → MCUFRIEND_kbv → diagnose_TFT_support
-  - Confirm that the example successfully compiles and runs, and reporting no errors on the serial monitor
+  - Confirm that the example successfully compiles and runs, and reporting no errors on the serial monitor. The display should probably show a colored screen with a message like `ID=0x9341`.
 - File → Examples → MCUFRIEND_kbv → graphicstest_kbv
   - Confirm that the example successfully compiles and runs, showing a series of display patterns
 - If either of the above sketches report errors, then please followup with the [MCUfriend_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) library for support. GUIslice will not work correctly unless these examples are working!
