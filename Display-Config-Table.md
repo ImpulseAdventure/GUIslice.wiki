@@ -20,7 +20,7 @@ NOTE: A direct link to the spreadsheet may be provided later.
 |  **Manufacturer** | **Model** | **Example Config** | **Arduino Libs** | **Notes** |
 | --- | --- | --- | --- | --- |
 |  Adafruit | [2.8“ TFT Touch Shield for Arduino](https://www.adafruit.com/product/376 "2.8“ TFT Touch Shield for Arduino") | *ard-adagfx-tftlcd-simple* | TFTLCD-Library<br/>Adafruit_TouchScreen | Not yet supported |
-|  Adafruit | [2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651 "2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen") | ard-adagfx-ili9341-stmpe610 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
+|  Adafruit | [2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen](https://www.adafruit.com/product/1651 "2.8“ TFT Touch Shield for Arduino with Resistive Touch Screen") | ard-shld-adafruit_28_res | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
 |  Adafruit | [2.8“ TFT Touch Shield for Arduino w/Capacitive Touch](https://www.adafruit.com/product/1947 "2.8“ TFT Touch Shield for Arduino w/Capacitive Touch") | ard-adagfx-ili9341-ft6206 | Adafruit_ILI9341<br/>Adafruit_FT6206_Library |  |
 |  Adafruit | [Adafruit 1.8“ Color TFT Shield w/microSD and Joystick - v 2](https://www.adafruit.com/product/802 "Adafruit 1.8“ Color TFT Shield w/microSD and Joystick - v 2") | ard-adagfx-shld-tft18v2 | Adafruit-ST7735-Library |  |
 |  Adafruit | [TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers](https://www.adafruit.com/product/3315 "TFT FeatherWing - 2.4“ 320x240 Touchscreen For All Feathers") | misc-adagfx-shld-featherwing24 | Adafruit_ILI9341<br/>Adafruit_STMPE610 |  |
