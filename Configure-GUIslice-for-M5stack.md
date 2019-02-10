@@ -50,8 +50,8 @@ Since the M5stack library already takes care of the physical configuration, ther
 ## Start with Example Configuration
 Look in the GUIslice [`/configs`](https://github.com/ImpulseAdventure/GUIslice/tree/master/configs) directory for an example device + display + touch combination that matches your setup. In general, the example configs use the following naming convention:
 - `<CPU>-<display_driver>-<display_controller>-<touch_controller>.h`
-- For M5stack devices, they will generally be of the form:
-- `m5-m5-default-<touch_controller>.h`
+- For the integrated M5stack device, the following shield config is used:
+- `esp-shld-m5stack.h`
 
 If a matching configuration exists, uncomment the corresponding line in the `GUIslice_config.h` file. Alternately, a user config file can be linked in by adding an uncommented line with its filename in the `GUIslice_config.h` file. Note that only one configuration line should be uncommented.
 
