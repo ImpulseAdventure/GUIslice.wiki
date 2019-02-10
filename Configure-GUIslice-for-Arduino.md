@@ -136,7 +136,6 @@ If the above display test works properly, then it is time to enable the touch dr
 ## Step 6A: Ensure Touch is Configured properly
 A number of configuration steps are often required to ensure that the touch presses respond as expected.
 - Please follow the detailed steps [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support).
-  - Specific to the TFT_eSPI library, there is an integrated XPT2046 driver, with specific guidance for [Configuring Touch for XPT2046 (TFT_eSPI)](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-XPT2046-(TFT_eSPI))
 
 ## Step 6B: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
