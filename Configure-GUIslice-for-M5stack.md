@@ -83,12 +83,6 @@ If the above display test works properly, then it is time to test the button han
 - Upload and confirm that the physical push-buttons respond to presses and navigate through the display.
 - ![snap04_c](https://user-images.githubusercontent.com/8510097/48299081-d5de6680-e47c-11e8-8b12-bb374eff735a.png)
 
-# Step 7: Run other GUIslice Examples
-If the display and touch appear to be working correctly, experiment by loading up the other examples provided with GUIslice. For the M5stack, these can be loaded from the Arduino IDE under:
-- File → Examples → GUIslice → arduino → ex01_ard_* (*normal memory examples*)
-
-In the repository, the above examples are located in the `/examples/` directory.
-
 ## Note Regarding Touch on M5stack
 The majority of GUIslice examples were written for a touch-enabled display. As the M5stack does not include a touchscreen, most of the examples will display a GUI but not respond to the push-button presses. Example `ex23` above demonstrates how the addition of a few lines of code can add GUI navigation by push-button to any of the other examples.
 
@@ -103,6 +97,12 @@ In most cases, updating an example to support push-button control can be done by
   gslc_InputMapAdd(&m_gui, GSLC_INPUT_PIN_ASSERT, GSLC_PIN_BTN_B, GSLC_ACTION_SELECT, 0);
   gslc_InputMapAdd(&m_gui, GSLC_INPUT_PIN_ASSERT, GSLC_PIN_BTN_C, GSLC_ACTION_FOCUS_NEXT, 0);
 ```
+
+# Step 7: Run other GUIslice Examples
+If the display and touch appear to be working correctly, experiment by loading up the other examples provided with GUIslice. For the M5stack, these can be loaded from the Arduino IDE under:
+- File → Examples → GUIslice → arduino → ex01_ard_* (*normal memory examples*)
+
+In the repository, the above examples are located in the `/examples/` directory.
 
 # Step 8: Customize GUIslice Configuration
 
