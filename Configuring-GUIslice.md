@@ -51,3 +51,15 @@ For touch displays, please refer to:
 
 For detailed information regarding the various configuration options within the confile file:
 - [Config Mode Details](https://github.com/ImpulseAdventure/GUIslice/wiki/Config-Mode-Details)
+
+## Important Note for Arduino Users ##
+- The baseline Arduino (**ATmega328P**) devices have very limited SRAM memory (2KB SRAM, 32KB FLASH).
+  Therefore, it is important that GUI elements are stored in FLASH whenever possible. A set of
+  examples that demonstrate this method are located in [`/examples/arduino_min`](https://github.com/ImpulseAdventure/GUIslice/tree/master/examples/arduino_min).
+  The examples in [`/examples/arduino`](https://github.com/ImpulseAdventure/GUIslice/tree/master/examples/arduino) don't use the FLASH optimizations and are less likely
+  to run on these limited devices.
+- Other Arduino variants and devices such as **ATmega2560** (8KB SRAM, 256KB FLASH), **ESP8266**, **Node-MCU**,
+  **Feather M0**, etc. tend to work much better as there is far more SRAM and FLASH available.
+- By default, `DEBUG_ERR` is enabled on many devices to provide error messages via the Serial Monitor
+  interface. However, if further reduction of FLASH memory is necessary, disable DEBUG_ERR
+  in the `GUIslice_config_*.h`.
