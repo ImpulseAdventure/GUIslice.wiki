@@ -32,3 +32,7 @@ For resistive displays that require touchscreen calibration, the TFT Diagnostic 
 - [Importing calibration settings](https://github.com/ImpulseAdventure/GUIslice/wiki/Touch-Calibration-Import)
 - [Running the Touch diagnostics](https://github.com/ImpulseAdventure/GUIslice/wiki/Running-Touch-Diagnostics)
 
+# Debugging Touch Issues
+- In order to assist in diagnosing touch issues, the `diag_ard_touch_test` diagnostic is the first place to start. It will demonstrate how the touch presses line up to the display along with additional details.
+- For more detailed debug, it is possible to enable (uncomment) `DBG_TOUCH` in SECTION 10 of your configuration file. This will provide extensive touch detect event reporting to the serial monitor and also mark touch presses on the screen with yellow boxes.
+- Additional debugging recommendations will be provided later.
