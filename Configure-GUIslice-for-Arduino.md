@@ -133,19 +133,19 @@ Run the sketch with Sketch → Upload
 
 If the above display test works properly, then it is time to enable the touch driver and test again (if a touch device is used).
 
-Please refer to the [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support) for details.
+## Step 6A: Ensure Touch is Configured properly
+A number of configuration steps are often required to ensure that the touch presses respond as expected.
+- Please follow the detailed steps [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support).
+  - Specific to the TFT_eSPI library, there is an integrated XPT2046 driver, with specific guidance for [Configuring Touch for XPT2046 (TFT_eSPI)](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-Touch-for-XPT2046-(TFT_eSPI))
 
-## Step 6A: Run Touch Example
+## Step 6B: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
 - File → Examples → GUIslice → arduino → ex02_ard_btn_txt
 - Upload and confirm that a button responds to touch presses OK. Note that after releasing a touch on the button that the sketch is expected to "quit" and stop responding. Resetting the device will start the test again.
 - ![snap02_c](https://user-images.githubusercontent.com/8510097/48299100-19d16b80-e47d-11e8-8315-e40fc2344aa5.png)
 
-## Step 6B: Troubleshooting Touch Operation
-If the touch presses don't appear to line up as expected, it may be necessary to adjust the touch-to-display mapping setting.
-- In most cases this can be done by changing the `GSLC_TOUCH_ROTATE` setting to a value 0,1,2 or 3. These settings will adjust the flip and swapping of touch axes versus the display orientation.
-- To further help debug any touch handling, you can enable the `DBG_TOUCH` feature which will display yellow markers corresponding to where the display is detecting touch presses (according to the above mapping settings).
-- Also, note that resistive displays may require calibration to be performed in order to ensure the touch presses line up as expected.
+## Step 6C: Troubleshooting Touch Operation
+If the touch presses don't appear to line up as expected, it may be necessary to adjust the touch-to-display mapping setting. Please refer to the [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support) page for details.
 
 # Step 7: Run other GUIslice Examples
 If the display and touch appear to be working correctly, experiment by loading up the other examples provided with GUIslice. For arduino devices, these can be loaded from the Arduino IDE under:
