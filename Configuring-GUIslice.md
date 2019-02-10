@@ -34,6 +34,9 @@ For the breakout board example config files, some sample wiring connections have
 This page lists out a number of display shields and breakout boards, along with the corresponding Example Config file for GUIslice:
 - [GUIslice TFT/OLED Display Table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table)
 
+## Device Compatibility
+A summary of the compatibility between various MCUs and the available graphics library modes: [Device Compatibility](https://github.com/ImpulseAdventure/GUIslice/wiki/Device-Compatibility)
+
 ## Configuration Guides
 
 Now that we have identified the appropriate display & touch controller, we are ready to configure GUIslice to use it.
