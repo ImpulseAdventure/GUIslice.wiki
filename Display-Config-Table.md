@@ -27,13 +27,12 @@ NOTE 2019/02/09: A number of shield configurations will be updated over the next
 |  Adafruit | [Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers](https://www.adafruit.com/product/3651 "Adafruit TFT FeatherWing - 3.5“ 480x320 Touchscreen for Feathers") | misc-adagfx-shld-featherwing35 | Adafruit_HX8357_Library<br/>Adafruit_STMPE610 |  |
 |  Adafruit | [Adafruit Mini Color TFT with Joystick FeatherWing](https://www.adafruit.com/product/3321 "Adafruit Mini Color TFT with Joystick FeatherWing") | ard-adagfx-st7735-notouch | Adafruit-ST7735-Library |  |
 |  Waveshare | [2.8inch Touch LCD Shield for Arduino](https://www.waveshare.com/2.8inch-tft-touch-shield.htm "2.8inch Touch LCD Shield for Arduino") | ard-shld-waveshare_28_touch | HX8347D_kbv<br/>XPT2046_Touchscreen |  |
-|  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-shld-mcufriend | MCUFRIEND_kbv | Shield with no touch |
-|  mcufriend | MCUFRIEND 2.4“ TFT 4-wire Touch shield (UNO/MEGA) | ard-shld-mcufriend_4wire | MCUFRIEND_kbv<br/>Adafruit_TouchScreen | Shield with 4-wire touch |
-|  mcufriend | MCUFRIEND 2.4“ TFT XPT2046 Touch shield (UNO/MEGA) | ard-shld-mcufriend_xpt2046 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen | Shield with XPT2046 touch |
+|  mcufriend | MCUFRIEND 2.4“ TFT shield (UNO/MEGA) | ard-shld-mcufriend | MCUFRIEND_kbv |  |
+|  mcufriend | MCUFRIEND 2.4“ TFT 4-wire Touch shield (UNO/MEGA) | ard-shld-mcufriend_4wire | MCUFRIEND_kbv<br/>Adafruit_TouchScreen |  |
+|  mcufriend | MCUFRIEND 2.4“ TFT XPT2046 Touch shield (UNO/MEGA) | ard-shld-mcufriend_xpt2046 | MCUFRIEND_kbv<br/>XPT2046_Touchscreen |  |
 |  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* | Not yet tested |
-|  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | m5-m5-default-notouch | M5stack |  |
-|  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | m5-m5-default-btn3 | M5stack | With support for 3 btns |
-|  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | ttgo-adagfx-ili9341-notouch | Adafruit_ILI9341 |  |
+|  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | esp-shld-m5stack | M5stack | Support 3 buttons |
+|  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | esp-shld-ttgo_btc_ticker | Adafruit_ILI9341 |  |
 
 ### Breakout Boards
 
