@@ -9,14 +9,13 @@ For M5stack, GUIslice is typically built within the **Arduino IDE**.
 # Step 1: Select display and touch driver for your display
 For M5stack, the display is fixed, and so we will be configuring GUIslice to enable the following display driver: `DRV_DISP_M5STACK`.
 
-While the M5stack's integrated display doesn't support touch, the device does include 3 built-in push buttons. GUIslice can support GUI element navigation with these buttons by enabling the following touch driver: `DRV_TOUCH_M5STACK`. Note: If no touch support is required, a `DRV_TOUCH_NONE` setting can be used instead.
+While the M5stack's integrated display doesn't support touch, the device does include 3 built-in push buttons. GUIslice can support GUI element navigation with these buttons by enabling the following touch driver: `DRV_TOUCH_M5STACK` (automatically enabled in the sample config: `esp-shld-m5stack`).
 
 At this time, the following example configs are provided:
 
 |CPU|Display Driver|Touch Driver|Example Config|Notes|
 |---|---|---|---|---|
-|M5stack|M5stack|None|[`m5-m5-default-notouch.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/m5-m5-default-notouch.h)||
-|M5stack|M5stack|3-button|[`m5-m5-default-btn3.h`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/m5-m5-default-btn3.h)||
+|M5stack|M5stack|3-button|[`esp-shld-m5stack`](https://github.com/ImpulseAdventure/GUIslice/blob/master/configs/esp-shld-m5stack.h)||
 
 # Step 2: Confirm display works with standalone driver examples
 Before attempting to run GUIslice, it is essential that the standalone graphics example included in the M5stack library runs correctly. If the M5stack example code doesn't work, GUIslice will not work, so please don't skip this step!
