@@ -77,7 +77,9 @@ Run the sketch with Sketch → Upload
 
 If the above display test works properly, then it is time to test the button handling.
 
-## Run Touch Example
+NOTE: The M5stack does not support a touchscreen, so the following guidance is specific to the integrated button handling instead.
+
+## Run Button Input Driver Example
 - In the Arduino IDE, open up the **ex23_m5_input_btn** example:
 - File → Examples → GUIslice → arduino → ex23_m5_input_btn
 - Upload and confirm that the physical push-buttons respond to presses and navigate through the display.
