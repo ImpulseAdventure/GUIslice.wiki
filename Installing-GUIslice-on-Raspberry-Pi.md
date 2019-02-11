@@ -22,7 +22,30 @@
 - Download the GUIslice library
   - Clone the repository: `git clone https://github.com/ImpulseAdventure/GUIslice`
 - Modify the GUIslice config file (`GUIslice_config.h`) in the /src folder
-  - See the section [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) for details
+  - See the section [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) for details (*** NOTE: this guide is currently being rewritten, see below)
+
+### QuickStart Guide
+While the RPI config guide is being rewritten, here are some basic steps to get started:
+- First, ensure SDL1.2 and tslib are installed (see above)
+- We need to select the RPi display configuration. For the moment, let's assume we want the RPi running **SDL1.2** using **tslib** for touch handling:
+  - Edit `/src/GUIslice_config.h` and uncomment the following line in the **Raspberry Pi / LINUX** section:
+  - `#include "../configs/rpi-sdl1-default-tslib.h"`
+- Now, let's test the display:
+```sh
+cd examples/linux
+make test_sdl1
+sudo ./test_sdl1
+```
+  - If all works well, this should produce a color gradient on the display and then automatically exit after 2 seconds
+- Now, let's build the first GUIslice example: (this will default to SDL1.2 and tslib -- see the Compiling GUIslice section to see alternate build options)
+```sh
+make ex01_lnx_basic
+sudo ./ex01_lnx_basic
+```
+  - If all works well, this should produce a grey background, white-framed black box that automatically exits after 2 seconds.
+- Now we are ready to test touch support: build and run `ex02_lnx_btn_txt`.
+  - If all works well, you will see a similar screen but with a blue button. Pressing the blue button should highlight it and then exit the program.
+- Finally, we can run many of the other GUIslice examples: eg. ex07_ard_slider
 
 ## Compiling GUIslice
 GUIslice comes with a Makefile that can be used directly with the make command. However, it is also possible to auto-generate a Makefile via `cmake`. The following summarizes the two approaches.
