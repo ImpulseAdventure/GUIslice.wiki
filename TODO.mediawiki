@@ -16,11 +16,6 @@ Please file bug reports in the GitHub issues at: https://github.com/ImpulseAdven
 * Enhance compound element (tsXSelNum) usage of common event passing system
 
 == Arduino Operation ==
-* Debugging output to Serial
-** Currently, the code calls <code>debug_print()</code> at various points when error conditions are encountered. The default is to output to <code>stderr</code> (suitable for LINUX/Raspberry Pi operation). However, in the context of Arduino, <code>Serial</code> is the desirable target.
-** Unfortunately, the *.c files (such as <code>GUIslice.c</code>) won't have the context to access the global Serial object.
-** As a proof of concept, I have implemented a method that configures a debug function in the GUI and then Arduino sketches would include a small DebugPrintCb() function and register it in the GUI via <code>gslc_SetDebugFunc(&m_gui,DebugPrintCb);</code>.
-** We also have to be very careful not to consume too much RAM when we enable debugging (<code>#define DEBUG_ERR 1</code>) as most debug calls will result in text strings allocated space in RAM.
 * Support 16b BMP load from SD in DrawBmp24FromSD() for Arduino
 ** Current code only supports 24-bit BMP file loading from SD card as it is straightforward to perform the color conversion.
 ** I would like to provide a 16-bit version so that we can be more efficient with SD card access and improve speed
@@ -28,6 +23,5 @@ Please file bug reports in the GitHub issues at: https://github.com/ImpulseAdven
 ** Current code must perform some translation for each pixel. It would be more efficient if the user could provide a raw TFT image format (eg. RGB_565).
 
 
-
 == LINUX Operation ==
-* Keypress handler
+* ...
