@@ -17,6 +17,8 @@ NOTE: This pin detection utility does not support ARM or ESP32 / ESP8266 devices
 - Upon running this sketch, the current pin connections between the MCU and the touch overlay are detected. These will be reported via the Serial Monitor.
 - ![image](https://user-images.githubusercontent.com/8510097/52513557-6fbec800-2bc0-11e9-8b84-3ffddd372a40.png)
 - A message will indicate whether the current config matches recommendations.
+- IF `ERROR - Touchscreen is probably broken`:
+  - The detection utility was not able to find a set of pins that behave like a resistive overlay. Therefore, it is possible that the touch overlay is broken or it has been connected to other pins outside of the detection set.
 - IF `OK - No need to update config`:
   - No changes are required to SECTION 4A of your config file
 - IF `MISMATCH - Please update config`:
