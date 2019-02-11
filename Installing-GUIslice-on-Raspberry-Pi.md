@@ -39,7 +39,7 @@ sudo ./test_sdl1
 ```
 
   - ![snap_sdl1_c](https://user-images.githubusercontent.com/8510097/48299259-9402ef80-e47f-11e8-8948-7f3da01fafeb.png)
-  - If all works well, this should produce a color gradient on the display and then automatically exit after 2 seconds
+  - If all works well, this should produce a color gradient on the display and then automatically exit after 2 seconds. Note that this test is using a simple example of SDL drawing without using the GUIslice library. If this example doesn't work, then GUIslice won't work, so it is important that we first ensure the basic SDL graphics library is operational.
 - Now, let's build the first GUIslice example: (this will default to SDL1.2 and tslib -- see the Compiling GUIslice section to see alternate build options)
 ```sh
 make ex01_lnx_basic
