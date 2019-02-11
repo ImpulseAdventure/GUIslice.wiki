@@ -33,6 +33,7 @@ NOTE 2019/02/09: A number of shield configurations will be updated over the next
 |  Seeedstudio | [2.8“ TFT Touch Shield v2.0](http://wiki.seeedstudio.com/2.8inch_TFT_Touch_Shield_v2.0/ "2.8“ TFT Touch Shield v2.0") | ard-adagfx-ili9341-simple | *Adafruit_ILI9341<br/>Adafruit_TouchScreen* | Not yet tested |
 |  M5stack | [M5stack (ESP32)](https://m5stack.com/ "M5stack (ESP32)") | esp-shld-m5stack | M5stack | Support 3 buttons |
 |  TTGO | [TTGO T4 BTC Ticker (ESP32)](https://www.aliexpress.com/item/TTGO-New-BTC-Ticker-ESP32-for-Arduino-Source-Bitcoin-Price-Ticker-Program-4-MB-SPI-Flash/32854502767.html?spm=a2g0s.12269583.0.0.6c0f370adgnbVy "TTGO T4 BTC Ticker (ESP32)") | esp-shld-ttgo_btc_ticker | Adafruit_ILI9341 |  |
+|  Generic | [3.5“ TFT LCD Shield](https://www.ebay.ca/itm/3-5-TFT-LCD-Color-Screen-480x320-for-Arduino-MEGA-2560-Module-Touch-Pen/183445563987 "3.5“ TFT LCD Shield") | ard-shld-generic1_35_touch | MCUFRIEND_kbv<br/>Adafruit_TouchScreen |  |
 
 ### Breakout Boards
 
