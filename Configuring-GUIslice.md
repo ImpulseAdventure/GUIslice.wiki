@@ -4,15 +4,15 @@ There a number of settings that must be configured in order for GUIslice to acce
 
 Here is a summary of the recommended steps to get a new display working effectively with GUIslice:
 - Identify the display and the appropriate graphics & touch drivers for it.
-- Confirm the stand-alone  graphics and touch library tests work (ie. Adafruit graphicstest) without GUIslice
-- Select a GUIslice Example Config suitable for your display
-- Update GUIslice_config.h to include this Example Config
+- Confirm the stand-alone  graphics and touch library tests work (ie. *Adafruit graphicstest*) without GUIslice
+- Select a GUIslice *Example Config* suitable for your display
+- Update `GUIslice_config.h` to include this *Example Config*
 - For breakout boards, modify the config pinout to match the wiring connections
-- Confirm GUIslice basic graphics diagnostic (ex01_ard_basic) works
-- For TouchScreen displays, Run GUIslice diagnostic touch tests. Update the pin / calibration settings in your config as indicated by the diagnostic sketch
+- Confirm GUIslice basic graphics diagnostic (`ex01_ard_basic`) works
+- For touchscreen displays, run GUIslice diagnostic touch tests. Update the pin / calibration settings in your config as indicated by the diagnostic sketch
 - Customize the config for optional features or adjustments
 - Run other GUIslice examples
-- Optionally, use the GUIslice Builder to create a GUI
+- Optionally, use the *GUIslice Builder* to create a GUI
 
 ## Identify your Display
 The first step is to determine what display & touch hardware you are using.
