@@ -21,8 +21,8 @@
 ## Installing GUIslice
 - Download the GUIslice library
   - Clone the repository: `git clone https://github.com/ImpulseAdventure/GUIslice`
-- Modify the GUIslice config file (`GUIslice_config.h`) in the /src folder
-  - See the section [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) for details (*** NOTE: this guide is currently being rewritten, please check back soon)
+- Modify the GUIslice config file (`GUIslice_config.h`) in the /src folder to select your device setup
+  - Please refer to [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) for details
 
 
 ## Compiling GUIslice
