@@ -1,3 +1,5 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
+
 # Configuring GUIslice for Raspberry Pi & LINUX
 
 The following are the basic steps necessary to configure GUIslice to run on a RPi or LINUX environment.
