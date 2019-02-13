@@ -13,7 +13,7 @@
 The XPT2046 provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
 
 - For TFT_eSPI users
-  - The TFT_eSPI library includes an integrated XPT2046 touch controller, but in the selected mode, we are going to use the XPT2046_TouchScreen library for the XPT2046 instead. Therefore, we need to ensure that we disable the TFT_eSPI's integrated touch controller. This is done by ensuring that the `#define TOUCH_CS` line in the TFT_eSPI's `User_Setup` config file has been commented out.
+  - The TFT_eSPI library includes an integrated XPT2046 touch controller, but in this selected mode (`DRV_TOUCH_XPT2046_*`), we are going to use the **XPT2046_TouchScreen** library for the XPT2046 instead. Therefore, we need to ensure that we disable the TFT_eSPI's integrated touch controller. This is done by ensuring that the `#define TOUCH_CS` line in the TFT_eSPI's `User_Setup` config file has been commented out.
 
 ### Connection from MCU to Touchscreen
 With the XPT2046 touch driver, connectivity is provided via the SPI interface.
