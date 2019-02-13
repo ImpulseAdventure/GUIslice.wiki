@@ -1,14 +1,16 @@
 [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) > [Touch](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support) >
 
-# Configuring TFT_eSPI
-- When the TFT_eSPI's integrated XPT2046 touch controller is selected by GUIslice configuration (`DRV_TOUCH_TFT_ESPI`), then it is important that the TFT_eSPI library's configuration has been set correctly.
-- The TFT_eSPI library's User_Setup configuration file is responsible for defining the chip-select for an XPT2046 touch controller chip. The corresponding line in the config file is: `#define TOUCH_CS`. Please ensure this line is not commented out, and assign it to a pin that matches your wiring.
 
 # Configuring TFT_eSPI XPT2046 Resistive Touch Handler
 - Touch mode selected by: `DRV_TOUCH_TFT_ESPI`
 - Library used: `TFT_eSPI` from **[Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)**
 
 The TFT_eSPI's XPT2046 library provides filtering and easy access to the raw touch readings. The software then is responsible for performing a remapping between the raw analog read values and the corresponding display coordinates.
+
+### Configuring TFT_eSPI
+- When the TFT_eSPI's integrated XPT2046 touch controller is selected by GUIslice configuration (`DRV_TOUCH_TFT_ESPI`), then it is important that the TFT_eSPI library's configuration has been set correctly.
+- The TFT_eSPI library's User_Setup configuration file is responsible for defining the chip-select for an XPT2046 touch controller chip. The corresponding line in the config file is: `#define TOUCH_CS`. Please ensure this line is not commented out, and assign it to a pin that matches your wiring.
+
 
 ### Connection from MCU to Touchscreen
 With the XPT2046 touch driver, connectivity is provided via the SPI interface.
