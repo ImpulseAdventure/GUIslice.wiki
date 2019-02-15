@@ -118,7 +118,7 @@ To support a balance between ease of use and memory conservation, there are a co
   - It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
   - Even though the buffer is a string constant (literal), it consumes RAM because Arduino startup code copies the constant value from Flash into SRAM
 ```c++
-  static const char mstr1[= "Count:";
+  static const char mstr1[8]= "Count:";
   pElemRef = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},mstr1,strlen(mstr1),E_FONT_TXT);
 ```
