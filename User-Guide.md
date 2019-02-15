@@ -118,7 +118,7 @@ To support a balance between ease of use and memory conservation, there are a co
   - It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
   - Even though the buffer is a string constant (literal), it consumes RAM because Arduino startup code copies the constant value from Flash into SRAM
 ```c++
-  static const char mstr1[8]= "Count:";
+  static const char mstr1[8] = "Count:";
   pElemRef = gslc_ElemCreateTxt(&m_gui,GSLC_ID_AUTO,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},mstr1,strlen(mstr1),E_FONT_TXT);
 ```
@@ -132,7 +132,7 @@ To support a balance between ease of use and memory conservation, there are a co
   - The buffer is sized large enough to accommodate the longest string set during runtime.
   - Given the read-write capability of the string, it is naturally stored in SRAM
 ```c++
-  static char mstr1[8](]) = ""; // Placeholder for counter value
+  static char mstr1[8] = ""; // Placeholder for counter value
   pElemRef = gslc_ElemCreateTxt(&m_gui,E_ELEM_COUNTER,E_PG_MAIN,
     (gslc_tsRect){20,60,50,10},mstr1,8,E_FONT_TXT);
 ```
@@ -141,16 +141,13 @@ To support a balance between ease of use and memory conservation, there are a co
   - Typical mode for Arduino
   - This mode uses the least SRAM and is best suited for Arduino implementations
   - No memory is required inside each element structure other that buffer pointer
-  - The user code provides the string buffers to the <code>gslc_ElemCreate*()</code> call. 
+  - The ElemCreate*_P() calls are macros that take care of allocating a memory buffer in PROGMEM automatically.
   - Config: <code>#define GSLC_LOCAL_STR 0</code>
-  - It is up to user code whether an array of fixed-length strings or independent variable-length strings are used.
-  - The string constant/literal is not allocated space in SRAM (or copied into SRAM at startup) because the <code>PROGMEM</code> flag has been set
-  - Note that an additional call <code>gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG)</code> is made to indicate that the text string buffer (<code>mstr1</code>) is actually located in <code>PROGMEM</code> rather than SRAM.
+  - The string constant/literal is not allocated space in SRAM (or copied into SRAM at startup) because the <code>PROGMEM</code> flag has been set internally
 ```c++
-  static const char mstr1[PROGMEM = "Quit";
-  pElemRef = gslc_ElemCreateBtnTxt(&m_gui,E_ELEM_BTN_QUIT,E_PG_MAIN,
-    (gslc_tsRect){120,100,80,40},(char*)&mstr1,strlen_P(mstr1),E_FONT_BTN,&CbBtnQuit);
-  gslc_ElemSetTxtMem(pElem,GSLC_TXT_MEM_PROG);
+  gslc_ElemCreateBtnTxt_P(&m_gui,E_ELEM_BTN_EXTRA,E_PG_MAIN,170,140,50,20,"Extra",&m_asFont[0],
+    GSLC_COL_WHITE,GSLC_COL_BLUE_DK2,GSLC_COL_BLUE_DK4,GSLC_COL_BLUE_DK2,GSLC_COL_BLUE_DK1,
+    GSLC_ALIGN_MID_MID,true,true,&CbBtnCommon,NULL);
 ```
 
 ## Using Foreign Characters / Fonts 
