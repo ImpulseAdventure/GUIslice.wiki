@@ -1,4 +1,4 @@
-Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder)
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Builder](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder) >
 
 # Installing GUIslice Builder on Windows #
 Only three steps are required to get the Builder running for the first time:
