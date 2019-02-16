@@ -30,6 +30,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 # Installation #
 - [Installing GUIslice Builder for Windows](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-Windows)
 - [Installing GUIslice Builder for LINUX](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX)
+- [Installing GUIslice Builder for Mac OS/X](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-OSX)
 
 # Getting Started with the Builder #
 - [GUIslice Builder Walkthrough](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Walkthrough)
