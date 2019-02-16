@@ -16,6 +16,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
   - Mac OS/X
   - LINUX
 - Generation of **Arduino** & **Raspberry Pi** / **LINUX** targets
+- Ability to import UI elements from sketches
 - Arduino builds can target the `arduino_min` optimization, which minimizes SRAM utilization, placing most UI elements in FLASH
 - Automatic generation of all major #defines, enumerations and initialization boilerplate code
 - Automatic creation of basic button callback functions
