@@ -1,4 +1,4 @@
-Return to [GUIslice Repository](https://github.com/ImpulseAdventure/GUIslice) - [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
+[GUIslice Repository](https://github.com/ImpulseAdventure/GUIslice): [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
 
 # Introduction to GUIslice Builder #
 The GUIslice Builder is a standalone desktop application that is designed to help generate layouts for GUIslice.
@@ -13,7 +13,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - Round-trip edits, meaning that Builder-generated code is then edited by the user to add application code and then the GUI elements can be further edited within the Builder
 - Cross-platform desktop application (based on Java) targeting:
   - Windows
-  - Mac OS (not tested yet)
+  - Mac OS/X
   - LINUX
 - Generation of **Arduino** & **Raspberry Pi** / **LINUX** targets
 - Arduino builds can target the `arduino_min` optimization, which minimizes SRAM utilization, placing most UI elements in FLASH
