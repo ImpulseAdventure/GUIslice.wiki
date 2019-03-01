@@ -1,6 +1,6 @@
 # Including Extended Element Types
 
-The most recent versions of GUIslice have provided a set of extended element types in the `/src/elem` directory.
+The most recent versions of GUIslice have provided a set of extended element types in the [`/src/elem`](https://github.com/ImpulseAdventure/GUIslice/tree/WIP120-Extended/src/elem) directory.
 - Each element type is kept in its own file to make it easier to add new types
 
 ## Migrating code with GUIslice_ex
