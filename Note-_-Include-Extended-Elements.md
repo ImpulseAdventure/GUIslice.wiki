@@ -15,7 +15,7 @@ Previous user code:
 #include "GUIslice_drv.h"
 ```
 
-Remove `GUIslice_ex` and include any extended element types:
+Remove the `GUIslice_ex` include line and instead include any extended element types used:
 After update:
 ```c++
 #include "GUIslice.h"
