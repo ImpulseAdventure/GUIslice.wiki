@@ -26,3 +26,5 @@ After update:
 #include "elem/XSlider.h"
 ...
 ```
+
+For a complete list of the available extended element types, please see: [`src/elem`](https://github.com/ImpulseAdventure/GUIslice/tree/WIP120-Extended/src/elem)
