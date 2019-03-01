@@ -22,7 +22,7 @@ After update:
 #include "GUIslice_drv.h"
 
 // Include any extended elements
-#include "extra/XGauge.h"
-#include "extra/XSlider.h"
+#include "elem/XGauge.h"
+#include "elem/XSlider.h"
 ...
 ```
