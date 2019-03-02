@@ -1,7 +1,7 @@
 [GUIslice Repository](https://github.com/ImpulseAdventure/GUIslice): [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
 
 # Introduction to GUIslice Builder #
-The GUIslice Builder is a standalone desktop application that is designed to help generate layouts for GUIslice.
+The GUIslice Builder is a standalone desktop application that is designed to help generate layouts for [GUIslice](https://github.com/ImpulseAdventure/GUIslice).
 
 The cross-platform utility includes a graphical editor that enables drag & drop placement of UI elements. Once a GUI has been laid out, the Builder can then generate the functional GUIslice skeleton framework code, for both Arduino and LINUX targets.
 
