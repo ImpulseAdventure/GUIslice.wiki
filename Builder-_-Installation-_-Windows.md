@@ -13,7 +13,7 @@ NOTE: The following instructions are intended for **GUIslice Builder 0.10.4-beta
 ## Downloading GUIslice Builder Executable ##
 GUIslice Builder binary location:
 - In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win64-X.Y.Z.zip`
-  - Look for the latest version number (eg. 0.11.0-rc3)
+  - Look for the highest version number
 - Unzip this archive and then follow the steps below
   - When you unzip the archive, you will find a Windows Installer executable: `builder-win64-X.Y.Z.exe`
 
