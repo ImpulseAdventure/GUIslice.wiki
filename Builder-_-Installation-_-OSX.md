@@ -6,6 +6,7 @@
 
 The following are the basic steps involved in installing and launching the Builder:
 - Download `builder-osx-x.y.z.zip` attached to the [latest release](https://github.com/ImpulseAdventure/GUIslice/releases). You will find this file in the release notes under the section "Assets".
+  - Look for the highest version number
 - Unzip the package
 - Move the `GUIsliceBuilder` folder into your `/Applications` folder
 
