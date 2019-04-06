@@ -3,7 +3,7 @@
 **Applicable displays**:
 - OPEN-SMART 2.2 TFT (176x220) : [product link](https://www.aliexpress.com/store/product/2-2-inch-TFT-LCD-Display-module-Touch-Screen-Shield-onboard-temperature-sensor-Pen-for-Arduino/1199788_32797193578.html?spm=2114.12010615.8148356.2.1770610cz0QTy6)
 
-GUIslice will generally use the [prenticedavid/MCUFRIEND_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) display library to drive the OPEN-SMART displays.
+[GUIslice](https://github.com/ImpulseAdventure/GUIslice) will generally use the [prenticedavid/MCUFRIEND_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) display library to drive the OPEN-SMART displays.
 
 By default, the MCUFRIEND_kbv library may not enable support for every display (to reduce memory footprint), so a small modification to the MCUFRIEND_kbv library is necessary to enable support.
 
