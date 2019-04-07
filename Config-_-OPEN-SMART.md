@@ -1,7 +1,7 @@
 ## Modifications for OPEN-SMART Configuration
 
 **Applicable displays**:
-- OPEN-SMART 2.2 TFT (176x220) : [product link](https://www.aliexpress.com/store/product/2-2-inch-TFT-LCD-Display-module-Touch-Screen-Shield-onboard-temperature-sensor-Pen-for-Arduino/1199788_32797193578.html?spm=2114.12010615.8148356.2.1770610cz0QTy6)
+- OPEN-SMART 2.2 TFT (176x220) with RM68130 controller : [product link](https://www.aliexpress.com/store/product/2-2-inch-TFT-LCD-Display-module-Touch-Screen-Shield-onboard-temperature-sensor-Pen-for-Arduino/1199788_32797193578.html?spm=2114.12010615.8148356.2.1770610cz0QTy6)
 
 [GUIslice](https://github.com/ImpulseAdventure/GUIslice) will generally use the [prenticedavid/MCUFRIEND_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv) display library to drive the OPEN-SMART displays.
 
