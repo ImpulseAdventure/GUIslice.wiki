@@ -9,13 +9,13 @@ By default, the MCUFRIEND_kbv library may not enable support for every display (
 
 ### File Modifications Required
 Close down your Arduino IDE (if it is already open). Locate the MCUFRIEND_kbv folder within your Arduino libraries folder, then make the following edits:
-- `MCUFRIEND_kbv\utility\mcufriend_special.h`
+- File: **MCUFRIEND_kbv\utility\mcufriend_special.h**
   - Uncomment the following line:
   - `#define USE_OPENSMART_SHIELD_PINOUT`
-- `MCUFRIEND_kbv\utility\mcufriend_shield.h`
+- File: **MCUFRIEND_kbv\utility\mcufriend_shield.h**
   - Uncomment the following line:
   - `#define USE_SPECIAL`
-- `MCUFRIEND_kbv\MCUFRIEND_kbv.cpp`
+- File: **MCUFRIEND_kbv\MCUFRIEND_kbv.cpp**
   - Uncomment the following line:
   - `#define SUPPORT_9225`
 
