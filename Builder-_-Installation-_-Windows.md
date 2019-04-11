@@ -12,10 +12,10 @@ NOTE: The following instructions are intended for **GUIslice Builder 0.10.4-beta
 
 ## Downloading GUIslice Builder Executable ##
 GUIslice Builder binary location:
-- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win64-X.Y.Z.zip`
+- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win-X.Y.Z.zip`
   - Look for the highest version number
 - Unzip this archive and then follow the steps below
-  - When you unzip the archive, you will find a Windows Installer executable: `builder-win64-X.Y.Z.exe`
+  - When you unzip the archive, you will find a Windows Installer executable: `builder-win-X.Y.Z.exe`
 
 ## Ensuring Java is Available ##
 The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (runtime).
@@ -40,7 +40,7 @@ You then need to run the downloaded file:
 
 ## Launching GUIslice Builder Installer ##
 Now we are ready to continue with the Builder installer executable.
-- Double-click on the Builder installer executable that was unzipped earlier (`builder-win64-X-Y-Z.exe`).
+- Double-click on the Builder installer executable that was unzipped earlier (`builder-win-X-Y-Z.exe`).
 - Windows will usually present the typical security warning dialog box to confirm you wish to install. Click Run.
   - ![image](https://user-images.githubusercontent.com/8510097/50730115-52e33080-10fa-11e9-896c-3d62b06de874.png)
 - Windows will then show the typical yellow "User Account Control" dialog box, confirming you wish to install. Click Yes.
