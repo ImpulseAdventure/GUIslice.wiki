@@ -63,6 +63,6 @@ For detailed information regarding the various configuration options within the 
   to run on these limited devices.
 - Other Arduino variants and devices such as **ATmega2560** (8KB SRAM, 256KB FLASH), **ESP8266**, **Node-MCU**,
   **Feather M0**, etc. tend to work much better as there is far more SRAM and FLASH available.
-- By default, `DEBUG_ERR` is enabled on many devices to provide error messages via the Serial Monitor
-  interface. However, if further reduction of FLASH memory is necessary, disable DEBUG_ERR
-  in the `GUIslice_config_*.h`.
+- By default, `DEBUG_ERR` is enabled on many devices to provide extensive error messages via the Serial Monitor
+  interface. However, if further reduction of FLASH memory is necessary, disable debug messaging by changing the
+  DEBUG_ERR setting in Section 5 of the GUIslice example config: `#define DEBUG_ERR 0`
