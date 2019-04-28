@@ -12,7 +12,7 @@ If you see these messages, then you will need to update your ILI9341_t3 library.
 
 ## Updating ILI9341_t3
 In order to get the latest version, perform the following steps:
-- Download the ZIP file from https://github.com/PaulStoffregen/ILI9341_t3/archive/master.zip
+- Download the ZIP file from https://github.com/PaulStoffregen/ILI9341_t3/archive/master.zip and click Save
 - Do not use the Arduino IDE "Add ZIP library" feature, instead we are going to manually install it into your Arduino libraries folder
 - Uncompress the ZIP file (ILI9341_t3-master.zip)
 - Rename the uncompressed folder from ILI9341_t3-master to ILI9341_t3
