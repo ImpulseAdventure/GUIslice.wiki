@@ -31,3 +31,15 @@ There are a couple differences in how the t3 library works versus other display 
 - t3 fonts have a different include file name than the Adafruit-GFX extra fonts.
 
 Additional clarifying detail will be added to the above soon.
+
+## General Notes for Teensy 3
+- As the Teensy 3 starts executing code very quickly, it is usually necessary to add in a delay after `Serial.begin()` in order to see any debug messages. 2 seconds is often sufficient. For example:
+```c++
+void setup()
+{
+  // Initialize debug output
+  Serial.begin(9600);
+  gslc_InitDebug(&DebugOut);
+  delay(2000);
+  ...
+```
