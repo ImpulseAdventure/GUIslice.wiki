@@ -27,8 +27,12 @@ There are a couple differences in how the t3 library works versus other display 
 - Must not include Adafruit-GFX in t3 sketches.
   - Adafruit-GFX should not be included because the t3 library already includes much of this code.
   - If the GFX library is included, then an error will be shown indicating that the GFX Button class has already been defined.
-- t3 Fonts require a FontSetMode() call with parameter GSLC_FONTREF_MODE_1
-- t3 fonts have a different include file name than the Adafruit-GFX extra fonts.
+- t3 Fonts require a FontSetMode() call with parameter GSLC_FONTREF_MODE_1, ie.:
+  - `gslc_FontSetMode(&m_gui,E_FONT_ARIAL14,GSLC_FONTREF_MODE_1);`
+- t3 fonts have a different include file name than the Adafruit-GFX extra fonts. Instead of:
+  - `#include "Fonts/FreeMono9pt7b.h"`
+  - The ILI9341_t3 has font files like:
+  - `#include <font_Arial.h>`
 
 Additional clarifying detail will be added to the above soon.
 
