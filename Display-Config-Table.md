@@ -50,9 +50,16 @@ With breakout boards, the wiring between the microcontroller and the display is 
 |  Adafruit | [2.2“ 18-bit color TFT LCD display with microSD card breakout](https://www.adafruit.com/product/1480 "2.2“ 18-bit color TFT LCD display with microSD card breakout") | ili9341-notouch | Adafruit_ILI9341 |  |
 |  Adafruit | [Adafruit 1.44“ Color TFT LCD Display with MicroSD Card breakout - ST7735R](https://www.adafruit.com/product/2088 "Adafruit 1.44“ Color TFT LCD Display with MicroSD Card breakout - ST7735R") | st7735-notouch | Adafruit-ST7735-Library |  |
 |  Adafruit | [Adafruit 0.96“ 160x80 Color TFT Display w/ MicroSD Card Breakout - ST7735](https://www.adafruit.com/product/3533 "Adafruit 0.96“ 160x80 Color TFT Display w/ MicroSD Card Breakout - ST7735") | st7735-notouch | Adafruit-ST7735-Library |  |
-|  Adafruit | [Adafruit 1.54“ 240x240 Wide Angle TFT LCD Display with MicroSD - ST7789](https://www.adafruit.com/product/3787 "Adafruit 1.54“ 240x240 Wide Angle TFT LCD Display with MicroSD - ST7789") | *st7789-notouch* | Adafruit-ST7735-Library | |
+|  Adafruit | [Adafruit 1.54“ 240x240 Wide Angle TFT LCD Display with MicroSD - ST7789](https://www.adafruit.com/product/3787 "Adafruit 1.54“ 240x240 Wide Angle TFT LCD Display with MicroSD - ST7789") | *st7789-notouch* | Adafruit-ST7735-Library |  |
 |  Adafruit | [2.2“ 18-bit color TFT LCD display with microSD card breakout - HX8340BN](https://www.adafruit.com/product/797 "2.2“ 18-bit color TFT LCD display with microSD card breakout - HX8340BN") | *hx8340-notouch* | Adafruit-HX8340B | Not yet supported |
 |  Adafruit | [2.8“ 18-bit color TFT LCD with touchscreen breakout board - ILI9325](https://www.adafruit.com/product/335 "2.8“ 18-bit color TFT LCD with touchscreen breakout board - ILI9325") | *tftlcd-simple* | TFTLCD-Library<br/>Adafruit_TouchScreen | Not yet supported |
+|   |  |  |  |  |
+|  EastRising | LCD 3.5" 320x480 TFT Display Module | esp-tftespi-default-xpt2046 | TFT_eSPI XPT2046_Touchscreen |  |
+|   |  |  |  |  |
+|  PJRC | Color 320x240 TFT Touchscreen, ILI9341 Controller Chip | teensy-adagfx-ili9341-xpt2046 | Adafruit_ILI9341<br/>PaulStoffregen/XPT2046 | Teensy 3.2 |
+|  PJRC | Color 320x240 TFT Touchscreen, ILI9341 Controller Chip | teensy-adagfx-ili9341-xpt2046-audio | Adafruit_ILI9341<br/>PaulStoffregen/XPT2046 | Teensy 3.2 + Audio board |
+|  PJRC | Color 320x240 TFT Touchscreen, ILI9341 Controller Chip | teensy-adagfx-ili9341_t3-xpt2046 | PaulStoffregen/ILI9341_t3<br/>PaulStoffregen/XPT2046 | Teensy 3.2 |
+|  PJRC | Color 320x240 TFT Touchscreen, ILI9341 Controller Chip | teensy-adagfx-ili9341_t3-xpt2046-audio | PaulStoffregen/ILI9341_t3<br/>PaulStoffregen/XPT2046 | Teensy 3.2 + Audio board |
 |   |  |  |  |  |
 |  Adafruit | [Monochrome 0.96“ 128x64 OLED graphic display](https://www.adafruit.com/product/326 "Monochrome 0.96“ 128x64 OLED graphic display") | ssd1306-notouch | Adafruit_SSD1306 |  |
 |  Adafruit | [Monochrome 1.3“ 128x64 OLED graphic display](https://www.adafruit.com/product/938 "Monochrome 1.3“ 128x64 OLED graphic display") | ssd1306-notouch | Adafruit_SSD1306 |  |
