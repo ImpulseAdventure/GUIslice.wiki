@@ -1,6 +1,10 @@
-# ILI9341_t3 library for Teensy
+# ILI9341 library for Teensy
 
-## Installing ILI9341_t3
+Paul Stoffregen has recommended a [2.8" ILI9341 TFT](https://www.pjrc.com/store/display_ili9341_touch.html) to work well with the Teensy. There are two display driver libraries suggested for this TFT:
+- Adafruit_ILI9341: Supports Teensy LC, 3.2, 3.5, 3.6, etc.
+- ILI9341_t3: Supports Teensy 3.2, 3.5, 3.6, etc.
+
+## Using ILI9341_t3
 
 If one wishes to use the Teensy-optimized version of the ILI9341 display driver, the [PaulStoffregen/ILI9341_t3](https://github.com/PaulStoffregen/ILI9341_t3) library is a great choice. GUIslice can use this display driver, but it requires a recent version for certain APIs that were recently added.
 
@@ -12,7 +16,7 @@ error: 'class ILI9341_t3' has no member named 'measureTextHeight'
 ```
 If you see these messages, then you will need to update your ILI9341_t3 library.
 
-### Updating ILI9341_t3
+### Installing latest ILI9341_t3
 In order to get the latest version, perform the following steps:
 - Download the ZIP file from https://github.com/PaulStoffregen/ILI9341_t3/archive/master.zip
 - Do not use the Arduino IDE "Add ZIP library" feature, instead we are going to manually install it into your Arduino libraries folder
@@ -22,7 +26,7 @@ In order to get the latest version, perform the following steps:
 - Copy the new ILI9341_t3 folder into your Arduino/libraries folder
 - Close and reopen the Arduino IDE
 
-## Special Notes for ILI9341_t3
+### Special Notes for ILI9341_t3
 There are a couple differences in how the t3 library works versus other display libraries. In particular:
 - Must not include Adafruit-GFX in t3 sketches.
   - Adafruit-GFX should not be included because the t3 library already includes much of this code.
