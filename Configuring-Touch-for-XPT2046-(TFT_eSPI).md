@@ -22,8 +22,9 @@ To configure the hardware SPI interface:
 
 ### Calibration
 The TFT_eSPI XPT2046 uses calibration settings that are specific to your display, defined in the following configuration parameters:
-- `TFT_ESPI_TOUCH_CALIB`: Calibration parameter output by TFT_eSPI's calibration utility
-- In order to determine these values, please run TFT_eSPI's [Touch_calibrate](https://github.com/Bodmer/TFT_eSPI/blob/master/examples/Generic/Touch_calibrate/Touch_calibrate.ino) sketch and copy the 5 numbers reported as the “calibration code” into `TFT_ESPI_TOUCH_CALIB`.
+- `TFT_ESPI_TOUCH_CALIB`: Calibration parameter output by TFT_eSPI's calibration utility, found in your GUIslice config file section 4B.
+- In order to determine these values, please run TFT_eSPI's [Touch_calibrate](https://github.com/Bodmer/TFT_eSPI/blob/master/examples/Generic/Touch_calibrate/Touch_calibrate.ino) sketch and copy the 5 numbers reported as the “calibration code” into `TFT_ESPI_TOUCH_CALIB`. For example:
+- `#define TFT_ESPI_TOUCH_CALIB { 321,3498,280,3593,3 }`
 
 ### Testing your display
 Run `examples/arduino/diag_ard_touch_test` to assess whether the touch handling is operating correctly.
