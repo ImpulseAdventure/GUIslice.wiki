@@ -54,6 +54,12 @@ sudo apt-get update
 sudo apt install openjdk-8-jre
 ```
 
+As we will need to find the exact path to the Java JRE, it may be possible to use the following command:
+- `sudo update-alternatives --config`
+- The above might report: `There is only one alternative in link group java (providing /usr/bin/java): /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java`
+- In this example, the full path would be `/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java`
+- An alternate approach that may work for some users is to run `readlink -f $(which java)`
+
 ## GUIsliceBuilder Setup
 
 GUIslice Builder binary location:
@@ -63,13 +69,17 @@ GUIslice Builder binary location:
 - Download and untar `builder-linux-X.Y.Z.tar.gz` into your home directory, where `X.Y.Z` represents the latest version number (and optional `-beta#`)
   - Open a terminal
   - `cd $HOME`
+  - Download the `builder-linux-X.Y.Z.tar.gz` using a web browser (see above), or use the equivalent wget command, for example: `wget https://github.com/ImpulseAdventure/GUIslice/releases/download/v#.#.#/builder-linux-X.Y.Z-rc#.tar.gz`
   - `tar xvzf builder-linux-X.Y.Z.tar.gz`
 
-- Then enter the new GUIsliceBuilder folder
+- IMPORTANT NOTE: It is essential that you download the Builder binary package from the release notes and not attempt to install from the latest repository `/builder` directory, as the repository directories may not place all binary files in the necessary locations for the installer to proceed. If you see a warning about `startup.template`, then it is likely that you may be attempting to install from the repository /builder.
+
+- Enter the new GUIsliceBuilder folder
   - `cd GUIsliceBuilder`
 
 - Run the installer and indicate where the Java 8 files are located.
   - `./install.sh`
+  - When the installer runs, it will prompt for the location of Java 8. IMPORTANT NOTE: you must enter the path (identified earlier), but not including the `/bin/java` at the end. For example, if the complete path is: `/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java`, then please enter `/usr/lib/jvm/java-8-openjdk-amd64/jre`
 
 The GUIsliceBuilder should now be on your Desktop.
 
