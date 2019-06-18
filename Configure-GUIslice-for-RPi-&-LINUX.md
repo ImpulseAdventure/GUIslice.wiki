@@ -46,6 +46,6 @@ Now we are ready to test touch support:
 
 ## Step 6: Test other GUIslice features
 
-Finally, we can run many of the other GUIslice examples: eg. `ex07_ard_slider`
+Finally, we can run many of the other GUIslice examples: eg. `ex07_lnx_slider`
 
 ![snap07_c](https://user-images.githubusercontent.com/8510097/48299251-733a9a00-e47f-11e8-87ac-e35be6ba41d1.png)
