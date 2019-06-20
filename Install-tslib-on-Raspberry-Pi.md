@@ -29,7 +29,7 @@ make
 sudo make install	
 ```
 - ![image](https://user-images.githubusercontent.com/8510097/51083177-709c3100-16ca-11e9-9aaa-4035b636e043.png)
-- Now we can proceed by using ev_test:
+- Now we can proceed by using evtest:
 - `sudo evtest /dev/input/touchscreen`
 
 ## Set up local library
