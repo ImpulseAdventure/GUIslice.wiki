@@ -53,6 +53,8 @@ Please refer to the detailed configuration guide for each device family:
 For touch displays, please refer to:
 - [Configuring Touch Support](https://github.com/ImpulseAdventure/GUIslice/wiki/Configure-Touch-Support)
 
+**IMPORTANT NOTE ON UPGRADING**
+- If you are using the Arduino IDE to update your GUIslice library, please note that it **DELETES** all files within the GUIslice library folder. This means that any customizations of the config files will be lost. Therefore, it is essential that you back up your config files before upgrading within the Arduino IDE.
 For detailed information regarding the various configuration options within the confile file:
 - [Config Mode Details](https://github.com/ImpulseAdventure/GUIslice/wiki/Config-Mode-Details)
 
