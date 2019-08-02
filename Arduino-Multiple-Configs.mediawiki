@@ -1,5 +1,12 @@
 
-= Running Arduino example sketches =
+= Arduino IDE =
+GUIslice relies on a series of config flags to selectively compile various drivers and features. This selectivity makes it possible to run on low resource devices. By default, the user config is defined in the library folder itself, along with the core library files. Changing the config options generally means updating the config in the GUIslice library folder, not the user sketch.
+
+The Arduino IDE is deliberately very restrictive when it comes to enabling different compilation configuration options to be loaded. Unfortunately this prevents defining compilation flags in the sketch or just placing a config file in the sketch folder.
+
+However, if a user is running GUIslice on more than one hardware setup, there are a couple solutions as noted below:
+
+
 == Method 1: Global Configuration ==
 * Create GUIslice example sketches
 ** Copy the GUIslice examples from the ''unzipped folder'' (<code>GUIslice-master\arduino\*</code> or <code>GUIslice-master\arduino_min\*</code>) into the ''Arduino sketches folder'' (eg. <code>My Documents\Arduino\</code>)
@@ -28,10 +35,14 @@ The above installation provides the same GUIslice configuration (<code>GUIslice_
      GUIslice_drv.h
      GUIslice_drv_adagfx.cpp
      GUIslice_drv_adagfx.h
-     GUIslice_ex.c
-     GUIslice_ex.h
+     ...
 * Modify the GUIslice config in each of the ''GUIslice example sketch folders'' as required
 
+== Method 3: Combined Configuration ==
+
+Similar to Method 1, the global config file is updated. However, to support different configurations, we can detect the different platforms (eg. ESP vs Arduino) and select a different user config file accordingly.
+
+To do this, we can modify the /src/GUIslice_config.h to use a couple #ifdef commands to selectively load the #include “/configs/my-config-esp.h” or “/configs/my-config-avr.h”.
 
 = Arduino and Memory Consumption =
 The traditional '''Arduino''' (ATmega328P) has very limited (read-write) SRAM available to programs: generally only 2KB!
