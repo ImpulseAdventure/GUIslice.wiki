@@ -1,7 +1,8 @@
-GUIslice relies on a series of config flags to selectively compile various drivers and features. This selectivity makes it possible to run on low resource devices. Development environments such as Arduino IDE or PlatformIO differ in how they support the ability to alter these compilation flags.
+GUIslice relies on a series of config flags to selectively compile various drivers and features. This selectivity makes it possible to run on low resource devices. By default, the user config is defined in the library folder itself, along with the core library files. Changing the config options generally means updating the config in the GUIslice library folder, not the user sketch.
+
+Development environments such as Arduino IDE or PlatformIO differ in how they support the ability to alter these compilation flags.
 
 = Arduino IDE =
-By default, the user config is defined in the library folder itself, along with the core library files. Changing the config options generally means updating the config in the GUIslice library folder, not the user sketch.
 
 The Arduino IDE is deliberately very restrictive when it comes to enabling different compilation configuration options to be loaded. Unfortunately this prevents defining compilation flags in the sketch or just placing a config file in the sketch folder.
 
