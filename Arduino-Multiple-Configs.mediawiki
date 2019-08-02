@@ -47,11 +47,11 @@ To do this, we can modify the /src/GUIslice_config.h to use a couple #ifdef comm
   // ---------------------------------------------------------------------------------------
   // Add your own configs here:
   // ---------------------------------------------------------------------------------------
-#if defined(__AVR__)
-  #include "../configs/my-config-arduino.h"
-#elif defined(ESP8266) || defined(ESP32)
-  #include "../configs/my-config-esp.h"
-#endif
+  #if defined(__AVR__)
+    #include "../configs/my-config-arduino.h"
+  #elif defined(ESP8266) || defined(ESP32)
+    #include "../configs/my-config-esp.h"
+  #endif
 
 = Arduino and Memory Consumption =
 The traditional '''Arduino''' (ATmega328P) has very limited (read-write) SRAM available to programs: generally only 2KB!
