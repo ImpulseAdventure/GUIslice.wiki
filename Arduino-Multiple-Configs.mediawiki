@@ -42,7 +42,7 @@ The above installation provides the same GUIslice configuration (<code>GUIslice_
 
 Similar to Method 1, the global config file is updated. However, to support different configurations, we can detect the different platforms (eg. ESP vs Arduino) and select a different user config file accordingly.
 
-To do this, we can modify the '/src/GUIslice_config.h' to use a couple ''#ifdef'' commands to selectively load the different user config files:
+To do this, we can modify the <code>/src/GUIslice_config.h</code> to use a couple <code>#ifdef</code> commands to selectively load the different user config files:
 
   // ---------------------------------------------------------------------------------------
   // Add your own configs here:
