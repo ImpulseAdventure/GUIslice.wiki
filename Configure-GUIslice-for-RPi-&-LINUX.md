@@ -29,7 +29,8 @@ If all works well, this should produce a color gradient on the display and then 
 ## Step 4: Test basic GUIslice operation
 
 Build the first GUIslice example:
-- This will default to SDL1.2 and tslib -- see the Compiling GUIslice section to see alternate build options
+- This will default to SDL1.2 and tslib
+- To select alternate build options, please see [Compiling under LINUX](https://github.com/ImpulseAdventure/GUIslice/wiki/Compiling-under-LINUX)
 ```sh
 make ex01_lnx_basic
 sudo ./ex01_lnx_basic
