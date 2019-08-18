@@ -64,13 +64,11 @@ GUIslice Builder binary location:
 - In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-linux-X.Y.Z.tar.gz`:
   - Look for the highest version number
 
-- Download and untar `builder-linux-X.Y.Z.tar.gz` into your home directory, where `X.Y.Z` represents the latest version number (and optional `-beta#`)
+- Download and untar `builder-linux-X.Y.Z.tar.gz` into your home directory, where `X.Y.Z` represents the latest version number
   - Open a terminal
   - `cd $HOME`
-  - Download the `builder-linux-X.Y.Z.tar.gz` using a web browser (see above), or use the equivalent wget command, for example: `wget https://github.com/ImpulseAdventure/GUIslice/releases/download/v#.#.#/builder-linux-X.Y.Z-rc#.tar.gz`
+  - Download the `builder-linux-X.Y.Z.tar.gz` using a web browser (see above), or use the equivalent wget command, for example: `wget https://github.com/ImpulseAdventure/GUIslice/releases/download/v#.#.#/builder-linux-X.Y.Z.tar.gz`
   - `tar xvzf builder-linux-X.Y.Z.tar.gz`
-
-- IMPORTANT NOTE: It is essential that you download the Builder binary package from the release notes and not attempt to install from the latest repository `/builder` directory, as the repository directories may not place all binary files in the necessary locations for the installer to proceed. If you see a warning about `startup.template`, then it is likely that you may be attempting to install from the repository /builder.
 
 - Enter the new GUIsliceBuilder folder
   - `cd GUIsliceBuilder`
