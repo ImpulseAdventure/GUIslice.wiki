@@ -57,6 +57,9 @@ For touch displays, please refer to:
 For detailed information regarding the various configuration options within the config file:
 - [Config Mode Details](https://github.com/ImpulseAdventure/GUIslice/wiki/Config-Mode-Details)
 
+If you need to support multiple device configurations in the Arduino environment, refer to the following:
+- [Arduino: Multiple Configurations](https://github.com/ImpulseAdventure/GUIslice/wiki/Arduino-Multiple-Configs)
+
 ## Important Note for Arduino library upgrades
 - If you are using the Arduino IDE to update your GUIslice library, please note that it **DELETES** all files within the GUIslice library folder. This means that any customizations of the config files will be lost.
 - Therefore, it is essential that you back up your config files before upgrading within the Arduino IDE.
