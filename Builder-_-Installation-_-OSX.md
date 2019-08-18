@@ -12,5 +12,6 @@ The following are the basic steps involved in installing and launching the Build
 
 # Launching GUIslice Builder
 - Double-click on the builder jar file to launch
+- Note that the GUIslice Builder JAR file must stay in the folder with the other subfolders in order for it to load properly.
 
 *If any of the above steps seem incorrect, please send me an email!*
