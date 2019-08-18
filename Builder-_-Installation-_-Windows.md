@@ -8,8 +8,6 @@ Only three steps are required to get the Builder running for the first time:
 
 **EMAIL SUPPORT**: During the beta, please feel free to send an email to *guislice@gmail.com* with any comments, questions or suggestions you might have
 
-NOTE: The following instructions are intended for **GUIslice Builder 0.10.4-beta7** and later releases. The installation guide for older versions can be found at: [Builder Installation Windows - archive](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-Windows-_-old)
-
 ## Downloading GUIslice Builder Executable ##
 GUIslice Builder binary location:
 - In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win-X.Y.Z.zip`
