@@ -1,3 +1,5 @@
+[Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) > [Configuring GUIslice](https://github.com/ImpulseAdventure/GUIslice/wiki/Configuring-GUIslice) >
+
 GUIslice relies on a series of config flags to selectively compile various drivers and features. This selectivity makes it possible to run on low resource devices. By default, the user config is defined in the library folder itself, along with the core library files. Changing the config options generally means updating the config in the GUIslice library folder, not the user sketch.
 
 Development environments such as Arduino IDE or PlatformIO differ in how they support the ability to alter these compilation flags.
