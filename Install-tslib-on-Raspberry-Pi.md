@@ -3,8 +3,6 @@
 The PiTFT install script includes a basic installation of the tslib touch library.
 We will start by testing to see if it can communicate with your touch display correctly.
 
-*Please note that this page is in the process of being updated, so please check back in the next couple days.*
-
 ## Basic tslib test
 ```sh
 ls -l /dev/input/touchscreen
