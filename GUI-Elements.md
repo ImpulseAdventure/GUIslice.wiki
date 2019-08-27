@@ -3,6 +3,8 @@
 # GUIslice Elements (Widgets)
 This page provides a brief description of the various GUI elements (widgets) that are available in GUislice.
 
+NOTE: This page is under development. It is intended to provide screenshots of each control, along with the various configuration options (core library and Builder), along with usage recommendations.
+
 ## Text Field
 - If the text field will be updated at runtime, then some storage must be provided to the element (the "External storage" property in the Builder must be set to the maximum string length).
 #### Builder Notes
