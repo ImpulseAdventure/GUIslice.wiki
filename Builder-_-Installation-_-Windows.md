@@ -18,7 +18,7 @@ GUIslice Builder binary location:
 ## Ensuring Java is Available ##
 The GUIslice Builder is written in Java, which generally requires downloading of the Java executable (runtime).
 
-Thankfully, for those with the Arduino IDE already installed, no additional Java installation is required (please refer to Option A below).
+One needs to install either Java JRE or JDK version 8 (or higher). For those with the Arduino IDE 1.8.7 (or later) installed, no additional Java installation is required as the IDE already contains Java 8 JRE (please refer to Option A below).
 
 ### Option A: Use existing Arduino IDE install ###
 The Arduino IDE automatically included a Java8 installation. You will need to ensure that the GUIslice Builder can find this java installation. By default, it might be located at:
@@ -29,8 +29,9 @@ Once you have confirmed this location, note it down as we will use this path in 
 
 ### Option B: Installing Java 8 Runtime ###
 
-To install the Java 8 runtime, you must use Oracle's JRE. No JRE binaries are available from the OpenJDK site.
-Oracle's latest version is 192 and the site is:
+To install the Java 8 runtime, you can use Oracle's JRE. You can also download the latest version of OpenJDK from [OpenJDK](https://openjdk.java.net/).
+
+Oracle's latest version is 221 and the site is:
 - [oracle.com: JRE 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 
 You then need to run the downloaded file:
