@@ -163,7 +163,7 @@ gslc_ElemSetTxtEnc(&m_gui,pElemRef,GSLC_TXT_ENC_UTF8);
 ```
 
 ## Storing Elements in Flash Memory 
-In some cases, significant RAM savings can be made by moving GUI elements to Flash memory (instead of RAM). Please see [[Elements-in-Flash-Memory | Elements in Flash Memory](])] for details.
+In some cases, significant RAM savings can be made by moving GUI elements to Flash memory (instead of RAM). Please see [Elements in Flash Memory](https://github.com/ImpulseAdventure/GUIslice/wiki/Elements-in-Flash-Memory) for details.
 
 # Main program loop
 The program's main loop should periodically call <code>glsc_Update()</code>. This call triggers a series of updates throughout the GUI.
