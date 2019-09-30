@@ -25,7 +25,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 ### Current Status ###
 - Latest version of GUIslice Builder tool: **`0.13.0`**
 - Location of zipped binaries (Java JAR archive) and associated script:
-  - Attached in the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under the heading *Assets*.
+  - Attached in the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) under the heading *Assets*.
 - Full source code is available in the `/builder` folder of the repository.
 
 # Installation #
@@ -35,12 +35,12 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 
 # Getting Started with the Builder #
 - [GUIslice Builder Walkthrough](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Walkthrough)
-- [GUIslice Builder User Guide](https://github.com/ImpulseAdventure/GUIslice/releases) [see PDF attached to release as `Builder_user_guide.pdf`]
+- [GUIslice Builder User Guide](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) [see PDF attached to release as `Builder_user_guide.pdf`]
 - Online wiki documentation coming soon
 
 # Feedback / Feature Discussion #
 The initial discussion thread regarding the GUIslice builder appears [here](https://github.com/ImpulseAdventure/GUIslice/issues/79)
-- For bug reports, please use file reports at the [GUIslice Builder issues list](https://github.com/ImpulseAdventure/GUIslice-Builder-source/issues)
+- For bug reports, please use file reports at the [GUIslice Builder issues list](https://github.com/ImpulseAdventure/GUIslice-Builder/issues)
 - **EMAIL SUPPORT**: During the beta test, please feel free to send an email to *guislice@gmail.com* with any comments, questions or suggestions you might have
 
 # Acknowledgements #
