@@ -36,7 +36,6 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 # Getting Started with the Builder #
 - [GUIslice Builder Walkthrough](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Walkthrough)
 - [GUIslice Builder User Guide](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) [see PDF attached to release as `Builder_user_guide.pdf`]
-- [User Guide](https://github.com/ImpulseAdventure/GUIslice/releases/download/v0.13.0.3/builder-user_guide.pdf)
 - Online wiki documentation coming soon
 
 # Feedback / Feature Discussion #
