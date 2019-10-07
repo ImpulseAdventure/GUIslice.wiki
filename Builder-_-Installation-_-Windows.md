@@ -10,7 +10,7 @@ Only three steps are required to get the Builder running for the first time:
 
 ## Downloading GUIslice Builder Executable ##
 GUIslice Builder binary location:
-- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-win-X.Y.Z.zip`
+- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) under *Assets*, you will find `builder-win-X.Y.Z.zip`
   - Look for the highest version number
 - Unzip this archive and then follow the steps below
   - When you unzip the archive, you will find a Windows Installer executable: `builder-win-X.Y.Z.exe`
