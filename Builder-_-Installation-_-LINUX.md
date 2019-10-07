@@ -61,7 +61,7 @@ As we will need to find the exact path to the Java JRE, it may be possible to us
 ## GUIsliceBuilder Setup
 
 GUIslice Builder binary location:
-- In the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice/releases) under *Assets*, you will find `builder-linux-X.Y.Z.tar.gz`:
+- In the latest [GUIslice Builder repo Release Notes](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) under *Assets*, you will find `builder-linux-X.Y.Z.tar.gz`
   - Look for the highest version number
 
 - Download and untar `builder-linux-X.Y.Z.tar.gz` into your home directory, where `X.Y.Z` represents the latest version number
