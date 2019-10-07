@@ -5,7 +5,7 @@
 # Installing GUIslice Builder on Mac OS/X
 
 The following are the basic steps involved in installing and launching the Builder:
-- Download `builder-osx-x.y.z.zip` attached to the [latest release](https://github.com/ImpulseAdventure/GUIslice/releases). You will find this file in the release notes under the section "Assets".
+- In the latest [GUIslice Builder repo Release Notes](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) under *Assets*, you will find `builder-osx-x.y.z.zip`
   - Look for the highest version number
 - Unzip the package
 - Move the `GUIsliceBuilder` folder into your `/Applications` folder
