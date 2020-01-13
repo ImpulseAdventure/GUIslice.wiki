@@ -93,6 +93,9 @@ Let's change the default background to black.
 
 ### Generate Code
 - Save project with File → Save As
+- By default, the configured Builder project folder will be shown
+- Click on the "Create New Folder" icon (3rd icon from the right)
+  - ![guislice-builder-new-folder](https://user-images.githubusercontent.com/8510097/72230418-1dbdb980-356a-11ea-860e-da92c2e9b1fa.JPG)
 - Choose a project name, eg. `SimpCount` and enter this as the Project Folder
   - ![image](https://user-images.githubusercontent.com/8510097/50733425-1e936280-1142-11e9-8c95-7047b466e0a8.png)
   - GUIslice Builder will create a folder for the Builder project within the Arduino projects folder
