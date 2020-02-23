@@ -1,5 +1,7 @@
 [Overview](https://github.com/ImpulseAdventure/GUIslice/wiki) >
 
+*NOTE: This page is due for a makeover :) In the interim, please see the other pages in the [wiki](https://github.com/ImpulseAdventure/GUIslice/wiki)*
+
 # Overview of GUIslice architecture
 The GUI is built with a hierarchy of data structures. From a user perspective, the important structures are:
 ```
