@@ -3,21 +3,23 @@
 # Installation: Arduino IDE
 The following options are available for users who wish to use the **Arduino IDE** for development.
 
-## Note about Arduino IDE Versions - LTO issue
-Please note that there was a [bug in the Arduino/gcc compiler](https://github.com/arduino/ArduinoCore-avr/issues/55) that shipped with older Arduino IDE versions (1.8.6 to 1.8.9) that can impact build stability (resulting in a `lto1.exe` error). Thankfully, this has been fixed in the latest Arduino IDE. It is recommended that users upgrade their IDE to **1.8.10** (or later) and **also** upgrade the **Arduino AVR Boards** in the Board Manager to version **1.8.1** (or later):
-- Download and install the latest Arduino IDE from [arduino.cc](https://www.arduino.cc/en/Main/Software)
-- In Arduino IDE, select *Tools* -> *Board: ...* -> *Boards Manager*
-- Find *Arduino AVR Boards* in the list
-- If the version installed is lower than **1.8.1**, then click on *Select version*, change it to **1.8.1** (or later) and then click on *Install*
-- ![image](https://user-images.githubusercontent.com/8510097/65818185-f3670c80-e1c3-11e9-94c2-252ef41b4016.png)
-
 ## Installing from Arduino IDE
 Installing a major release version of GUIslice can be done from the Arduino IDE:
 - Click on *Sketch* -> *Include Library...* -> *Manage Libraries...*
 - In the search bar, type: `GUIslice`
 - Select the latest version from the dropbox and click *Install*
 
+**VERY IMPORTANT**: When updating GUIslice from the Arduino IDE, always create a backup copy of any custom config file you have created. The Arduino IDE may delete/overwrite files when updating. After performing an update, you can copy your config file back into the GUIslice library folder.
+
 **Please Note**: GUIslice versions installed from the IDE may be several weeks out of date versus new features & fixes posted to the GitHub repository.
+
+### Note about Arduino IDE Versions - LTO issue
+Please note that there was a [bug in the Arduino/gcc compiler](https://github.com/arduino/ArduinoCore-avr/issues/55) that shipped with older Arduino IDE versions (1.8.6 to 1.8.9) that can impact build stability (resulting in a `lto1.exe` error). Thankfully, this has been fixed in the latest Arduino IDE. It is recommended that users upgrade their IDE to **1.8.10** (or later) and **also** upgrade the **Arduino AVR Boards** in the Board Manager to version **1.8.1** (or later):
+- Download and install the latest Arduino IDE from [arduino.cc](https://www.arduino.cc/en/Main/Software)
+- In Arduino IDE, select *Tools* -> *Board: ...* -> *Boards Manager*
+- Find *Arduino AVR Boards* in the list
+- If the version installed is lower than **1.8.1**, then click on *Select version*, change it to **1.8.1** (or later) and then click on *Install*
+- ![image](https://user-images.githubusercontent.com/8510097/65818185-f3670c80-e1c3-11e9-94c2-252ef41b4016.png)
 
 ## Installing from GitHub source
 If you would like the most recent version of GUIslice under development, you can install the library directly from the GitHub repository:
