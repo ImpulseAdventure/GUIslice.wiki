@@ -22,6 +22,9 @@ This page is under development. Please check back again later!
   }
 ```
 
+## Font Handling
+TBD - list of font support options per driver / platform
+
 ## Platform-specific Requirements
 ### ESP32
 - All examples require `#include "Arduino.h"` in their header in order for ESP32 to work. (*Thanks to @shafr*)
