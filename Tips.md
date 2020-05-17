@@ -3,6 +3,7 @@ This page is under development. Please check back again later!
 
 ## External GUI control
 ### Navigating pages with an Encoder
+The following code snippet is intended to support the Teensy encoder library; others should be similar.
 ```c++
   // Detect encoder transition events
   bool bInc = false;
