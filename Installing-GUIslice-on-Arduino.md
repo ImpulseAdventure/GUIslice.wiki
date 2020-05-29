@@ -13,16 +13,11 @@ Installing a major release version of GUIslice can be done from the Arduino IDE:
 
 **Please Note**: GUIslice versions installed from the IDE may be several weeks out of date versus new features & fixes posted to the GitHub repository.
 
-### Note about Arduino IDE Versions - LTO issue
-Please note that there was a [bug in the Arduino/gcc compiler](https://github.com/arduino/ArduinoCore-avr/issues/55) that shipped with older Arduino IDE versions (1.8.6 to 1.8.9) that can impact build stability (resulting in a `lto1.exe` error). Thankfully, this has been fixed in the latest Arduino IDE. It is recommended that users upgrade their IDE to **1.8.10** (or later) and **also** upgrade the **Arduino AVR Boards** in the Board Manager to version **1.8.1** (or later):
-- Download and install the latest Arduino IDE from [arduino.cc](https://www.arduino.cc/en/Main/Software)
-- In Arduino IDE, select *Tools* -> *Board: ...* -> *Boards Manager*
-- Find *Arduino AVR Boards* in the list
-- If the version installed is lower than **1.8.1**, then click on *Select version*, change it to **1.8.1** (or later) and then click on *Install*
-- ![image](https://user-images.githubusercontent.com/8510097/65818185-f3670c80-e1c3-11e9-94c2-252ef41b4016.png)
-
 ## Installing from GitHub source
 If you would like the most recent version of GUIslice under development, you can install the library directly from the GitHub repository:
+- Make a backup of your GUIslice library folder
+  - The intention is to ensure you save a copy of your existing configuration settings.
+  - In particular, the most important files are `/src/GUIslice_config.h` (which selects one of the custom config files), and the custom config file in `/configs/` that was selected in `GUIslice_config.h`.
 - Download the **GUIslice** library
   - From the GUIslice page, click *Clone or Download* and then *Download ZIP*.
   - ![image](https://user-images.githubusercontent.com/8510097/49879131-24658480-fdde-11e8-8ac1-a3a17b2609b1.png)
@@ -35,6 +30,16 @@ If you would like the most recent version of GUIslice under development, you can
 - Install selected graphics and hardware libraries
   - The [GUIslice TFT/OLED Configuration table](https://github.com/ImpulseAdventure/GUIslice/wiki/Display-Config-Table) provides some guidance on determining which drivers and additional libraries may need to be installed via the Arduino IDE for the more popular displays.
   - Use the Arduino IDE's *Include Library -> Manage Libraries* option to add these libraries. eg. **Adafruit-GFX**, **Adafruit-ILI9341** and **Adafruit-STMPE610**.
+- Update your config
+  - If you have saved a copy of your existing config (in the first step), you can simply update the `/src/GUIslice_config.h` file to point to your custom config in `/configs/`.
+
+## Note about Arduino IDE Versions - LTO issue
+Please note that there was a [bug in the Arduino/gcc compiler](https://github.com/arduino/ArduinoCore-avr/issues/55) that shipped with older Arduino IDE versions (1.8.6 to 1.8.9) that can impact build stability (resulting in a `lto1.exe` error). Thankfully, this has been fixed in the latest Arduino IDE. It is recommended that users upgrade their IDE to **1.8.10** (or later) and **also** upgrade the **Arduino AVR Boards** in the Board Manager to version **1.8.1** (or later):
+- Download and install the latest Arduino IDE from [arduino.cc](https://www.arduino.cc/en/Main/Software)
+- In Arduino IDE, select *Tools* -> *Board: ...* -> *Boards Manager*
+- Find *Arduino AVR Boards* in the list
+- If the version installed is lower than **1.8.1**, then click on *Select version*, change it to **1.8.1** (or later) and then click on *Install*
+- ![image](https://user-images.githubusercontent.com/8510097/65818185-f3670c80-e1c3-11e9-94c2-252ef41b4016.png)
 
 # Installation: PlatformIO
 The following method is available for users who wish to use **PlatformIO** for development. This is only an initial capture of the steps -- it will be revised soon.
