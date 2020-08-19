@@ -42,6 +42,9 @@ Now we are ready to continue with the Builder installer executable.
 - Double-click on the Builder installer executable that was unzipped earlier (`builder-win-X-Y-Z.exe`).
 - Windows will usually present the typical security warning dialog box to confirm you wish to install. Click Run.
   - ![image](https://user-images.githubusercontent.com/8510097/50730115-52e33080-10fa-11e9-896c-3d62b06de874.png)
+- NOTE: You might see a Microsoft SmartScreen warning as shown below ("Windows protected your PC"). In recent builds of Windows 10, this warning is expected since (like most open source software) we don't have enough downloads yet for Microsoft to "whitelist" each version of our installer. You can always confirm the security of the application by reviewing the published [source code](https://github.com/ImpulseAdventure/GUIslice-Builder).
+  - Click on the **More Info** text link then the **Run anyway** button
+  - ![image](https://user-images.githubusercontent.com/8510097/90601626-5b905980-e1ad-11ea-9c03-75b9de137851.png)
 - Windows will then show the typical yellow "User Account Control" dialog box, confirming you wish to install. Click Yes.
 - The GUIsliceBuilder setup wizard will launch, at which you can click **Next >**
   - ![image](https://user-images.githubusercontent.com/8510097/50730137-ba00e500-10fa-11e9-8475-a8e030e1200c.png)
