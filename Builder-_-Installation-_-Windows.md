@@ -63,5 +63,6 @@ Now we are ready to continue with the Builder installer executable.
 Provided that the installation above was completed successfully, you can now launch the GUIslice Builder.
 - In most cases, the GUIsliceBuilder will appear on the Start Menu under "GUIslice / GUIsliceBuilder"
 - Alternately, you can double-click on the Builder from the Desktop if you enabled that during installation.
-  - ![image](https://user-images.githubusercontent.com/8510097/50730301-e6b6fb80-10fe-11e9-8190-22ae65ee97ef.png)
+  - ![image](https://user-images.githubusercontent.com/8510097/90727701-8bf0fa00-e278-11ea-9e77-d57ef35db5f9.png)
+
 
