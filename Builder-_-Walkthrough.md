@@ -36,16 +36,6 @@ The first essential step is to ensure that the GUIslice examples are [configured
 After installing GUIslice Builder (for [Windows](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-Windows) or [LINUX](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-LINUX)), launch the application.
 ![image](https://user-images.githubusercontent.com/8510097/90600003-aceb1980-e1aa-11ea-98ff-829e40477f1f.png)
 
-### Change background color
-Let's change the default background to black.
-- Select menu: Edit → Options
-- ![image](https://user-images.githubusercontent.com/8510097/48691182-6c4e0e80-eb86-11e8-9431-97ed1f320b34.png)
-
-- Click on the **Background Color** value
-- Select `GSLC_COL_BLACK` and click OK
-- ![image](https://user-images.githubusercontent.com/8510097/90599055-094d3980-e1a9-11ea-812d-0a2780106042.png)
-- Optional: Note that we have changed the background color to the same color as the grid, so you can change the grid to a more visible color from Options → Grid and then change Major / Minor colors as you like (eg. `GSLC_COL_BLUE_DK2` and `GSLC_COL_BLUE_DK4`).
-
 ### Create Title text
 - Click on **Toolbox item: Text**
 - Drag to top of screen
@@ -65,6 +55,7 @@ Let's change the default background to black.
   - Disable the checkbox on **Properties: Use Default Colors?**. This will enable the customized color selection fields.
   - ![image](https://user-images.githubusercontent.com/8510097/90599429-b32cc600-e1a9-11ea-918b-c55a5b9d63b0.png)
   - Click on the **Properties: Text Color** value cell, and select `GSLC_COL_BLUE_LT4`
+- ![image](https://user-images.githubusercontent.com/8510097/90599055-094d3980-e1a9-11ea-812d-0a2780106042.png)
 - ![image](https://user-images.githubusercontent.com/8510097/90599485-cfc8fe00-e1a9-11ea-83ab-24ce58a36727.png)
 
 ### Create Counter dynamic value
@@ -148,7 +139,7 @@ Locate the generated sketch (eg. `SimpCount.ino`) and double-click on it to open
 
 The following sequence is used in order to make further GUI updates from within the Builder on top of any modifications in the sketch user code.
 
-![image](https://user-images.githubusercontent.com/8510097/50733719-9fa12880-1147-11e9-91f9-4e10e0640fcd.png)
+![image](https://user-images.githubusercontent.com/8510097/90728181-4f71ce00-e279-11ea-80c9-c691a0824a9a.png)
 
 *Second part walkthrough to be documented soon...*
 
