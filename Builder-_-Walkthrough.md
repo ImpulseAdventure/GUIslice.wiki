@@ -1,6 +1,6 @@
 Return to [GUIslice Builder documentation](https://github.com/ImpulseAdventure/GUIslice/wiki/GUIslice-Builder)
 
-NOTE: The following walkthrough is intended for GUIslice Builder version **0.14** and later.
+NOTE: The following walkthrough is intended for GUIslice Builder version **0.15** and later.
 
 # GUIslice Builder - Example Walkthrough
 
