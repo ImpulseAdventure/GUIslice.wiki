@@ -40,12 +40,12 @@ After installing GUIslice Builder (for [Windows](https://github.com/ImpulseAdven
 - Click on **Toolbox item: Text**
 - Drag to top of screen
 - Change **Properties: Text** to `Simple Counter` by double-clicking on the Value cell and pressing Enter when done
-- ![image](https://user-images.githubusercontent.com/8510097/90599251-592c0080-e1a9-11ea-98ac-36dfa64ed04a.png)
+- ![image](https://user-images.githubusercontent.com/8510097/90958828-944d5e80-e44b-11ea-90f5-59741f2ca243.png)
 - Change to a larger font by clicking on the **Properties: Font** value cell
 - In the Font Chooser, select `BuiltIn(2x)->10x16pt7b` and click OK
 - ![image](https://user-images.githubusercontent.com/8510097/90599350-8bd5f900-e1a9-11ea-9d68-625ac9b7894e.png)
-- Reposition the text to the top middle of the screen
-- ![image](https://user-images.githubusercontent.com/8510097/50733597-38827480-1145-11e9-97ca-7637e3b525b9.png)
+- Reposition the text to the top middle of the screen. Select the "Page Layout" tab and then click on the "Center" button.
+- ![image](https://user-images.githubusercontent.com/8510097/90958857-ca8ade00-e44b-11ea-8261-921bb5cfb7da.png)
 
 ### Create Counter label
 - Click on **Toolbox item: Text**
@@ -62,7 +62,7 @@ After installing GUIslice Builder (for [Windows](https://github.com/ImpulseAdven
 - Click on **Toolbox item: Text**
 - Drag over to align with the "Current count:" label
 - Change **Properties: External Storage Size** from `0` to `12`. This specifies that we want a dynamic text element. This value indicates the max string length that we should allocate to this field. When this field is 0, it means that the text is static and won't be changed (no extra storage is provided for the string).
-- ![image](https://user-images.githubusercontent.com/8510097/50733627-c4949c00-1145-11e9-80ee-9463163a6f44.png)
+- ![image](https://user-images.githubusercontent.com/8510097/90958950-3a996400-e44c-11ea-9f5f-4093a3a00a5c.png)
 - Enabling the dynamic element also enables the ability to rename the **ElementRef** property, which is the handle used in code to access this element later (eg. for updating).
 - Rename **Properties: ElementRef** from `m_pElemTxt3` to `m_pElemCounter` to make it easier to remember.
 - Similarly, for clarity, rename **Properties: ENUM** from `E_TXT3` to `E_COUNTER`. Again, the enumeration provides an alternate way to access the element later.
