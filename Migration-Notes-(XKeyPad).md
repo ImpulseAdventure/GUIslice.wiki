@@ -20,6 +20,7 @@ As there were some API changes between the v0.15 and v0.16 XKeyPad, the followin
 1) User config: it is no longer necessary to enable `GSLC_FEATURE_COMPOUND`
 2) The main KeyPad instance (eg. m_sKeyPadAlpha) is now of type `gslc_tsXKeyPad` instead of the keypad variant (eg. `gslc_tsXKeyPad_Alpha` or `gslc_tsXKeyPad_Num`).
 3) The method to trigger a keypad popup is now much simpler.
+
 Old code:
 ```c++
   gslc_ElemXKeyPadTargetIdSet(&m_gui, m_pElemKeyPad, E_TXT_VAL1);
@@ -32,6 +33,7 @@ New code:
 ```
 
 4) Some changes were made to the configuration of the KeyPad in the sketch:
+
 Old code:
 ```c++
   gslc_tsXKeyPadCfg sCfg = gslc_ElemXKeyPadCfgInit_Alpha();
