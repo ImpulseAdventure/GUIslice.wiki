@@ -1,7 +1,9 @@
-This page will be used to describe the example XKeyPad widgets that come with GUIslice and how the user can customize their own.
+This page describes the XKeyPad widgets that come with GUIslice and how a user can customize their own.
 
 ## Overview
-The XKeyPad widget supports a variety of different key layouts and variants. A base XKeyPad module is then extended by a variant (eg. XKeyPad_Alpha, XKeyPad_Num, etc.). The user can easily customize a KeyPad variant or create new one.
+The XKeyPad widget presents the user with an on-screen keyboard. The XKeyPad is typically implemented as a popup dialog, with the user input being directed towards a target text field within the GUI. The widget offers extensive flexibility and was written to provide flexibility in enabling multiple keyboard variants for different purposes. Each variant can offer multiple keypad layouts, enabling a large number of keys to select from. 
+
+The implementation of the KeyPad is comprised of a base XKeyPad module, which is then extended by a variant-specific module (eg. XKeyPad_Alpha, XKeyPad_Num, etc.). The user can easily customize a KeyPad variant or create new one.
 
 Basic KeyPad functionality:
 - Cursor to navigate insertion/deletion point (behavior can be modified by CURSOR_ENHANCED)
