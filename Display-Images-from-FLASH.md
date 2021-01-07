@@ -5,12 +5,24 @@ In the most general case, GUIslice usually loads image data (for images or image
 An example (`/examples/arduino/ex28_ard_btn_img_flash`) has been created to demonstrate how users can load these images.
 
 ## Converting images to C array
-In order to prepare images for storage in FLASH memory, they need to be converted into a C array suitable for inclusion into the sketch. There are a number of utilities that can convert images (BMP, PNG, GIF, etc.) into C arrays. A couple tools that can support this conversion include:
+In order to prepare images for storage in FLASH memory, they need to be converted into a C array suitable for inclusion into the sketch.
+
+### Easiest Method: GUIslice_Image2C
+ Paul has written one specifically for GUIslice here:
+- [GUIslice_Image2C](https://github.com/Pconti31/GUIslice_Image2C)
+
+The nice thing about this utility is that the output should be ready for use within GUIslice without hand-edits.
+
+### Alternate Method
+There are a number of other utilities that can convert images (BMP, PNG, GIF, etc.) into C arrays, including:
+
 - UTFT's [ImageConverter](http://www.rinkydinkelectronics.com/t_imageconverter565.php)
 - [GIMP](https://www.gimp.org/)
 - Riuson's [LCD Image Converter](https://github.com/riuson/lcd-image-converter) (GitHub)
 
-### Example conversion with UTFT ImageConverter
+Note that the output from these utilities may require some hand-editing to ensure the format is correct (see below).
+
+#### Example conversion with UTFT ImageConverter
 For the purposes of this walkthrough, the process with UTFT's ImageConverter will be used:
 - Click on **Browse...** and navigate to the `.png`, `.jpg` or `.gif` file
 - Ensure **.c file** is selected
