@@ -52,6 +52,8 @@ Further reference: [Issue #227](https://github.com/ImpulseAdventure/GUIslice/iss
 ## Font Handling
 TBD - list of font support options per driver / platform
 
+- Pconti31 has written a utility [TTF2GFX](https://github.com/Pconti31/TTF2GFX) that can be used in converting TTF fonts to the Adafruit-GFX format (and selecting individual glyphs to import)
+
 ## Platform-specific Requirements
 ### ESP32
 - All examples require `#include "Arduino.h"` in their header in order for ESP32 to work. (*Thanks to @shafr*)
