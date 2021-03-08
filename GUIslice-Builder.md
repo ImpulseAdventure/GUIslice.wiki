@@ -7,7 +7,7 @@ The cross-platform utility includes a graphical editor that enables drag & drop 
 
 The generated output code (.c, .ino) includes all of the necessary defines, UI storage elements and initialization in addition to the placement of the UI elements. This should greatly improve the ease in creating a new GUI.
 
-![image](https://user-images.githubusercontent.com/8510097/90728338-9a8be100-e279-11ea-969e-cbd8bb0ac6c6.png)
+![control_demo2](https://user-images.githubusercontent.com/8510097/110281930-716f3b80-7f92-11eb-9bb3-755436d4bbb2.png)
 
 # Features #
 - Round-trip edits, meaning that Builder-generated code is then edited by the user to add application code and then the GUI elements can be further edited within the Builder
