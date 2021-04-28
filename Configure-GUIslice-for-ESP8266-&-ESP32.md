@@ -104,7 +104,7 @@ A number of configuration steps are often required to ensure that the touch pres
 ## Step 6B: Run Touch Example
 - In the Arduino IDE, open up the **ex02_ard_btn_txt** example:
 - File → Examples → GUIslice → arduino → ex02_ard_btn_txt
-- Upload and confirm that a button responds to touch presses OK. Note that after releasing a touch on the button that the sketch is expected to "quit" and stop responding. Resetting the device will start the test again.
+- Upload and confirm that a button responds to touch presses OK. Using the Serial Monitor (again at 9600 baud), confirm that the message "Quit button pressed" is displayed after releasing a touch on the button.
 - ![snap02_c](https://user-images.githubusercontent.com/8510097/48299100-19d16b80-e47d-11e8-8315-e40fc2344aa5.png)
 
 ## Step 6C: Troubleshooting Touch Operation
