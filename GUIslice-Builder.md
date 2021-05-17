@@ -26,7 +26,7 @@ The generated output code (.c, .ino) includes all of the necessary defines, UI s
 - Latest version of GUIslice Builder tool: **`0.16.b009`**
 - Location of zipped binaries (Java JAR archive) and associated script:
   - Attached in the latest [Release Notes](https://github.com/ImpulseAdventure/GUIslice-Builder/releases) under the heading *Assets*.
-- Full source code is available in the `/builder` folder of the repository.
+- Full source code is available in the `/builder` folder of the repository [GUIslice-Builder](https://github.com/ImpulseAdventure/GUIslice-Builder).
 
 # Installation #
 - [Installing GUIslice Builder for Windows](https://github.com/ImpulseAdventure/GUIslice/wiki/Builder-_-Installation-_-Windows)
